@@ -25,3 +25,4 @@ Saved
 *.validationcache
 *.wsettings
 IncrementalSoundBankData.xml
+/Plugins/WwiseSoundEngine/Source/WwiseSoundEngine/Public/Generated
