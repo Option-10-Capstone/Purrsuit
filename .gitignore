@@ -16,3 +16,12 @@ Saved
 # Don't ignore Wwise .dll and .lib files as these are needed for compiling
 !Plugins/Wwise/*.dll
 !Plugins/Wwise/*.lib
+
+# Wwise
+.backup*
+.cache*
+*.akd
+*.prof
+*.validationcache
+*.wsettings
+IncrementalSoundBankData.xml
