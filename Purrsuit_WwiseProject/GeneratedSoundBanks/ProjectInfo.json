@@ -8,13 +8,6 @@
   "CacheRoot": "../.cache",
   "Platforms": [
    {
-    "Name": "Mac",
-    "GUID": "{3E5AA05A-E7C4-4F93-BCE4-FE90CB1ED564}",
-    "BasePlatform": "Mac",
-    "BasePlatformGUID": "{9C6217D5-DD11-4795-87C1-6CE02853C540}",
-    "Path": "Mac"
-   },
-   {
     "Name": "Windows",
     "GUID": "{5B071207-7387-4A16-AE48-6251A79BC6F6}",
     "BasePlatform": "Windows",
@@ -31,6 +24,6 @@
     "UseAsStandIn": "true"
    }
   ],
-  "FileHash": "{4229C296-A03B-8C7E-A55C-8E849961461A}"
+  "FileHash": "{E5156D20-6BB9-F044-F26D-85E2DC57389F}"
  }
 }

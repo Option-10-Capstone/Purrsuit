@@ -1,6 +1,56 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" SchemaVersion="123">
 	<Events>
-		<WorkUnit Name="Default Work Unit" ID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Play_Engine" ID="{89A05D4B-A769-45A0-8E74-A4AA462940B1}">
+					<ChildrenList>
+						<Action Name="" ID="{AA68FE2F-4EAF-46CE-8C0C-E153397B449D}" ShortID="1036743573">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Engine_Blend" ID="{836FAFA0-7CE4-4394-AB23-D54CE3314D79}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop_Engine" ID="{4B768BBC-521D-46F9-A474-BB0D3B0846E7}">
+					<ChildrenList>
+						<Action Name="" ID="{17CFF7F7-D1C6-41C5-B8D0-626406631818}" ShortID="1058023455">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Engine_Blend" ID="{836FAFA0-7CE4-4394-AB23-D54CE3314D79}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Gunshot" ID="{18706942-223A-4165-AE49-47BD11265F19}">
+					<ChildrenList>
+						<Action Name="" ID="{74404E08-7AAE-4401-9C8F-6E464DE8238C}" ShortID="143283325">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Gattling_Gun" ID="{9BD45E23-4C4F-49E1-AFA7-2DC9A4BEED70}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Music" ID="{22F128CD-9966-4B15-87E0-E84EFEC9BC35}">
+					<ChildrenList>
+						<Action Name="" ID="{8B8403F5-E5F2-4375-A74C-3789AEBE2042}" ShortID="595487739">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Music" ID="{7809A071-C6EA-49F6-86EA-B01DE6861D0C}" WorkUnitID="{E8847F85-934A-469C-BA95-66365AF2E2CA}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
 	</Events>
 </WwiseDocument>

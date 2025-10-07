@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{D9057857-681C-4ED1-BAEB-A15B53CCAA5D}" SchemaVersion="123">
 	<States>
-		<WorkUnit Name="Default Work Unit" ID="{D9057857-681C-4ED1-BAEB-A15B53CCAA5D}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{D9057857-681C-4ED1-BAEB-A15B53CCAA5D}" PersistMode="Standalone">
+			<ChildrenList>
+				<StateGroup Name="GameState" ID="{E7066319-4CDB-4653-A992-DCAD03A0F954}">
+					<ChildrenList>
+						<State Name="None" ID="{5AEAC134-5EF7-4F32-B9CD-D34BF383F491}"/>
+						<State Name="MainMenu" ID="{C9AA9764-2B39-4F63-A63F-EE7098B56CC4}"/>
+						<State Name="Gameplay" ID="{452BA14D-93B9-44AE-9709-75025895F7E9}"/>
+					</ChildrenList>
+				</StateGroup>
+			</ChildrenList>
+		</WorkUnit>
 	</States>
 </WwiseDocument>

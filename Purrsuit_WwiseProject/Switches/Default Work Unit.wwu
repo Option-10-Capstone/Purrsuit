@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{F9ACEF57-A3CA-49B0-943E-502E48256F8A}" SchemaVersion="123">
 	<Switches>
-		<WorkUnit Name="Default Work Unit" ID="{F9ACEF57-A3CA-49B0-943E-502E48256F8A}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{F9ACEF57-A3CA-49B0-943E-502E48256F8A}" PersistMode="Standalone">
+			<ChildrenList>
+				<SwitchGroup Name="Music" ID="{FB2F06EA-4AF8-4353-8806-7203FD601B37}"/>
+			</ChildrenList>
+		</WorkUnit>
 	</Switches>
 </WwiseDocument>

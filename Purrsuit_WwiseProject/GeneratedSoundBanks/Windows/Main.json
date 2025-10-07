@@ -1,0 +1,204 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "154",
+  "SoundBanks": [
+   {
+    "Id": "3161908922",
+    "Type": "User",
+    "GUID": "{BDE67554-A09A-4DFE-B45B-8E6F1DDC3DDC}",
+    "Language": "SFX",
+    "Hash": "{E588B7C3-A1C4-9EF3-3601-179A57A80BC5}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
+    "ShortName": "Main",
+    "Path": "Main.bnk",
+    "Media": [
+     {
+      "Id": "92941861",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Purrsuit_sillycars_MainMenu_092025.wav",
+      "CachePath": "FC/{FC977E8A-9CD8-B9B5-18B3-DDF73A32CE6A}.wem"
+     },
+     {
+      "Id": "300041841",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Purrsuit_EngineActive_100325.wav",
+      "CachePath": "BA/{BA77102F-7C65-0382-2FAC-1D975A3A6B56}.wem"
+     },
+     {
+      "Id": "636124269",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Purrsuit_Gunshot_092825.wav",
+      "CachePath": "AB/{ABD3892A-5CA4-FAA6-125D-BB28AFCCBA40}.wem"
+     },
+     {
+      "Id": "774482742",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Purrsuit_RaceDay_Gameplay_092025.wav",
+      "CachePath": "3A/{3AE8D10C-54CD-6030-46CD-857641AA9CEC}.wem"
+     },
+     {
+      "Id": "885772130",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Purrsuit_EngineIdle_092825.wav",
+      "CachePath": "AA/{AADB5433-1C35-DA67-8EB3-449F941B5308}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "1287408361",
+      "Name": "Gunshot",
+      "ObjectPath": "\\Events\\Default Work Unit\\Gunshot",
+      "GUID": "{18706942-223A-4165-AE49-47BD11265F19}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.5",
+      "DurationMax": "0.5",
+      "MediaRefs": [
+       {
+        "Id": "636124269"
+       }
+      ]
+     },
+     {
+      "Id": "639345804",
+      "Name": "Play_Engine",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_Engine",
+      "GUID": "{89A05D4B-A769-45A0-8E74-A4AA462940B1}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "300041841"
+       },
+       {
+        "Id": "885772130"
+       }
+      ]
+     },
+     {
+      "Id": "2932040671",
+      "Name": "Play_Music",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_Music",
+      "GUID": "{22F128CD-9966-4B15-87E0-E84EFEC9BC35}",
+      "DurationType": "Infinite",
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "3991942870",
+         "Id": "0",
+         "GUID": "{FB2F06EA-4AF8-4353-8806-7203FD601B37}"
+        },
+        "Children": [
+         {
+          "SwitchValue": {
+           "GroupType": "State",
+           "GroupId": "4091656514",
+           "Id": "89505537",
+           "GUID": "{452BA14D-93B9-44AE-9709-75025895F7E9}"
+          },
+          "MediaRefs": [
+           {
+            "Id": "774482742"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "3991942870",
+         "Id": "0",
+         "GUID": "{FB2F06EA-4AF8-4353-8806-7203FD601B37}"
+        },
+        "Children": [
+         {
+          "SwitchValue": {
+           "GroupType": "State",
+           "GroupId": "4091656514",
+           "Id": "3604647259",
+           "GUID": "{C9AA9764-2B39-4F63-A63F-EE7098B56CC4}"
+          },
+          "MediaRefs": [
+           {
+            "Id": "92941861"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "Id": "37214798",
+      "Name": "Stop_Engine",
+      "ObjectPath": "\\Events\\Default Work Unit\\Stop_Engine",
+      "GUID": "{4B768BBC-521D-46F9-A474-BB0D3B0846E7}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     }
+    ],
+    "GameParameters": [
+     {
+      "Id": "2047381990",
+      "Name": "Bike_Speed",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bike_Speed",
+      "GUID": "{A594B6FC-32A5-406F-8589-03F43EE59BFC}"
+     }
+    ],
+    "StateGroups": [
+     {
+      "Id": "4091656514",
+      "Name": "GameState",
+      "ObjectPath": "\\States\\Default Work Unit\\GameState",
+      "GUID": "{E7066319-4CDB-4653-A992-DCAD03A0F954}",
+      "States": [
+       {
+        "Id": "89505537",
+        "Name": "Gameplay",
+        "ObjectPath": "\\States\\Default Work Unit\\GameState\\Gameplay",
+        "GUID": "{452BA14D-93B9-44AE-9709-75025895F7E9}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\GameState\\None",
+        "GUID": "{5AEAC134-5EF7-4F32-B9CD-D34BF383F491}"
+       },
+       {
+        "Id": "3604647259",
+        "Name": "MainMenu",
+        "ObjectPath": "\\States\\Default Work Unit\\GameState\\MainMenu",
+        "GUID": "{C9AA9764-2B39-4F63-A63F-EE7098B56CC4}"
+       }
+      ]
+     }
+    ],
+    "SwitchGroups": [
+     {
+      "Id": "3991942870",
+      "Name": "Music",
+      "ObjectPath": "\\Switches\\Default Work Unit\\Music",
+      "GUID": "{FB2F06EA-4AF8-4353-8806-7203FD601B37}",
+      "Switches": []
+     }
+    ]
+   }
+  ],
+  "FileHash": "{93E04D49-3A6C-89B1-C778-04251C183B6D}"
+ }
+}

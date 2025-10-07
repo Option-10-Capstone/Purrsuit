@@ -1,6 +1,438 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{E8847F85-934A-469C-BA95-66365AF2E2CA}" SchemaVersion="123">
 	<InteractiveMusic>
-		<WorkUnit Name="Default Work Unit" ID="{E8847F85-934A-469C-BA95-66365AF2E2CA}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{E8847F85-934A-469C-BA95-66365AF2E2CA}" PersistMode="Standalone">
+			<ChildrenList>
+				<MusicSwitchContainer Name="Music" ID="{7809A071-C6EA-49F6-86EA-B01DE6861D0C}" ShortID="272219265">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+						</Reference>
+						<Reference Name="TransitionRoot">
+							<Custom>
+								<MusicTransition Name="Root" ID="{F918A8EC-9762-46B2-A4EA-38C0061F0F08}">
+									<PropertyList>
+										<Property Name="IsFolder" Type="bool" Value="True"/>
+									</PropertyList>
+									<ChildrenList>
+										<MusicTransition Name="Transition" ID="{9941DB82-0830-4068-AB32-D9A198FB0E02}">
+											<PropertyList>
+												<Property Name="DestinationPlaylistJumpTo" Type="int16" Value="3"/>
+												<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
+												<Property Name="ExitSourceAt" Type="int16" Value="0"/>
+											</PropertyList>
+											<TransitionInfo>
+												<DestinationFadeIn>
+													<MusicFade Name="Destination Fade-in" ID="{747395D8-DA80-4692-AC81-ABEC3B628A8F}"/>
+												</DestinationFadeIn>
+											</TransitionInfo>
+										</MusicTransition>
+									</ChildrenList>
+									<TransitionInfo/>
+								</MusicTransition>
+							</Custom>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<MusicPlaylistContainer Name="Gameplay_Music" ID="{60C47ED4-78E1-4291-99EB-BD119AA6A4BD}" ShortID="947292504">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+								</Reference>
+								<Reference Name="PlaylistRoot">
+									<Custom>
+										<MusicPlaylistItem Name="" ID="{39F7071A-DDD7-44D7-BBB1-D16410D3FF82}" ShortID="227148152">
+											<PropertyList>
+												<Property Name="LoopCount" Type="int16" Value="0"/>
+											</PropertyList>
+											<ChildrenList>
+												<MusicPlaylistItem Name="" ID="{845316D0-22AD-44DE-AA73-2580E9A33269}" ShortID="9792174">
+													<PropertyList>
+														<Property Name="PlaylistItemType" Type="int16" Value="1"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Segment">
+															<ObjectRef Name="Purrsuit_RaceDay_Gameplay_092025" ID="{65FDE41B-50BF-4BE0-AC6A-43500B3A4039}" WorkUnitID="{E8847F85-934A-469C-BA95-66365AF2E2CA}"/>
+														</Reference>
+													</ReferenceList>
+												</MusicPlaylistItem>
+											</ChildrenList>
+										</MusicPlaylistItem>
+									</Custom>
+								</Reference>
+								<Reference Name="TransitionRoot">
+									<Custom>
+										<MusicTransition Name="Root" ID="{9A2D3EAF-4CC2-4794-9343-682A172B242C}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<ChildrenList>
+												<MusicTransition Name="Transition" ID="{61D94F9C-7226-439E-B618-6213F317E8B5}">
+													<TransitionInfo/>
+												</MusicTransition>
+											</ChildrenList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</Custom>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicSegment Name="Purrsuit_RaceDay_Gameplay_092025" ID="{65FDE41B-50BF-4BE0-AC6A-43500B3A4039}" ShortID="649365982">
+									<PropertyList>
+										<Property Name="EndPosition" Type="Real64" Value="41142.8571428571"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<MusicTrack Name="Purrsuit_RaceDay_Gameplay_092025" ID="{0CD4C087-817D-4F0C-9C6B-4B80F6708D55}" ShortID="1051803965">
+											<ReferenceList>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+												</Reference>
+												<Reference Name="TransitionRoot">
+													<Custom>
+														<MusicTransition Name="Root" ID="{39794756-FC28-4055-B423-A77E57F006BA}">
+															<PropertyList>
+																<Property Name="IsFolder" Type="bool" Value="True"/>
+															</PropertyList>
+															<TransitionInfo/>
+														</MusicTransition>
+													</Custom>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Purrsuit_RaceDay_Gameplay_092025" ID="{538C6DB1-830C-4BC2-9B18-EACC27868E0B}">
+													<Language>SFX</Language>
+													<AudioFile>Purrsuit_RaceDay_Gameplay_092025.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="774482742"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ObjectLists>
+												<ObjectList Name="Sequences">
+													<Reference>
+														<Local>
+															<MusicTrackSequence Name="" ID="{D9DD1F62-A708-4756-8B54-6693208C07C9}">
+																<ObjectLists>
+																	<ObjectList Name="Clips">
+																		<Reference>
+																			<Local>
+																				<MusicClip Name="Purrsuit_RaceDay_Gameplay_092025" ID="{42ED8ACA-9BC8-402D-BAD1-A58C4CA72B92}">
+																					<PropertyList>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="41142.8571428571"/>
+																						<Property Name="FadeInMode" Type="int16" Value="0"/>
+																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																					</PropertyList>
+																					<AudioSourceRef Name="Purrsuit_RaceDay_Gameplay_092025" ID="{538C6DB1-830C-4BC2-9B18-EACC27868E0B}"/>
+																				</MusicClip>
+																			</Local>
+																		</Reference>
+																	</ObjectList>
+																</ObjectLists>
+															</MusicTrackSequence>
+														</Local>
+													</Reference>
+												</ObjectList>
+											</ObjectLists>
+										</MusicTrack>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Cues">
+											<Reference>
+												<Local>
+													<MusicCue Name="Entry Cue" ID="{4FE2ADCD-EF92-4700-975A-27B7A537C810}"/>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<MusicCue Name="Exit Cue" ID="{C61EEBA2-FC94-4F84-BAC6-04D82A98740C}">
+														<PropertyList>
+															<Property Name="CueType" Type="int16" Value="1"/>
+															<Property Name="TimeMs" Type="Real64" Value="41142.8571428571"/>
+														</PropertyList>
+													</MusicCue>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicSegment>
+							</ChildrenList>
+							<StateInfo>
+								<StateGroupList>
+									<StateGroupInfo MusicSyncType="3">
+										<StateGroupRef Name="GameState" ID="{E7066319-4CDB-4653-A992-DCAD03A0F954}"/>
+									</StateGroupInfo>
+								</StateGroupList>
+								<CustomStateList>
+									<CustomState>
+										<StateRef Name="Gameplay" ID="{452BA14D-93B9-44AE-9709-75025895F7E9}"/>
+										<CustomState Name="" ID="{58F20201-DFF8-4C63-99FB-DDBDC14FFED3}" ShortID="110861380"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="None" ID="{5AEAC134-5EF7-4F32-B9CD-D34BF383F491}"/>
+										<CustomState Name="" ID="{53E0569A-94BD-476D-860D-056341042155}" ShortID="656529115"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="MainMenu" ID="{C9AA9764-2B39-4F63-A63F-EE7098B56CC4}"/>
+										<CustomState Name="" ID="{2B2BF6F4-E7EB-4D56-974B-6310DA1D0090}" ShortID="998773240">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64" Value="-108"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+								</CustomStateList>
+							</StateInfo>
+						</MusicPlaylistContainer>
+						<MusicPlaylistContainer Name="MainMenu_Music" ID="{B7D6FAC8-A8E2-4B59-82AE-D34AC30FD79E}" ShortID="157675536">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+								</Reference>
+								<Reference Name="PlaylistRoot">
+									<Custom>
+										<MusicPlaylistItem Name="" ID="{61E95B7C-9BFA-4F87-8902-C99C1DB85492}" ShortID="695895845">
+											<PropertyList>
+												<Property Name="LoopCount" Type="int16" Value="0"/>
+											</PropertyList>
+											<ChildrenList>
+												<MusicPlaylistItem Name="" ID="{4DCE0189-D0EA-42F4-8317-42627B988A6E}" ShortID="435790531">
+													<PropertyList>
+														<Property Name="PlaylistItemType" Type="int16" Value="1"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Segment">
+															<ObjectRef Name="Purrsuit_sillycars_MainMenu_092025" ID="{E867684D-49C0-4F45-B116-32433A1C1DB0}" WorkUnitID="{E8847F85-934A-469C-BA95-66365AF2E2CA}"/>
+														</Reference>
+													</ReferenceList>
+												</MusicPlaylistItem>
+											</ChildrenList>
+										</MusicPlaylistItem>
+									</Custom>
+								</Reference>
+								<Reference Name="TransitionRoot">
+									<Custom>
+										<MusicTransition Name="Root" ID="{1A9986A9-D8A6-46AB-87E6-A2A1EA34AF3D}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<ChildrenList>
+												<MusicTransition Name="Transition" ID="{77A41D68-8E86-4A12-992F-A97FB2839335}">
+													<TransitionInfo/>
+												</MusicTransition>
+											</ChildrenList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</Custom>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicSegment Name="Purrsuit_sillycars_MainMenu_092025" ID="{E867684D-49C0-4F45-B116-32433A1C1DB0}" ShortID="26674893">
+									<PropertyList>
+										<Property Name="EndPosition" Type="Real64" Value="77571.974522293"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<MusicTrack Name="Purrsuit_sillycars_MainMenu_092025" ID="{BC86688B-5D0B-4DE7-BD13-7E8E36008A3F}" ShortID="547010627">
+											<ReferenceList>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+												</Reference>
+												<Reference Name="TransitionRoot">
+													<Custom>
+														<MusicTransition Name="Root" ID="{98CC8346-4B57-4DB6-9187-7F484D7EE0DE}">
+															<PropertyList>
+																<Property Name="IsFolder" Type="bool" Value="True"/>
+															</PropertyList>
+															<TransitionInfo/>
+														</MusicTransition>
+													</Custom>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Purrsuit_sillycars_MainMenu_092025" ID="{D945F0B6-4D31-4EAF-BD9F-C13C227DF572}">
+													<Language>SFX</Language>
+													<AudioFile>Purrsuit_sillycars_MainMenu_092025.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="92941861"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ObjectLists>
+												<ObjectList Name="Sequences">
+													<Reference>
+														<Local>
+															<MusicTrackSequence Name="" ID="{5C630D54-9EDE-4652-A2F7-2DA38CB1B1A5}">
+																<ObjectLists>
+																	<ObjectList Name="Clips">
+																		<Reference>
+																			<Local>
+																				<MusicClip Name="Purrsuit_sillycars_MainMenu_092025" ID="{AD0AEBD0-5F28-4335-950A-1E5436401CE3}">
+																					<PropertyList>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="68000"/>
+																						<Property Name="FadeInMode" Type="int16" Value="0"/>
+																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																					</PropertyList>
+																					<AudioSourceRef Name="Purrsuit_sillycars_MainMenu_092025" ID="{D945F0B6-4D31-4EAF-BD9F-C13C227DF572}"/>
+																				</MusicClip>
+																			</Local>
+																		</Reference>
+																	</ObjectList>
+																</ObjectLists>
+															</MusicTrackSequence>
+														</Local>
+													</Reference>
+												</ObjectList>
+											</ObjectLists>
+										</MusicTrack>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Cues">
+											<Reference>
+												<Local>
+													<MusicCue Name="Entry Cue" ID="{E8FAD051-5730-4AB5-9689-F4ADBDBB7AF2}"/>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<MusicCue Name="Exit Cue" ID="{40E41296-BF3C-4CC4-B984-7B21A3BEAEE4}">
+														<PropertyList>
+															<Property Name="CueType" Type="int16" Value="1"/>
+															<Property Name="TimeMs" Type="Real64" Value="77571.974522293"/>
+														</PropertyList>
+													</MusicCue>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicSegment>
+							</ChildrenList>
+							<StateInfo>
+								<StateGroupList>
+									<StateGroupInfo>
+										<StateGroupRef Name="GameState" ID="{E7066319-4CDB-4653-A992-DCAD03A0F954}"/>
+									</StateGroupInfo>
+								</StateGroupList>
+								<CustomStateList>
+									<CustomState>
+										<StateRef Name="Gameplay" ID="{452BA14D-93B9-44AE-9709-75025895F7E9}"/>
+										<CustomState Name="" ID="{CBDCFA76-6C15-4E81-B309-6765589F8C43}" ShortID="704075209">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64" Value="-108"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="None" ID="{5AEAC134-5EF7-4F32-B9CD-D34BF383F491}"/>
+										<CustomState Name="" ID="{BF9D8BF8-985C-4B6D-81D9-8438FC0C1C6E}" ShortID="963622924"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="MainMenu" ID="{C9AA9764-2B39-4F63-A63F-EE7098B56CC4}"/>
+										<CustomState Name="" ID="{116D0268-219E-489D-9293-A7EE964CB008}" ShortID="211163653"/>
+									</CustomState>
+								</CustomStateList>
+							</StateInfo>
+						</MusicPlaylistContainer>
+					</ChildrenList>
+					<StateInfo>
+						<StateGroupList>
+							<StateGroupInfo>
+								<StateGroupRef Name="GameState" ID="{E7066319-4CDB-4653-A992-DCAD03A0F954}"/>
+							</StateGroupInfo>
+						</StateGroupList>
+						<CustomStateList>
+							<CustomState>
+								<StateRef Name="Gameplay" ID="{452BA14D-93B9-44AE-9709-75025895F7E9}"/>
+								<CustomState Name="" ID="{0CD0ECA8-617F-4541-808B-C292B6E358DE}" ShortID="726964907"/>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="None" ID="{5AEAC134-5EF7-4F32-B9CD-D34BF383F491}"/>
+								<CustomState Name="" ID="{A98D35C3-761C-471B-9720-00409B54D10D}" ShortID="284251930"/>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="MainMenu" ID="{C9AA9764-2B39-4F63-A63F-EE7098B56CC4}"/>
+								<CustomState Name="" ID="{A8095AC6-E88E-4215-94E9-081E493ED6F6}" ShortID="12551313"/>
+							</CustomState>
+						</CustomStateList>
+					</StateInfo>
+					<ObjectLists>
+						<ObjectList Name="Arguments">
+							<Reference>
+								<ObjectRef Name="Music" ID="{FB2F06EA-4AF8-4353-8806-7203FD601B37}" WorkUnitID="{F9ACEF57-A3CA-49B0-943E-502E48256F8A}"/>
+							</Reference>
+							<Reference>
+								<ObjectRef Name="GameState" ID="{E7066319-4CDB-4653-A992-DCAD03A0F954}" WorkUnitID="{D9057857-681C-4ED1-BAEB-A15B53CCAA5D}"/>
+							</Reference>
+						</ObjectList>
+						<ObjectList Name="Entries">
+							<Reference>
+								<Local>
+									<MultiSwitchEntry Name="" ID="{C8919E45-7F4D-4820-83ED-8D174DC2B918}">
+										<ReferenceList>
+											<Reference Name="AudioNode">
+												<ObjectRef Name="Gameplay_Music" ID="{60C47ED4-78E1-4291-99EB-BD119AA6A4BD}" WorkUnitID="{E8847F85-934A-469C-BA95-66365AF2E2CA}"/>
+											</Reference>
+										</ReferenceList>
+										<ObjectLists>
+											<ObjectList Name="EntryPath">
+												<Reference>
+													<ObjectRef Name="Music" ID="{FB2F06EA-4AF8-4353-8806-7203FD601B37}" WorkUnitID="{F9ACEF57-A3CA-49B0-943E-502E48256F8A}"/>
+												</Reference>
+												<Reference>
+													<ObjectRef Name="Gameplay" ID="{452BA14D-93B9-44AE-9709-75025895F7E9}" WorkUnitID="{D9057857-681C-4ED1-BAEB-A15B53CCAA5D}"/>
+												</Reference>
+											</ObjectList>
+										</ObjectLists>
+									</MultiSwitchEntry>
+								</Local>
+							</Reference>
+							<Reference>
+								<Local>
+									<MultiSwitchEntry Name="" ID="{4F5952E2-B006-458B-BF78-589A721FBACB}">
+										<ReferenceList>
+											<Reference Name="AudioNode">
+												<ObjectRef Name="MainMenu_Music" ID="{B7D6FAC8-A8E2-4B59-82AE-D34AC30FD79E}" WorkUnitID="{E8847F85-934A-469C-BA95-66365AF2E2CA}"/>
+											</Reference>
+										</ReferenceList>
+										<ObjectLists>
+											<ObjectList Name="EntryPath">
+												<Reference>
+													<ObjectRef Name="Music" ID="{FB2F06EA-4AF8-4353-8806-7203FD601B37}" WorkUnitID="{F9ACEF57-A3CA-49B0-943E-502E48256F8A}"/>
+												</Reference>
+												<Reference>
+													<ObjectRef Name="MainMenu" ID="{C9AA9764-2B39-4F63-A63F-EE7098B56CC4}" WorkUnitID="{D9057857-681C-4ED1-BAEB-A15B53CCAA5D}"/>
+												</Reference>
+											</ObjectList>
+										</ObjectLists>
+									</MultiSwitchEntry>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
+				</MusicSwitchContainer>
+			</ChildrenList>
+		</WorkUnit>
 	</InteractiveMusic>
 </WwiseDocument>

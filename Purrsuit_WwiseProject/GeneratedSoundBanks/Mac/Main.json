@@ -1,0 +1,64 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "154",
+  "SoundBanks": [
+   {
+    "Id": "3161908922",
+    "Type": "User",
+    "GUID": "{BDE67554-A09A-4DFE-B45B-8E6F1DDC3DDC}",
+    "Language": "SFX",
+    "Hash": "{106471FD-9C92-3127-0E13-B0E0C0050C11}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
+    "ShortName": "Main",
+    "Path": "Main.bnk",
+    "Media": [
+     {
+      "Id": "300041841",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Purrsuit_EngineActive_100325.wav",
+      "CachePath": "B4/{B48BCB0F-5F83-1D72-CE44-F9AA6AF2CFAE}.wem"
+     },
+     {
+      "Id": "885772130",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Purrsuit_EngineIdle_092825.wav",
+      "CachePath": "AA/{AADB5433-1C35-DA67-8EB3-449F941B5308}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "639345804",
+      "Name": "Play_Engine",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_Engine",
+      "GUID": "{89A05D4B-A769-45A0-8E74-A4AA462940B1}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "300041841"
+       },
+       {
+        "Id": "885772130"
+       }
+      ]
+     }
+    ],
+    "GameParameters": [
+     {
+      "Id": "2047381990",
+      "Name": "Bike_Speed",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bike_Speed",
+      "GUID": "{A594B6FC-32A5-406F-8589-03F43EE59BFC}"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{34C110F0-8251-292B-402C-2B80903CDE63}"
+ }
+}

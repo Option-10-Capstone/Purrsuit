@@ -1,0 +1,27 @@
+Event	ID	Name			Wwise Object Path	Notes
+	37214798	Stop_Engine			\Default Work Unit\Stop_Engine	
+	639345804	Play_Engine			\Default Work Unit\Play_Engine	
+	1287408361	Gunshot			\Default Work Unit\Gunshot	
+	2932040671	Play_Music			\Default Work Unit\Play_Music	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	3991942870	Music			\Default Work Unit\Music	
+
+State Group	ID	Name			Wwise Object Path	Notes
+	4091656514	GameState			\Default Work Unit\GameState	
+
+State	ID	Name	State Group			Notes
+	89505537	Gameplay	GameState			
+	748895195	None	GameState			
+	3604647259	MainMenu	GameState			
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	2047381990	Bike_Speed			\Default Work Unit\Bike_Speed	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	92941861	Purrsuit_sillycars_MainMenu_092025	C:\Users\thelu\OneDrive\Documents\GitHub\fa25-capstone-team05-git\Purrsuit_WwiseProject\.cache\FC\{FC977E8A-9CD8-B9B5-18B3-DDF73A32CE6A}.wem		\Interactive Music Hierarchy\Default Work Unit\Music\MainMenu_Music\Purrsuit_sillycars_MainMenu_092025\Purrsuit_sillycars_MainMenu_092025		11995408
+	300041841	Purrsuit_EngineActive_100325	C:\Users\thelu\OneDrive\Documents\GitHub\fa25-capstone-team05-git\Purrsuit_WwiseProject\.cache\BA\{BA77102F-7C65-0382-2FAC-1D975A3A6B56}.wem		\Actor-Mixer Hierarchy\Default Work Unit\SFX\Player\Engine_Blend\Purrsuit_EngineActive_100325		1367340
+	636124269	Gattling_Gun	C:\Users\thelu\OneDrive\Documents\GitHub\fa25-capstone-team05-git\Purrsuit_WwiseProject\.cache\AB\{ABD3892A-5CA4-FAA6-125D-BB28AFCCBA40}.wem		\Actor-Mixer Hierarchy\Default Work Unit\SFX\Player\Gattling_Gun		88360
+	774482742	Purrsuit_RaceDay_Gameplay_092025	C:\Users\thelu\OneDrive\Documents\GitHub\fa25-capstone-team05-git\Purrsuit_WwiseProject\.cache\3A\{3AE8D10C-54CD-6030-46CD-857641AA9CEC}.wem		\Interactive Music Hierarchy\Default Work Unit\Music\Gameplay_Music\Purrsuit_RaceDay_Gameplay_092025\Purrsuit_RaceDay_Gameplay_092025		7257760
+	885772130	Purrsuit_EngineIdle_092825	C:\Users\thelu\OneDrive\Documents\GitHub\fa25-capstone-team05-git\Purrsuit_WwiseProject\.cache\AA\{AADB5433-1C35-DA67-8EB3-449F941B5308}.wem		\Actor-Mixer Hierarchy\Default Work Unit\SFX\Player\Engine_Blend\Purrsuit_EngineIdle_092825		1411360
+

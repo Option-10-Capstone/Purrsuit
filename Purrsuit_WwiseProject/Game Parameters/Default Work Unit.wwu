@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{3019F29C-7D17-42D3-9B73-9AFA3155FD19}" SchemaVersion="123">
 	<GameParameters>
-		<WorkUnit Name="Default Work Unit" ID="{3019F29C-7D17-42D3-9B73-9AFA3155FD19}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{3019F29C-7D17-42D3-9B73-9AFA3155FD19}" PersistMode="Standalone">
+			<ChildrenList>
+				<GameParameter Name="Bike_Speed" ID="{A594B6FC-32A5-406F-8589-03F43EE59BFC}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+					</PropertyList>
+				</GameParameter>
+			</ChildrenList>
+		</WorkUnit>
 	</GameParameters>
 </WwiseDocument>
