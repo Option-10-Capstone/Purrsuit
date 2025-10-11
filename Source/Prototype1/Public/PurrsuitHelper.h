@@ -17,4 +17,7 @@ class PROTOTYPE1_API UPurrsuitHelper : public UBlueprintFunctionLibrary
 public:
 	UFUNCTION(BlueprintCallable, Category = "Purrsuit Tools")
 	static bool IsEditor();
+
+	UFUNCTION(BlueprintCallable, Category = "Purrsuit Tools")
+	static TArray<AStaticMeshActor*> SortHexagonArray(const TArray<AStaticMeshActor*>& In, int32 length);
 };
