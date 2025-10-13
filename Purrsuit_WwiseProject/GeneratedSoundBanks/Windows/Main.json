@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{BDE67554-A09A-4DFE-B45B-8E6F1DDC3DDC}",
     "Language": "SFX",
-    "Hash": "{E588B7C3-A1C4-9EF3-3601-179A57A80BC5}",
+    "Hash": "{104296D0-ABF9-0C03-A627-0D6FEE2DA834}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -32,20 +32,28 @@
       "CachePath": "BA/{BA77102F-7C65-0382-2FAC-1D975A3A6B56}.wem"
      },
      {
+      "Id": "620008065",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Purrsuit_DynamicTrack_Mixdown_Fast_Remix.wav",
+      "CachePath": "82/{82609291-3C6C-1DE1-02D4-C7FA5485A2DD}.wem"
+     },
+     {
       "Id": "636124269",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "Purrsuit_Gunshot_092825.wav",
-      "CachePath": "AB/{ABD3892A-5CA4-FAA6-125D-BB28AFCCBA40}.wem"
+      "CachePath": "6E/{6E171529-86A1-C91B-94BC-B02C0F4BEBAC}.wem"
      },
      {
-      "Id": "774482742",
+      "Id": "784363618",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
-      "ShortName": "Purrsuit_RaceDay_Gameplay_092025.wav",
-      "CachePath": "3A/{3AE8D10C-54CD-6030-46CD-857641AA9CEC}.wem"
+      "ShortName": "Purrsuit_DynamicTrack_Mixdown_Slow_Remix.wav",
+      "CachePath": "C8/{C8D6332C-568C-D1B4-F8BD-E5CDA39F4311}.wem"
      },
      {
       "Id": "885772130",
@@ -63,8 +71,8 @@
       "ObjectPath": "\\Events\\Default Work Unit\\Gunshot",
       "GUID": "{18706942-223A-4165-AE49-47BD11265F19}",
       "DurationType": "OneShot",
-      "DurationMin": "0.5",
-      "DurationMax": "0.5",
+      "DurationMin": "0.17677669",
+      "DurationMax": "0.22272468",
       "MediaRefs": [
        {
         "Id": "636124269"
@@ -95,22 +103,35 @@
       "SwitchContainers": [
        {
         "SwitchValue": {
-         "GroupType": "Switch",
-         "GroupId": "3991942870",
-         "Id": "0",
-         "GUID": "{FB2F06EA-4AF8-4353-8806-7203FD601B37}"
+         "GroupType": "State",
+         "GroupId": "4091656514",
+         "Id": "89505537",
+         "GUID": "{452BA14D-93B9-44AE-9709-75025895F7E9}"
         },
         "Children": [
          {
           "SwitchValue": {
-           "GroupType": "State",
-           "GroupId": "4091656514",
-           "Id": "89505537",
-           "GUID": "{452BA14D-93B9-44AE-9709-75025895F7E9}"
+           "GroupType": "Switch",
+           "GroupId": "1290957287",
+           "Id": "3753286132",
+           "GUID": "{0268492C-299D-41F1-AE79-DC60ADBBB89F}"
           },
           "MediaRefs": [
            {
-            "Id": "774482742"
+            "Id": "784363618"
+           }
+          ]
+         },
+         {
+          "SwitchValue": {
+           "GroupType": "Switch",
+           "GroupId": "1290957287",
+           "Id": "4223512837",
+           "GUID": "{555347A7-9A95-4810-ABA1-8B50B77A5B61}"
+          },
+          "MediaRefs": [
+           {
+            "Id": "620008065"
            }
           ]
          }
@@ -118,24 +139,14 @@
        },
        {
         "SwitchValue": {
-         "GroupType": "Switch",
-         "GroupId": "3991942870",
-         "Id": "0",
-         "GUID": "{FB2F06EA-4AF8-4353-8806-7203FD601B37}"
+         "GroupType": "State",
+         "GroupId": "4091656514",
+         "Id": "3604647259",
+         "GUID": "{C9AA9764-2B39-4F63-A63F-EE7098B56CC4}"
         },
-        "Children": [
+        "MediaRefs": [
          {
-          "SwitchValue": {
-           "GroupType": "State",
-           "GroupId": "4091656514",
-           "Id": "3604647259",
-           "GUID": "{C9AA9764-2B39-4F63-A63F-EE7098B56CC4}"
-          },
-          "MediaRefs": [
-           {
-            "Id": "92941861"
-           }
-          ]
+          "Id": "92941861"
          }
         ]
        }
@@ -190,15 +201,28 @@
     ],
     "SwitchGroups": [
      {
-      "Id": "3991942870",
-      "Name": "Music",
-      "ObjectPath": "\\Switches\\Default Work Unit\\Music",
-      "GUID": "{FB2F06EA-4AF8-4353-8806-7203FD601B37}",
-      "Switches": []
+      "Id": "1290957287",
+      "Name": "Gameplay_Dynamic",
+      "ObjectPath": "\\Switches\\Default Work Unit\\Gameplay_Dynamic",
+      "GUID": "{8DAFBD96-D862-4E79-9EEB-9D5A8B1C5E2B}",
+      "Switches": [
+       {
+        "Id": "3753286132",
+        "Name": "Calm",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Gameplay_Dynamic\\Calm",
+        "GUID": "{0268492C-299D-41F1-AE79-DC60ADBBB89F}"
+       },
+       {
+        "Id": "4223512837",
+        "Name": "Intense",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Gameplay_Dynamic\\Intense",
+        "GUID": "{555347A7-9A95-4810-ABA1-8B50B77A5B61}"
+       }
+      ]
      }
     ]
    }
   ],
-  "FileHash": "{93E04D49-3A6C-89B1-C778-04251C183B6D}"
+  "FileHash": "{927D1FA8-CCA8-22F5-22BF-1E01F1EA3CA3}"
  }
 }

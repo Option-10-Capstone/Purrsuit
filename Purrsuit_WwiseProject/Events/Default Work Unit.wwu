@@ -33,7 +33,7 @@
 						<Action Name="" ID="{74404E08-7AAE-4401-9C8F-6E464DE8238C}" ShortID="143283325">
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="Gattling_Gun" ID="{9BD45E23-4C4F-49E1-AFA7-2DC9A4BEED70}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+									<ObjectRef Name="Cattling_Gunshot1" ID="{9BD45E23-4C4F-49E1-AFA7-2DC9A4BEED70}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>

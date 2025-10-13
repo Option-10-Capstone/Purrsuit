@@ -3,7 +3,12 @@
 	<Switches>
 		<WorkUnit Name="Default Work Unit" ID="{F9ACEF57-A3CA-49B0-943E-502E48256F8A}" PersistMode="Standalone">
 			<ChildrenList>
-				<SwitchGroup Name="Music" ID="{FB2F06EA-4AF8-4353-8806-7203FD601B37}"/>
+				<SwitchGroup Name="Gameplay_Dynamic" ID="{8DAFBD96-D862-4E79-9EEB-9D5A8B1C5E2B}">
+					<ChildrenList>
+						<Switch Name="Calm" ID="{0268492C-299D-41F1-AE79-DC60ADBBB89F}"/>
+						<Switch Name="Intense" ID="{555347A7-9A95-4810-ABA1-8B50B77A5B61}"/>
+					</ChildrenList>
+				</SwitchGroup>
 			</ChildrenList>
 		</WorkUnit>
 	</Switches>

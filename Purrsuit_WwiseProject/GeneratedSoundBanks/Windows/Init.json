@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{B6790344-5399-2485-70EA-8FFA904AF4E6}",
+    "Hash": "{C92D3CC9-6301-438A-26B3-7962479CF131}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -48,6 +48,12 @@
       "Name": "Bike_Speed",
       "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bike_Speed",
       "GUID": "{A594B6FC-32A5-406F-8589-03F43EE59BFC}"
+     },
+     {
+      "Id": "2727184314",
+      "Name": "Engine_Throttle",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Engine_Throttle",
+      "GUID": "{F96C15DF-9A60-4CF3-A410-C9F42AB65B53}"
      }
     ],
     "StateGroups": [
@@ -80,15 +86,28 @@
     ],
     "SwitchGroups": [
      {
-      "Id": "3991942870",
-      "Name": "Music",
-      "ObjectPath": "\\Switches\\Default Work Unit\\Music",
-      "GUID": "{FB2F06EA-4AF8-4353-8806-7203FD601B37}",
-      "Switches": []
+      "Id": "1290957287",
+      "Name": "Gameplay_Dynamic",
+      "ObjectPath": "\\Switches\\Default Work Unit\\Gameplay_Dynamic",
+      "GUID": "{8DAFBD96-D862-4E79-9EEB-9D5A8B1C5E2B}",
+      "Switches": [
+       {
+        "Id": "3753286132",
+        "Name": "Calm",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Gameplay_Dynamic\\Calm",
+        "GUID": "{0268492C-299D-41F1-AE79-DC60ADBBB89F}"
+       },
+       {
+        "Id": "4223512837",
+        "Name": "Intense",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Gameplay_Dynamic\\Intense",
+        "GUID": "{555347A7-9A95-4810-ABA1-8B50B77A5B61}"
+       }
+      ]
      }
     ]
    }
   ],
-  "FileHash": "{BD002AD6-2BBD-119F-5083-D2C36C20CE26}"
+  "FileHash": "{AEAD9D88-22B0-0857-3AD0-67489FF8793D}"
  }
 }
