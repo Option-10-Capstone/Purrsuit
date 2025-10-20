@@ -35,3 +35,15 @@ TArray<AStaticMeshActor*> UPurrsuitHelper::SortHexagonArray(const TArray<AStatic
 
 	return outArray;
 }
+
+FVector2D UPurrsuitHelper::GetPlayerScreenCenter(APlayerController* player) {
+	if (player && player->GetLocalPlayer()->ViewportClient) {
+		FViewport* viewport = player->GetLocalPlayer()->ViewportClient->Viewport;
+		if (viewport) {
+			FVector2D size = viewport->GetSizeXY();
+			return size / 2.0f;
+		}
+	}
+	
+	return FVector2D(0, 0);
+}

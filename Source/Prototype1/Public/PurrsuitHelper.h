@@ -20,4 +20,7 @@ public:
 
 	UFUNCTION(BlueprintCallable, Category = "Purrsuit Tools")
 	static TArray<AStaticMeshActor*> SortHexagonArray(const TArray<AStaticMeshActor*>& In, int32 length);
+
+	UFUNCTION(BlueprintCallable, Category = "Purrsuit Tools")
+	static FVector2D GetPlayerScreenCenter(APlayerController* player);
 };
