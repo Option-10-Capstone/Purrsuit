@@ -6,9 +6,12 @@
 				<SoundBank Name="Main" ID="{BDE67554-A09A-4DFE-B45B-8E6F1DDC3DDC}">
 					<ObjectInclusionList>
 						<ObjectRef Name="Gunshot" ID="{18706942-223A-4165-AE49-47BD11265F19}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Start_GunSpin" ID="{8DB4FEDF-EF68-418F-953D-770CBA1873C8}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_GunSpin" ID="{F18CE46B-7C0A-426B-B7F5-FDE34FC0F3C1}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_Engine" ID="{89A05D4B-A769-45A0-8E74-A4AA462940B1}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Stop_Engine" ID="{4B768BBC-521D-46F9-A474-BB0D3B0846E7}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_Music" ID="{22F128CD-9966-4B15-87E0-E84EFEC9BC35}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="HexFall" ID="{D1875965-C486-4DF8-9662-2F2EF33F438A}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
 					</ObjectInclusionList>
 					<ObjectExclusionList/>
 					<GameSyncExclusionList/>

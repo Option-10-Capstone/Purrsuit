@@ -1,32 +1,36 @@
 Event	ID	Name			Wwise Object Path	Notes
 	37214798	Stop_Engine			\Default Work Unit\Stop_Engine	
+	68412155	HexFall			\Default Work Unit\HexFall	
 	639345804	Play_Engine			\Default Work Unit\Play_Engine	
+	1029367460	Start_GunSpin			\Default Work Unit\Start_GunSpin	
 	1287408361	Gunshot			\Default Work Unit\Gunshot	
 	2932040671	Play_Music			\Default Work Unit\Play_Music	
+	4084347342	Stop_GunSpin			\Default Work Unit\Stop_GunSpin	
 
 Switch Group	ID	Name			Wwise Object Path	Notes
 	1290957287	Gameplay_Dynamic			\Default Work Unit\Gameplay_Dynamic	
+	3810827650	Game_Switch			\Default Work Unit\Game_Switch	
 
 Switch	ID	Name	Switch Group			Notes
 	3753286132	Calm	Gameplay_Dynamic			
 	4223512837	Intense	Gameplay_Dynamic			
-
-State Group	ID	Name			Wwise Object Path	Notes
-	4091656514	GameState			\Default Work Unit\GameState	
-
-State	ID	Name	State Group			Notes
-	89505537	Gameplay	GameState			
-	748895195	None	GameState			
-	3604647259	MainMenu	GameState			
+	89505537	Gameplay	Game_Switch			
+	3604647259	MainMenu	Game_Switch			
 
 Game Parameter	ID	Name			Wwise Object Path	Notes
 	2047381990	Bike_Speed			\Default Work Unit\Bike_Speed	
+	2735935537	Pause_Music			\Default Work Unit\Pause_Music	
+
+Effect plug-ins	ID	Name	Type				Notes
+	746077923	Gain (Custom)	Wwise Gain			
 
 In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	92941861	Purrsuit_sillycars_MainMenu_092025	C:\Users\thelu\OneDrive\Documents\GitHub\fa25-capstone-team05-git\Purrsuit_WwiseProject\.cache\FC\{FC977E8A-9CD8-B9B5-18B3-DDF73A32CE6A}.wem		\Interactive Music Hierarchy\Default Work Unit\Music\MainMenu_Music\Purrsuit_sillycars_MainMenu_092025\Purrsuit_sillycars_MainMenu_092025		11995408
-	300041841	Purrsuit_EngineActive_100325	C:\Users\thelu\OneDrive\Documents\GitHub\fa25-capstone-team05-git\Purrsuit_WwiseProject\.cache\BA\{BA77102F-7C65-0382-2FAC-1D975A3A6B56}.wem		\Actor-Mixer Hierarchy\Default Work Unit\SFX\Player\Engine_Blend\Purrsuit_EngineActive_100325		1367340
+	300041841	Purrsuit_EngineActive_100325	C:\Users\thelu\OneDrive\Documents\GitHub\fa25-capstone-team05-git\Purrsuit_WwiseProject\.cache\DA\{DA5E4D12-7DA4-D20C-0B13-1C63AAC68DF9}.wem		\Actor-Mixer Hierarchy\Default Work Unit\SFX\Player\Engine_Blend\Purrsuit_EngineActive_100325		1367340
 	620008065	Purrsuit_DynamicTrack_Mixdown_Fast_Remix	C:\Users\thelu\OneDrive\Documents\GitHub\fa25-capstone-team05-git\Purrsuit_WwiseProject\.cache\82\{82609291-3C6C-1DE1-02D4-C7FA5485A2DD}.wem		\Interactive Music Hierarchy\Default Work Unit\Music\GameplayDynamicMusic\Gameplay_Fast_Music\Purrsuit_DynamicTrack_Mixdown_Fast_Remix\Purrsuit_DynamicTrack_Mixdown_Fast_Remix		2877620
-	636124269	Cattling_Gunshot1	C:\Users\thelu\OneDrive\Documents\GitHub\fa25-capstone-team05-git\Purrsuit_WwiseProject\.cache\6E\{6E171529-86A1-C91B-94BC-B02C0F4BEBAC}.wem		\Actor-Mixer Hierarchy\Default Work Unit\SFX\Player\MiniGun\Cattling_Gunshot1		3334
+	636124269	Cattling_Gunshot1	C:\Users\thelu\OneDrive\Documents\GitHub\fa25-capstone-team05-git\Purrsuit_WwiseProject\.cache\6E\{6E171529-86A1-C91B-94BC-B02C0F4BEBAC}.wem		\Actor-Mixer Hierarchy\Default Work Unit\SFX\Player\Weapon\GunShots\Cattling_Gunshot1		3334
+	710876569	HexFall	C:\Users\thelu\OneDrive\Documents\GitHub\fa25-capstone-team05-git\Purrsuit_WwiseProject\.cache\93\{93BB0E0B-402D-D2A6-3C7C-135563DB6500}.wem		\Actor-Mixer Hierarchy\Default Work Unit\SFX\Environment\HexFall		103060
 	784363618	Purrsuit_DynamicTrack_Mixdown_Slow_Remix	C:\Users\thelu\OneDrive\Documents\GitHub\fa25-capstone-team05-git\Purrsuit_WwiseProject\.cache\C8\{C8D6332C-568C-D1B4-F8BD-E5CDA39F4311}.wem		\Interactive Music Hierarchy\Default Work Unit\Music\GameplayDynamicMusic\Gameplay_Slow_Music\Purrsuit_DynamicTrack_Mixdown_Slow_Remix\Purrsuit_DynamicTrack_Mixdown_Slow_Remix		2605388
 	885772130	Purrsuit_EngineIdle_092825	C:\Users\thelu\OneDrive\Documents\GitHub\fa25-capstone-team05-git\Purrsuit_WwiseProject\.cache\AA\{AADB5433-1C35-DA67-8EB3-449F941B5308}.wem		\Actor-Mixer Hierarchy\Default Work Unit\SFX\Player\Engine_Blend\Purrsuit_EngineIdle_092825		1411360
+	909816928	GunSpin	C:\Users\thelu\OneDrive\Documents\GitHub\fa25-capstone-team05-git\Purrsuit_WwiseProject\.cache\2B\{2BE53C45-240D-7436-5AB1-B0F408D505DD}.wem		\Actor-Mixer Hierarchy\Default Work Unit\SFX\Player\Weapon\GunSpin		3087240
 

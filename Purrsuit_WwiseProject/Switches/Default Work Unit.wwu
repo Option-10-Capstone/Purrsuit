@@ -4,9 +4,18 @@
 		<WorkUnit Name="Default Work Unit" ID="{F9ACEF57-A3CA-49B0-943E-502E48256F8A}" PersistMode="Standalone">
 			<ChildrenList>
 				<SwitchGroup Name="Gameplay_Dynamic" ID="{8DAFBD96-D862-4E79-9EEB-9D5A8B1C5E2B}">
+					<PropertyList>
+						<Property Name="UseGameParameter" Type="bool" Value="True"/>
+					</PropertyList>
 					<ChildrenList>
 						<Switch Name="Calm" ID="{0268492C-299D-41F1-AE79-DC60ADBBB89F}"/>
 						<Switch Name="Intense" ID="{555347A7-9A95-4810-ABA1-8B50B77A5B61}"/>
+					</ChildrenList>
+				</SwitchGroup>
+				<SwitchGroup Name="Game_Switch" ID="{CD633380-E677-43DD-A97C-3EBA20386E29}">
+					<ChildrenList>
+						<Switch Name="MainMenu" ID="{E9930C1A-BA59-414E-8989-5A61BE75C30A}"/>
+						<Switch Name="Gameplay" ID="{B6DE4E92-FE78-4F78-A702-CBD5398621F0}"/>
 					</ChildrenList>
 				</SwitchGroup>
 			</ChildrenList>

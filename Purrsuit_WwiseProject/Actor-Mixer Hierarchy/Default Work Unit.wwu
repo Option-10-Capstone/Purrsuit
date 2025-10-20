@@ -17,36 +17,6 @@
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
-										<Sound Name="Purrsuit_EngineActive_100325" ID="{B4F0708E-5457-4F48-B787-93B2498F52EA}" ShortID="1025899073">
-											<PropertyList>
-												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Conversion">
-													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
-												</Reference>
-												<Reference Name="OutputBus">
-													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
-												</Reference>
-											</ReferenceList>
-											<ChildrenList>
-												<AudioFileSource Name="Purrsuit_EngineActive_100325" ID="{88D440A4-453B-4C5D-9ED7-B0740651853E}">
-													<PropertyList>
-														<Property Name="FadeOutDuration" Type="Real64" Value="0.181336302126486"/>
-														<Property Name="LoopEnd" Type="Real64" Value="7.71620283196505"/>
-														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-													</PropertyList>
-													<Language>SFX</Language>
-													<AudioFile>Purrsuit_EngineActive_100325.wav</AudioFile>
-													<MediaIDList>
-														<MediaID ID="300041841"/>
-													</MediaIDList>
-												</AudioFileSource>
-											</ChildrenList>
-											<ActiveSourceList>
-												<ActiveSource Name="Purrsuit_EngineActive_100325" ID="{88D440A4-453B-4C5D-9ED7-B0740651853E}" Platform="Linked"/>
-											</ActiveSourceList>
-										</Sound>
 										<Sound Name="Purrsuit_EngineIdle_092825" ID="{89207EBA-856A-4AFE-9717-F511AE33E4BE}" ShortID="832680189">
 											<PropertyList>
 												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
@@ -77,6 +47,39 @@
 												<ActiveSource Name="Purrsuit_EngineIdle_092825" ID="{6A512E79-1E05-41B5-86F3-83E78336CE9A}" Platform="Linked"/>
 											</ActiveSourceList>
 										</Sound>
+										<Sound Name="Purrsuit_EngineActive_100325" ID="{B4F0708E-5457-4F48-B787-93B2498F52EA}" ShortID="1025899073">
+											<PropertyList>
+												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Purrsuit_EngineActive_100325" ID="{88D440A4-453B-4C5D-9ED7-B0740651853E}">
+													<PropertyList>
+														<Property Name="CrossfadeDuration" Type="Real64" Value="282.552"/>
+														<Property Name="CrossfadeShape" Type="int16" Value="4"/>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.0879628081505825"/>
+														<Property Name="LoopBegin" Type="Real64" Value="0.244642676223533"/>
+														<Property Name="LoopEnd" Type="Real64" Value="7.58854282033493"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>Purrsuit_EngineActive_100325.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="300041841"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="Purrsuit_EngineActive_100325" ID="{88D440A4-453B-4C5D-9ED7-B0740651853E}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
 									</ChildrenList>
 									<ObjectLists>
 										<ObjectList Name="Effects">
@@ -88,7 +91,7 @@
 																<Custom>
 																	<Effect Name="Gain (Custom)" ID="{0CFCE1BF-072D-4789-979C-90E41C05F725}" ShortID="746077923" PluginName="Wwise Gain" CompanyID="0" PluginID="139" PluginType="3">
 																		<PropertyList>
-																			<Property Name="FullBandGain" Type="Real32" Value="-6"/>
+																			<Property Name="FullBandGain" Type="Real32" Value="-14.5"/>
 																		</PropertyList>
 																	</Effect>
 																</Custom>
@@ -153,14 +156,14 @@
 													<CrossfadingInfo>
 														<LeftEdgePos>0</LeftEdgePos>
 														<LeftFadingMode>Automatic</LeftFadingMode>
-														<RightEdgePos>4.08588232867174</RightEdgePos>
+														<RightEdgePos>7.27737169037387</RightEdgePos>
 														<RightFadingMode>Automatic</RightFadingMode>
 													</CrossfadingInfo>
 												</BlendTrackAssoc>
 												<BlendTrackAssoc>
 													<ItemRef Name="Purrsuit_EngineActive_100325" ID="{B4F0708E-5457-4F48-B787-93B2498F52EA}"/>
 													<CrossfadingInfo>
-														<LeftEdgePos>1.83342349019367</LeftEdgePos>
+														<LeftEdgePos>1.59599468085107</LeftEdgePos>
 														<LeftFadingMode>Automatic</LeftFadingMode>
 														<RightEdgePos>100</RightEdgePos>
 														<RightFadingMode>Automatic</RightFadingMode>
@@ -170,17 +173,9 @@
 										</BlendTrack>
 									</BlendTrackList>
 								</BlendContainer>
-								<BlendContainer Name="Cattling_Gun" ID="{667E524D-565E-494F-A570-6116DE1CDE18}" ShortID="426659941">
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
-										</Reference>
-									</ReferenceList>
+								<Folder Name="Weapon" ID="{1C891B97-3AFF-4CDE-9CFA-BB011C434BFB}" ShortID="1072611741">
 									<ChildrenList>
-										<RandomSequenceContainer Name="MiniGun" ID="{AED00C0C-94B9-4E32-9499-9336B50524CF}" ShortID="612692786">
+										<RandomSequenceContainer Name="GunShots" ID="{AED00C0C-94B9-4E32-9499-9336B50524CF}" ShortID="612692786">
 											<PropertyList>
 												<Property Name="Lowpass" Type="int16">
 													<ModifierList>
@@ -239,7 +234,7 @@
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
 												</Reference>
 												<Reference Name="OutputBus">
-													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+													<ObjectRef Name="SFX" ID="{297FD35F-FB44-425D-A504-F191AD0C28A8}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
 												</Reference>
 											</ReferenceList>
 											<ChildrenList>
@@ -440,8 +435,75 @@
 												</Sound>
 											</ChildrenList>
 										</RandomSequenceContainer>
+										<Sound Name="GunSpin" ID="{6CA83B54-8A79-4023-8537-92BF72D2EEAF}" ShortID="447765392">
+											<PropertyList>
+												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+												<Property Name="MaxSoundPerInstance" Type="int16">
+													<ValueList>
+														<Value>1</Value>
+													</ValueList>
+												</Property>
+												<Property Name="UseMaxSoundPerInstance" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Petrosso_Purrsuit_GunSpin_101623" ID="{3201B71D-8961-4C6B-B1B4-CB10180487B8}">
+													<PropertyList>
+														<Property Name="CrossfadeDuration" Type="Real64" Value="319.01"/>
+														<Property Name="LoopBegin" Type="Real64" Value="0.181"/>
+														<Property Name="LoopEnd" Type="Real64" Value="17.1929824561404"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>Petrosso_Purrsuit_GunSpin_101623.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="909816928"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="Petrosso_Purrsuit_GunSpin_101623" ID="{3201B71D-8961-4C6B-B1B4-CB10180487B8}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
 									</ChildrenList>
-								</BlendContainer>
+								</Folder>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="Environment" ID="{EB65FC12-72FD-44D4-AEE7-EDBFB25FAC90}" ShortID="383368551">
+							<ChildrenList>
+								<Sound Name="HexFall" ID="{47279F0E-9A46-49CD-A68D-0B2BC8F74076}" ShortID="98484341">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFX" ID="{297FD35F-FB44-425D-A504-F191AD0C28A8}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Petrosso_Purrsuit_HexFall_101625" ID="{9E0E4DFE-277C-4210-804E-0B60894199B8}">
+											<Language>SFX</Language>
+											<AudioFile>Petrosso_Purrsuit_HexFall_101625.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="710876569"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Petrosso_Purrsuit_HexFall_101625" ID="{9E0E4DFE-277C-4210-804E-0B60894199B8}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
 							</ChildrenList>
 						</Folder>
 					</ChildrenList>

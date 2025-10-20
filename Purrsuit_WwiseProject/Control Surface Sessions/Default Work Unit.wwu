@@ -5,7 +5,11 @@
 			<ChildrenList>
 				<ControlSurfaceSession Name="Default Control Surface Session" ID="{2451DD2E-A7B2-45E6-B93B-6F49B9B887AD}">
 					<ChildrenList>
-						<ControlSurfaceBindingGroup Name="Global" ID="{3C7A000A-9137-4371-AACC-F60032AF6ACB}"/>
+						<ControlSurfaceBindingGroup Name="Global" ID="{3C7A000A-9137-4371-AACC-F60032AF6ACB}">
+							<PropertyList>
+								<Property Name="HardwareControllerKey" Type="string" Value="arturia88~Ch.1~Note-On~40"/>
+							</PropertyList>
+						</ControlSurfaceBindingGroup>
 						<ControlSurfaceBindingGroup Name="Current Selection" ID="{AF206523-90A1-4150-97A3-51807640B0BE}">
 							<PropertyList>
 								<Property Name="GroupType" Type="int16" Value="4"/>
@@ -20,6 +24,29 @@
 							</ChildrenList>
 						</ControlSurfaceBindingGroup>
 						<ControlSurfaceBindingGroup Name="View Groups" ID="{961B543D-5080-43ED-B180-58FC9693E045}">
+							<PropertyList>
+								<Property Name="GroupType" Type="int16" Value="3"/>
+							</PropertyList>
+						</ControlSurfaceBindingGroup>
+					</ChildrenList>
+				</ControlSurfaceSession>
+				<ControlSurfaceSession Name="MidiKeylab88" ID="{F8F7E5F1-6285-4F71-8D3C-1766D1FCA72F}">
+					<ChildrenList>
+						<ControlSurfaceBindingGroup Name="Global" ID="{E2F4B708-8B3D-425A-AA09-448DC4AE4EDE}"/>
+						<ControlSurfaceBindingGroup Name="Current Selection" ID="{D161002C-22FA-43A6-A87E-2FBD4562E932}">
+							<PropertyList>
+								<Property Name="GroupType" Type="int16" Value="4"/>
+							</PropertyList>
+							<ChildrenList>
+								<ControlSurfaceBinding Name="Binding" ID="{CB4B75EC-27CF-49CF-944B-C3BF0B2176D1}">
+									<PropertyList>
+										<Property Name="TargetName" Type="string" Value="PassMidiNote"/>
+										<Property Name="TargetType" Type="int16" Value="1"/>
+									</PropertyList>
+								</ControlSurfaceBinding>
+							</ChildrenList>
+						</ControlSurfaceBindingGroup>
+						<ControlSurfaceBindingGroup Name="View Groups" ID="{1F8A649C-5DC9-48C9-8238-BEB84C119FFA}">
 							<PropertyList>
 								<Property Name="GroupType" Type="int16" Value="3"/>
 							</PropertyList>

@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{BDE67554-A09A-4DFE-B45B-8E6F1DDC3DDC}",
     "Language": "SFX",
-    "Hash": "{104296D0-ABF9-0C03-A627-0D6FEE2DA834}",
+    "Hash": "{07BF1A8C-FE20-0119-5D3B-32E0DF43AE7D}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -29,7 +29,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "Purrsuit_EngineActive_100325.wav",
-      "CachePath": "BA/{BA77102F-7C65-0382-2FAC-1D975A3A6B56}.wem"
+      "CachePath": "DA/{DA5E4D12-7DA4-D20C-0B13-1C63AAC68DF9}.wem"
      },
      {
       "Id": "620008065",
@@ -48,6 +48,14 @@
       "CachePath": "6E/{6E171529-86A1-C91B-94BC-B02C0F4BEBAC}.wem"
      },
      {
+      "Id": "710876569",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Petrosso_Purrsuit_HexFall_101625.wav",
+      "CachePath": "93/{93BB0E0B-402D-D2A6-3C7C-135563DB6500}.wem"
+     },
+     {
       "Id": "784363618",
       "Language": "SFX",
       "Streaming": "false",
@@ -62,8 +70,28 @@
       "Location": "Memory",
       "ShortName": "Purrsuit_EngineIdle_092825.wav",
       "CachePath": "AA/{AADB5433-1C35-DA67-8EB3-449F941B5308}.wem"
+     },
+     {
+      "Id": "909816928",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Petrosso_Purrsuit_GunSpin_101623.wav",
+      "CachePath": "2B/{2BE53C45-240D-7436-5AB1-B0F408D505DD}.wem"
      }
     ],
+    "Plugins": {
+     "Custom": [
+      {
+       "Id": "746077923",
+       "Name": "Gain (Custom)",
+       "ObjectPath": "\\Actor-Mixer Hierarchy\\Default Work Unit\\SFX\\Player\\Engine_Blend\\[Effect Slot [0]: (Gain)]\\Gain (Custom)",
+       "GUID": "{0CFCE1BF-072D-4789-979C-90E41C05F725}",
+       "LibName": "Wwise Gain",
+       "LibId": "9109507"
+      }
+     ]
+    },
     "Events": [
      {
       "Id": "1287408361",
@@ -80,6 +108,20 @@
       ]
      },
      {
+      "Id": "68412155",
+      "Name": "HexFall",
+      "ObjectPath": "\\Events\\Default Work Unit\\HexFall",
+      "GUID": "{D1875965-C486-4DF8-9662-2F2EF33F438A}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.5833333",
+      "DurationMax": "0.5833333",
+      "MediaRefs": [
+       {
+        "Id": "710876569"
+       }
+      ]
+     },
+     {
       "Id": "639345804",
       "Name": "Play_Engine",
       "ObjectPath": "\\Events\\Default Work Unit\\Play_Engine",
@@ -92,7 +134,14 @@
        {
         "Id": "885772130"
        }
-      ]
+      ],
+      "PluginRefs": {
+       "Custom": [
+        {
+         "Id": "746077923"
+        }
+       ]
+      }
      },
      {
       "Id": "2932040671",
@@ -103,10 +152,23 @@
       "SwitchContainers": [
        {
         "SwitchValue": {
-         "GroupType": "State",
-         "GroupId": "4091656514",
+         "GroupType": "Switch",
+         "GroupId": "3810827650",
+         "Id": "3604647259",
+         "GUID": "{E9930C1A-BA59-414E-8989-5A61BE75C30A}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "92941861"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "3810827650",
          "Id": "89505537",
-         "GUID": "{452BA14D-93B9-44AE-9709-75025895F7E9}"
+         "GUID": "{B6DE4E92-FE78-4F78-A702-CBD5398621F0}"
         },
         "Children": [
          {
@@ -136,19 +198,18 @@
           ]
          }
         ]
-       },
+       }
+      ]
+     },
+     {
+      "Id": "1029367460",
+      "Name": "Start_GunSpin",
+      "ObjectPath": "\\Events\\Default Work Unit\\Start_GunSpin",
+      "GUID": "{8DB4FEDF-EF68-418F-953D-770CBA1873C8}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
        {
-        "SwitchValue": {
-         "GroupType": "State",
-         "GroupId": "4091656514",
-         "Id": "3604647259",
-         "GUID": "{C9AA9764-2B39-4F63-A63F-EE7098B56CC4}"
-        },
-        "MediaRefs": [
-         {
-          "Id": "92941861"
-         }
-        ]
+        "Id": "909816928"
        }
       ]
      },
@@ -161,6 +222,16 @@
       "DurationType": "OneShot",
       "DurationMin": "0",
       "DurationMax": "0"
+     },
+     {
+      "Id": "4084347342",
+      "Name": "Stop_GunSpin",
+      "ObjectPath": "\\Events\\Default Work Unit\\Stop_GunSpin",
+      "GUID": "{F18CE46B-7C0A-426B-B7F5-FDE34FC0F3C1}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
      }
     ],
     "GameParameters": [
@@ -169,34 +240,12 @@
       "Name": "Bike_Speed",
       "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bike_Speed",
       "GUID": "{A594B6FC-32A5-406F-8589-03F43EE59BFC}"
-     }
-    ],
-    "StateGroups": [
+     },
      {
-      "Id": "4091656514",
-      "Name": "GameState",
-      "ObjectPath": "\\States\\Default Work Unit\\GameState",
-      "GUID": "{E7066319-4CDB-4653-A992-DCAD03A0F954}",
-      "States": [
-       {
-        "Id": "89505537",
-        "Name": "Gameplay",
-        "ObjectPath": "\\States\\Default Work Unit\\GameState\\Gameplay",
-        "GUID": "{452BA14D-93B9-44AE-9709-75025895F7E9}"
-       },
-       {
-        "Id": "748895195",
-        "Name": "None",
-        "ObjectPath": "\\States\\Default Work Unit\\GameState\\None",
-        "GUID": "{5AEAC134-5EF7-4F32-B9CD-D34BF383F491}"
-       },
-       {
-        "Id": "3604647259",
-        "Name": "MainMenu",
-        "ObjectPath": "\\States\\Default Work Unit\\GameState\\MainMenu",
-        "GUID": "{C9AA9764-2B39-4F63-A63F-EE7098B56CC4}"
-       }
-      ]
+      "Id": "2735935537",
+      "Name": "Pause_Music",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Pause_Music",
+      "GUID": "{4A3A3F5C-7CCB-4B60-B685-8DAC82D2A192}"
      }
     ],
     "SwitchGroups": [
@@ -219,10 +268,30 @@
         "GUID": "{555347A7-9A95-4810-ABA1-8B50B77A5B61}"
        }
       ]
+     },
+     {
+      "Id": "3810827650",
+      "Name": "Game_Switch",
+      "ObjectPath": "\\Switches\\Default Work Unit\\Game_Switch",
+      "GUID": "{CD633380-E677-43DD-A97C-3EBA20386E29}",
+      "Switches": [
+       {
+        "Id": "89505537",
+        "Name": "Gameplay",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Game_Switch\\Gameplay",
+        "GUID": "{B6DE4E92-FE78-4F78-A702-CBD5398621F0}"
+       },
+       {
+        "Id": "3604647259",
+        "Name": "MainMenu",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Game_Switch\\MainMenu",
+        "GUID": "{E9930C1A-BA59-414E-8989-5A61BE75C30A}"
+       }
+      ]
      }
     ]
    }
   ],
-  "FileHash": "{927D1FA8-CCA8-22F5-22BF-1E01F1EA3CA3}"
+  "FileHash": "{44D63FD1-7FFE-868E-B18E-DA98E0A25992}"
  }
 }

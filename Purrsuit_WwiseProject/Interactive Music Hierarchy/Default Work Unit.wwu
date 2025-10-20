@@ -9,7 +9,7 @@
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+							<ObjectRef Name="Music" ID="{0AC9FDE6-93F9-4BE4-AADC-A8EC60CECC42}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
 						</Reference>
 						<Reference Name="TransitionRoot">
 							<Custom>
@@ -170,31 +170,6 @@
 									</ObjectLists>
 								</MusicSegment>
 							</ChildrenList>
-							<StateInfo>
-								<StateGroupList>
-									<StateGroupInfo>
-										<StateGroupRef Name="GameState" ID="{E7066319-4CDB-4653-A992-DCAD03A0F954}"/>
-									</StateGroupInfo>
-								</StateGroupList>
-								<CustomStateList>
-									<CustomState>
-										<StateRef Name="Gameplay" ID="{452BA14D-93B9-44AE-9709-75025895F7E9}"/>
-										<CustomState Name="" ID="{CBDCFA76-6C15-4E81-B309-6765589F8C43}" ShortID="704075209">
-											<PropertyList>
-												<Property Name="Volume" Type="Real64" Value="-108"/>
-											</PropertyList>
-										</CustomState>
-									</CustomState>
-									<CustomState>
-										<StateRef Name="None" ID="{5AEAC134-5EF7-4F32-B9CD-D34BF383F491}"/>
-										<CustomState Name="" ID="{BF9D8BF8-985C-4B6D-81D9-8438FC0C1C6E}" ShortID="963622924"/>
-									</CustomState>
-									<CustomState>
-										<StateRef Name="MainMenu" ID="{C9AA9764-2B39-4F63-A63F-EE7098B56CC4}"/>
-										<CustomState Name="" ID="{116D0268-219E-489D-9293-A7EE964CB008}" ShortID="211163653"/>
-									</CustomState>
-								</CustomStateList>
-							</StateInfo>
 						</MusicPlaylistContainer>
 						<MusicSwitchContainer Name="GameplayDynamicMusic" ID="{CD652233-0080-4775-9EB5-DC31038D66EF}" ShortID="208124030">
 							<ReferenceList>
@@ -247,13 +222,13 @@
 														<Property Name="LoopCount" Type="int16" Value="0"/>
 													</PropertyList>
 													<ChildrenList>
-														<MusicPlaylistItem Name="" ID="{ADA70CB9-B89E-4F01-8BD4-DC88F550F1D2}" ShortID="662630417">
+														<MusicPlaylistItem Name="" ID="{E738E51F-4214-4228-9588-630AA4CBE637}" ShortID="861698682">
 															<PropertyList>
 																<Property Name="PlaylistItemType" Type="int16" Value="1"/>
 															</PropertyList>
 															<ReferenceList>
 																<Reference Name="Segment">
-																	<ObjectRef Name="Purrsuit_DynamicTrack_Mixdown_Slow_Remix" ID="{643710AF-1DBC-4789-9727-6921893ADCD2}" WorkUnitID="{E8847F85-934A-469C-BA95-66365AF2E2CA}"/>
+																	<ObjectRef Name="Purrsuit_DynamicTrack_Mixdown_Slow_Remix" ID="{D29A5D1A-3F2E-49B0-8A1B-099B7F388473}" WorkUnitID="{E8847F85-934A-469C-BA95-66365AF2E2CA}"/>
 																</Reference>
 															</ReferenceList>
 														</MusicPlaylistItem>
@@ -278,9 +253,9 @@
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
-										<MusicSegment Name="Purrsuit_DynamicTrack_Mixdown_Slow_Remix" ID="{643710AF-1DBC-4789-9727-6921893ADCD2}" ShortID="222283799">
+										<MusicSegment Name="Purrsuit_DynamicTrack_Mixdown_Slow_Remix" ID="{D29A5D1A-3F2E-49B0-8A1B-099B7F388473}" ShortID="245107560">
 											<PropertyList>
-												<Property Name="EndPosition" Type="Real64" Value="14779.5355350168"/>
+												<Property Name="EndPosition" Type="Real64" Value="14769.2290249433"/>
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
@@ -291,14 +266,14 @@
 												</Reference>
 											</ReferenceList>
 											<ChildrenList>
-												<MusicTrack Name="Purrsuit_DynamicTrack_Mixdown_Slow_Remix" ID="{95428CD6-A9FB-4D12-99FB-2A5690598AAC}" ShortID="552907799">
+												<MusicTrack Name="Purrsuit_DynamicTrack_Mixdown_Slow_Remix" ID="{F59471CA-2EC5-4908-A3AC-F3E8265BF5F3}" ShortID="850363638">
 													<ReferenceList>
 														<Reference Name="OutputBus">
 															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
 														</Reference>
 														<Reference Name="TransitionRoot">
 															<Custom>
-																<MusicTransition Name="Root" ID="{372AFAAA-9785-483B-9C24-EE70052DD083}">
+																<MusicTransition Name="Root" ID="{DFE7F4CF-79E0-4FC0-A888-F50D16F16D0E}">
 																	<PropertyList>
 																		<Property Name="IsFolder" Type="bool" Value="True"/>
 																	</PropertyList>
@@ -308,7 +283,7 @@
 														</Reference>
 													</ReferenceList>
 													<ChildrenList>
-														<AudioFileSource Name="Purrsuit_DynamicTrack_Mixdown_Slow_Remix" ID="{718C1B74-1376-4FA5-8455-DD90DAB8FE46}">
+														<AudioFileSource Name="Purrsuit_DynamicTrack_Mixdown_Slow_Remix" ID="{A2746848-F859-40B6-92D3-ABB51C2AE606}">
 															<Language>SFX</Language>
 															<AudioFile>Purrsuit_DynamicTrack_Mixdown_Slow_Remix.wav</AudioFile>
 															<MediaIDList>
@@ -320,18 +295,18 @@
 														<ObjectList Name="Sequences">
 															<Reference>
 																<Local>
-																	<MusicTrackSequence Name="" ID="{A533D31A-876E-48E0-915B-AA235A01AD83}">
+																	<MusicTrackSequence Name="" ID="{399973BD-484F-44E3-B57C-5F372359DC21}">
 																		<ObjectLists>
 																			<ObjectList Name="Clips">
 																				<Reference>
 																					<Local>
-																						<MusicClip Name="Purrsuit_DynamicTrack_Mixdown_Slow_Remix" ID="{5F5445B7-F5D0-4451-A9E2-0B5B4BBD5B3F}">
+																						<MusicClip Name="Purrsuit_DynamicTrack_Mixdown_Slow_Remix" ID="{556B6BC0-76CE-4579-B7BA-E60E9C1F96B1}">
 																							<PropertyList>
 																								<Property Name="EndTrimOffset" Type="Real64" Value="14769.2290249433"/>
 																								<Property Name="FadeInMode" Type="int16" Value="0"/>
 																								<Property Name="FadeOutMode" Type="int16" Value="0"/>
 																							</PropertyList>
-																							<AudioSourceRef Name="Purrsuit_DynamicTrack_Mixdown_Slow_Remix" ID="{718C1B74-1376-4FA5-8455-DD90DAB8FE46}"/>
+																							<AudioSourceRef Name="Purrsuit_DynamicTrack_Mixdown_Slow_Remix" ID="{A2746848-F859-40B6-92D3-ABB51C2AE606}"/>
 																						</MusicClip>
 																					</Local>
 																				</Reference>
@@ -348,16 +323,12 @@
 												<ObjectList Name="Cues">
 													<Reference>
 														<Local>
-															<MusicCue Name="Entry Cue" ID="{0C972777-4030-4316-9D03-B4486A94575A}">
-																<PropertyList>
-																	<Property Name="TimeMs" Type="Real64" Value="1.77635683940025E-15"/>
-																</PropertyList>
-															</MusicCue>
+															<MusicCue Name="Entry Cue" ID="{562A62D7-3B6F-4A31-B0A2-B35E66C4F50B}"/>
 														</Local>
 													</Reference>
 													<Reference>
 														<Local>
-															<MusicCue Name="Exit Cue" ID="{8B526D4F-DE45-4266-BBCD-8246EEEA0F6A}">
+															<MusicCue Name="Exit Cue" ID="{687BD30B-E824-4E7D-8800-47A8ACC02E6D}">
 																<PropertyList>
 																	<Property Name="CueType" Type="int16" Value="1"/>
 																	<Property Name="TimeMs" Type="Real64" Value="14769.2290249433"/>
@@ -369,31 +340,6 @@
 											</ObjectLists>
 										</MusicSegment>
 									</ChildrenList>
-									<StateInfo>
-										<StateGroupList>
-											<StateGroupInfo MusicSyncType="3">
-												<StateGroupRef Name="GameState" ID="{E7066319-4CDB-4653-A992-DCAD03A0F954}"/>
-											</StateGroupInfo>
-										</StateGroupList>
-										<CustomStateList>
-											<CustomState>
-												<StateRef Name="Gameplay" ID="{452BA14D-93B9-44AE-9709-75025895F7E9}"/>
-												<CustomState Name="" ID="{58F20201-DFF8-4C63-99FB-DDBDC14FFED3}" ShortID="110861380"/>
-											</CustomState>
-											<CustomState>
-												<StateRef Name="None" ID="{5AEAC134-5EF7-4F32-B9CD-D34BF383F491}"/>
-												<CustomState Name="" ID="{53E0569A-94BD-476D-860D-056341042155}" ShortID="656529115"/>
-											</CustomState>
-											<CustomState>
-												<StateRef Name="MainMenu" ID="{C9AA9764-2B39-4F63-A63F-EE7098B56CC4}"/>
-												<CustomState Name="" ID="{2B2BF6F4-E7EB-4D56-974B-6310DA1D0090}" ShortID="998773240">
-													<PropertyList>
-														<Property Name="Volume" Type="Real64" Value="-108"/>
-													</PropertyList>
-												</CustomState>
-											</CustomState>
-										</CustomStateList>
-									</StateInfo>
 								</MusicPlaylistContainer>
 								<MusicPlaylistContainer Name="Gameplay_Fast_Music" ID="{EC6491F8-A4E2-425A-98EF-1AFB5B03CB68}" ShortID="347385121">
 									<ReferenceList>
@@ -528,31 +474,6 @@
 											</ObjectLists>
 										</MusicSegment>
 									</ChildrenList>
-									<StateInfo>
-										<StateGroupList>
-											<StateGroupInfo MusicSyncType="3">
-												<StateGroupRef Name="GameState" ID="{E7066319-4CDB-4653-A992-DCAD03A0F954}"/>
-											</StateGroupInfo>
-										</StateGroupList>
-										<CustomStateList>
-											<CustomState>
-												<StateRef Name="Gameplay" ID="{452BA14D-93B9-44AE-9709-75025895F7E9}"/>
-												<CustomState Name="" ID="{45573079-C364-4DDE-97D7-4B164C0BDAE9}" ShortID="425281107"/>
-											</CustomState>
-											<CustomState>
-												<StateRef Name="None" ID="{5AEAC134-5EF7-4F32-B9CD-D34BF383F491}"/>
-												<CustomState Name="" ID="{7AEFD250-000A-4B5E-AAAF-7AA5E14ABA07}" ShortID="64045387"/>
-											</CustomState>
-											<CustomState>
-												<StateRef Name="MainMenu" ID="{C9AA9764-2B39-4F63-A63F-EE7098B56CC4}"/>
-												<CustomState Name="" ID="{DEEC988E-9C29-4616-95EF-85BB479E11F7}" ShortID="75369351">
-													<PropertyList>
-														<Property Name="Volume" Type="Real64" Value="-108"/>
-													</PropertyList>
-												</CustomState>
-											</CustomState>
-										</CustomStateList>
-									</StateInfo>
 								</MusicPlaylistContainer>
 							</ChildrenList>
 							<ObjectLists>
@@ -598,59 +519,70 @@
 											</MultiSwitchEntry>
 										</Local>
 									</Reference>
+									<Reference>
+										<Local>
+											<MultiSwitchEntry Name="" ID="{389C287D-E316-4987-80AE-24EA42B9B688}">
+												<ObjectLists>
+													<ObjectList Name="EntryPath">
+														<Reference>
+															<ObjectRef Name="Gameplay_Dynamic" ID="{8DAFBD96-D862-4E79-9EEB-9D5A8B1C5E2B}" WorkUnitID="{F9ACEF57-A3CA-49B0-943E-502E48256F8A}"/>
+														</Reference>
+													</ObjectList>
+												</ObjectLists>
+											</MultiSwitchEntry>
+										</Local>
+									</Reference>
+								</ObjectList>
+								<ObjectList Name="RTPC">
+									<Reference>
+										<Local>
+											<RTPC Name="" ID="{66CFF3FD-00F6-4320-BCAE-87AC0E6A4E86}" ShortID="244805074">
+												<PropertyList>
+													<Property Name="PropertyName" Type="string" Value="Lowpass"/>
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="ControlInput">
+														<ObjectRef Name="Pause_Music" ID="{4A3A3F5C-7CCB-4B60-B685-8DAC82D2A192}" WorkUnitID="{3019F29C-7D17-42D3-9B73-9AFA3155FD19}"/>
+													</Reference>
+													<Reference Name="Curve">
+														<Custom>
+															<Curve Name="" ID="{F1FA0266-538A-416D-A7EF-F736950857D4}">
+																<PropertyList>
+																	<Property Name="Flags" Type="int32" Value="65537"/>
+																</PropertyList>
+																<PointList>
+																	<Point>
+																		<XPos>0</XPos>
+																		<YPos>-100</YPos>
+																		<Flags>5</Flags>
+																	</Point>
+																	<Point>
+																		<XPos>100</XPos>
+																		<YPos>52</YPos>
+																		<Flags>37</Flags>
+																	</Point>
+																</PointList>
+															</Curve>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</RTPC>
+										</Local>
+									</Reference>
 								</ObjectList>
 							</ObjectLists>
 						</MusicSwitchContainer>
 					</ChildrenList>
-					<StateInfo>
-						<StateGroupList>
-							<StateGroupInfo>
-								<StateGroupRef Name="GameState" ID="{E7066319-4CDB-4653-A992-DCAD03A0F954}"/>
-							</StateGroupInfo>
-						</StateGroupList>
-						<CustomStateList>
-							<CustomState>
-								<StateRef Name="Gameplay" ID="{452BA14D-93B9-44AE-9709-75025895F7E9}"/>
-								<CustomState Name="" ID="{0CD0ECA8-617F-4541-808B-C292B6E358DE}" ShortID="726964907"/>
-							</CustomState>
-							<CustomState>
-								<StateRef Name="None" ID="{5AEAC134-5EF7-4F32-B9CD-D34BF383F491}"/>
-								<CustomState Name="" ID="{A98D35C3-761C-471B-9720-00409B54D10D}" ShortID="284251930"/>
-							</CustomState>
-							<CustomState>
-								<StateRef Name="MainMenu" ID="{C9AA9764-2B39-4F63-A63F-EE7098B56CC4}"/>
-								<CustomState Name="" ID="{A8095AC6-E88E-4215-94E9-081E493ED6F6}" ShortID="12551313"/>
-							</CustomState>
-						</CustomStateList>
-					</StateInfo>
 					<ObjectLists>
 						<ObjectList Name="Arguments">
 							<Reference>
-								<ObjectRef Name="GameState" ID="{E7066319-4CDB-4653-A992-DCAD03A0F954}" WorkUnitID="{D9057857-681C-4ED1-BAEB-A15B53CCAA5D}"/>
+								<ObjectRef Name="Game_Switch" ID="{CD633380-E677-43DD-A97C-3EBA20386E29}" WorkUnitID="{F9ACEF57-A3CA-49B0-943E-502E48256F8A}"/>
 							</Reference>
 						</ObjectList>
 						<ObjectList Name="Entries">
 							<Reference>
 								<Local>
-									<MultiSwitchEntry Name="" ID="{C8919E45-7F4D-4820-83ED-8D174DC2B918}">
-										<ReferenceList>
-											<Reference Name="AudioNode">
-												<ObjectRef Name="GameplayDynamicMusic" ID="{CD652233-0080-4775-9EB5-DC31038D66EF}" WorkUnitID="{E8847F85-934A-469C-BA95-66365AF2E2CA}"/>
-											</Reference>
-										</ReferenceList>
-										<ObjectLists>
-											<ObjectList Name="EntryPath">
-												<Reference>
-													<ObjectRef Name="Gameplay" ID="{452BA14D-93B9-44AE-9709-75025895F7E9}" WorkUnitID="{D9057857-681C-4ED1-BAEB-A15B53CCAA5D}"/>
-												</Reference>
-											</ObjectList>
-										</ObjectLists>
-									</MultiSwitchEntry>
-								</Local>
-							</Reference>
-							<Reference>
-								<Local>
-									<MultiSwitchEntry Name="" ID="{4F5952E2-B006-458B-BF78-589A721FBACB}">
+									<MultiSwitchEntry Name="" ID="{C0CDBE74-9D78-4516-86AB-58C5B537B3E1}">
 										<ReferenceList>
 											<Reference Name="AudioNode">
 												<ObjectRef Name="MainMenu_Music" ID="{B7D6FAC8-A8E2-4B59-82AE-D34AC30FD79E}" WorkUnitID="{E8847F85-934A-469C-BA95-66365AF2E2CA}"/>
@@ -659,7 +591,25 @@
 										<ObjectLists>
 											<ObjectList Name="EntryPath">
 												<Reference>
-													<ObjectRef Name="MainMenu" ID="{C9AA9764-2B39-4F63-A63F-EE7098B56CC4}" WorkUnitID="{D9057857-681C-4ED1-BAEB-A15B53CCAA5D}"/>
+													<ObjectRef Name="MainMenu" ID="{E9930C1A-BA59-414E-8989-5A61BE75C30A}" WorkUnitID="{F9ACEF57-A3CA-49B0-943E-502E48256F8A}"/>
+												</Reference>
+											</ObjectList>
+										</ObjectLists>
+									</MultiSwitchEntry>
+								</Local>
+							</Reference>
+							<Reference>
+								<Local>
+									<MultiSwitchEntry Name="" ID="{9E9952EE-E8D7-4C53-9DAE-A0358E9B193F}">
+										<ReferenceList>
+											<Reference Name="AudioNode">
+												<ObjectRef Name="GameplayDynamicMusic" ID="{CD652233-0080-4775-9EB5-DC31038D66EF}" WorkUnitID="{E8847F85-934A-469C-BA95-66365AF2E2CA}"/>
+											</Reference>
+										</ReferenceList>
+										<ObjectLists>
+											<ObjectList Name="EntryPath">
+												<Reference>
+													<ObjectRef Name="Gameplay" ID="{B6DE4E92-FE78-4F78-A702-CBD5398621F0}" WorkUnitID="{F9ACEF57-A3CA-49B0-943E-502E48256F8A}"/>
 												</Reference>
 											</ObjectList>
 										</ObjectLists>

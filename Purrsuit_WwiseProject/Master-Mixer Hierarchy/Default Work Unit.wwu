@@ -9,6 +9,22 @@
 							<ObjectRef Name="System" ID="{82E26A7C-7A1F-4C5E-92FB-3C782C845DF6}" WorkUnitID="{486979DC-DBDF-4E09-B4BE-BC543C19FB79}"/>
 						</Reference>
 					</ReferenceList>
+					<ChildrenList>
+						<Bus Name="Music" ID="{0AC9FDE6-93F9-4BE4-AADC-A8EC60CECC42}"/>
+						<Bus Name="SFX" ID="{297FD35F-FB44-425D-A504-F191AD0C28A8}">
+							<DuckingList>
+								<DuckItem>
+									<BusRef Name="Music" ID="{0AC9FDE6-93F9-4BE4-AADC-A8EC60CECC42}"/>
+									<DuckingParam>
+										<Volume>-6</Volume>
+										<FadeInTime>1</FadeInTime>
+										<FadeOutTime>1</FadeOutTime>
+										<FadeCurve>FadeLinear</FadeCurve>
+									</DuckingParam>
+								</DuckItem>
+							</DuckingList>
+						</Bus>
+					</ChildrenList>
 				</Bus>
 			</ChildrenList>
 		</WorkUnit>

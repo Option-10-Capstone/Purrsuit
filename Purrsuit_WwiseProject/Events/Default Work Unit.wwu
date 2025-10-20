@@ -50,6 +50,42 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Start_GunSpin" ID="{8DB4FEDF-EF68-418F-953D-770CBA1873C8}">
+					<ChildrenList>
+						<Action Name="" ID="{F781ADC1-E296-4D2D-84CB-71C4445AA016}" ShortID="804078889">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="GunSpin" ID="{6CA83B54-8A79-4023-8537-92BF72D2EEAF}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop_GunSpin" ID="{F18CE46B-7C0A-426B-B7F5-FDE34FC0F3C1}">
+					<ChildrenList>
+						<Action Name="" ID="{2FEA6CCD-A840-420F-B238-E30250DD1902}" ShortID="783075207">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="GunSpin" ID="{6CA83B54-8A79-4023-8537-92BF72D2EEAF}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="HexFall" ID="{D1875965-C486-4DF8-9662-2F2EF33F438A}">
+					<ChildrenList>
+						<Action Name="" ID="{CE3FD120-09E4-468B-BBA0-19798B23ED0D}" ShortID="680274948">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HexFall" ID="{47279F0E-9A46-49CD-A68D-0B2BC8F74076}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

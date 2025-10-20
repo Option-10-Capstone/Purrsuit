@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{B389F8C9-DF18-4457-8C79-95332084B9BD}" SchemaVersion="123">
 	<SoundcasterSessions>
-		<WorkUnit Name="Default Work Unit" ID="{B389F8C9-DF18-4457-8C79-95332084B9BD}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{B389F8C9-DF18-4457-8C79-95332084B9BD}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundcasterSession Name="Ducking test" ID="{F80E4130-8824-477C-8ECE-F044BC4EC44B}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="Play_Music" ID="{22F128CD-9966-4B15-87E0-E84EFEC9BC35}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}"/>
+							<Position X="0" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Gunshot" ID="{18706942-223A-4165-AE49-47BD11265F19}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="HexFall" ID="{D1875965-C486-4DF8-9662-2F2EF33F438A}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}"/>
+							<Position X="1" Y="1"/>
+						</Module>
+					</ModuleList>
+					<RTPCValueList ShowAll="true"/>
+					<CurrentStateList ShowAll="true"/>
+					<CurrentSwitchList ShowAll="true"/>
+				</SoundcasterSession>
+			</ChildrenList>
+		</WorkUnit>
 	</SoundcasterSessions>
 </WwiseDocument>

@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{C92D3CC9-6301-438A-26B3-7962479CF131}",
+    "Hash": "{49C6D9B9-F6D9-CC6B-AF58-DC1AC974A2C3}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -36,13 +36,31 @@
     },
     "Busses": [
      {
+      "Id": "393239870",
+      "Name": "SFX",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX",
+      "GUID": "{297FD35F-FB44-425D-A504-F191AD0C28A8}"
+     },
+     {
       "Id": "3803692087",
       "Name": "Master Audio Bus",
       "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus",
       "GUID": "{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}"
+     },
+     {
+      "Id": "3991942870",
+      "Name": "Music",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Music",
+      "GUID": "{0AC9FDE6-93F9-4BE4-AADC-A8EC60CECC42}"
      }
     ],
     "GameParameters": [
+     {
+      "Id": "1432903086",
+      "Name": "Gunshot_Playing",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Gunshot_Playing",
+      "GUID": "{8AEFD2E4-E526-47AB-89C1-FF28EFBB1472}"
+     },
      {
       "Id": "2047381990",
       "Name": "Bike_Speed",
@@ -54,34 +72,12 @@
       "Name": "Engine_Throttle",
       "ObjectPath": "\\Game Parameters\\Default Work Unit\\Engine_Throttle",
       "GUID": "{F96C15DF-9A60-4CF3-A410-C9F42AB65B53}"
-     }
-    ],
-    "StateGroups": [
+     },
      {
-      "Id": "4091656514",
-      "Name": "GameState",
-      "ObjectPath": "\\States\\Default Work Unit\\GameState",
-      "GUID": "{E7066319-4CDB-4653-A992-DCAD03A0F954}",
-      "States": [
-       {
-        "Id": "89505537",
-        "Name": "Gameplay",
-        "ObjectPath": "\\States\\Default Work Unit\\GameState\\Gameplay",
-        "GUID": "{452BA14D-93B9-44AE-9709-75025895F7E9}"
-       },
-       {
-        "Id": "748895195",
-        "Name": "None",
-        "ObjectPath": "\\States\\Default Work Unit\\GameState\\None",
-        "GUID": "{5AEAC134-5EF7-4F32-B9CD-D34BF383F491}"
-       },
-       {
-        "Id": "3604647259",
-        "Name": "MainMenu",
-        "ObjectPath": "\\States\\Default Work Unit\\GameState\\MainMenu",
-        "GUID": "{C9AA9764-2B39-4F63-A63F-EE7098B56CC4}"
-       }
-      ]
+      "Id": "2735935537",
+      "Name": "Pause_Music",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Pause_Music",
+      "GUID": "{4A3A3F5C-7CCB-4B60-B685-8DAC82D2A192}"
      }
     ],
     "SwitchGroups": [
@@ -104,10 +100,30 @@
         "GUID": "{555347A7-9A95-4810-ABA1-8B50B77A5B61}"
        }
       ]
+     },
+     {
+      "Id": "3810827650",
+      "Name": "Game_Switch",
+      "ObjectPath": "\\Switches\\Default Work Unit\\Game_Switch",
+      "GUID": "{CD633380-E677-43DD-A97C-3EBA20386E29}",
+      "Switches": [
+       {
+        "Id": "89505537",
+        "Name": "Gameplay",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Game_Switch\\Gameplay",
+        "GUID": "{B6DE4E92-FE78-4F78-A702-CBD5398621F0}"
+       },
+       {
+        "Id": "3604647259",
+        "Name": "MainMenu",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Game_Switch\\MainMenu",
+        "GUID": "{E9930C1A-BA59-414E-8989-5A61BE75C30A}"
+       }
+      ]
      }
     ]
    }
   ],
-  "FileHash": "{AEAD9D88-22B0-0857-3AD0-67489FF8793D}"
+  "FileHash": "{326EDDED-A4F3-7417-F310-AB4D45BE4CF4}"
  }
 }
