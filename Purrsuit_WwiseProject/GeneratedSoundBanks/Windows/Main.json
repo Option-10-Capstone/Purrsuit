@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{BDE67554-A09A-4DFE-B45B-8E6F1DDC3DDC}",
     "Language": "SFX",
-    "Hash": "{07BF1A8C-FE20-0119-5D3B-32E0DF43AE7D}",
+    "Hash": "{83960514-DA5D-E659-06C7-2A09E171BF46}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -24,12 +24,44 @@
       "CachePath": "FC/{FC977E8A-9CD8-B9B5-18B3-DDF73A32CE6A}.wem"
      },
      {
+      "Id": "194008729",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "UITransition.wav",
+      "CachePath": "68/{6892E8AB-1BFF-DC58-1499-373D13FDDF1B}.wem"
+     },
+     {
       "Id": "300041841",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "Purrsuit_EngineActive_100325.wav",
       "CachePath": "DA/{DA5E4D12-7DA4-D20C-0B13-1C63AAC68DF9}.wem"
+     },
+     {
+      "Id": "341708243",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Hover.wav",
+      "CachePath": "50/{50BFCA09-60D6-690B-904D-F49E3C3FF91C}.wem"
+     },
+     {
+      "Id": "367754194",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "TrackStaticAmbience.wav",
+      "CachePath": "A8/{A83DC352-F6FA-C4C3-3508-774DACA43C42}.wem"
+     },
+     {
+      "Id": "545257656",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Select.wav",
+      "CachePath": "C2/{C2BC3A80-CAFD-504A-1997-FF7C0882B6D6}.wem"
      },
      {
       "Id": "620008065",
@@ -118,6 +150,18 @@
       "MediaRefs": [
        {
         "Id": "710876569"
+       }
+      ]
+     },
+     {
+      "Id": "278617630",
+      "Name": "Play_Ambience",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_Ambience",
+      "GUID": "{F52E1054-DD5E-4F01-BD2E-9A2816341986}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "367754194"
        }
       ]
      },
@@ -232,6 +276,48 @@
       "DurationType": "OneShot",
       "DurationMin": "0",
       "DurationMax": "0"
+     },
+     {
+      "Id": "199363535",
+      "Name": "UiHover",
+      "ObjectPath": "\\Events\\Default Work Unit\\UiHover",
+      "GUID": "{35C08B22-6E81-4BFD-AE9A-7EEC3C82956B}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.0953062",
+      "DurationMax": "1.0953062",
+      "MediaRefs": [
+       {
+        "Id": "341708243"
+       }
+      ]
+     },
+     {
+      "Id": "1816659375",
+      "Name": "UiSelect",
+      "ObjectPath": "\\Events\\Default Work Unit\\UiSelect",
+      "GUID": "{9BBBC7CD-C2D2-46B1-AFA0-2A309981709B}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.37498868",
+      "DurationMax": "0.37498868",
+      "MediaRefs": [
+       {
+        "Id": "545257656"
+       }
+      ]
+     },
+     {
+      "Id": "1472097990",
+      "Name": "UiTransition",
+      "ObjectPath": "\\Events\\Default Work Unit\\UiTransition",
+      "GUID": "{BCB66330-B73F-464C-97F7-80E7D5506EA0}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.8749887",
+      "DurationMax": "0.8749887",
+      "MediaRefs": [
+       {
+        "Id": "194008729"
+       }
+      ]
      }
     ],
     "GameParameters": [
@@ -292,6 +378,6 @@
     ]
    }
   ],
-  "FileHash": "{44D63FD1-7FFE-868E-B18E-DA98E0A25992}"
+  "FileHash": "{C68809E6-85F2-9962-1858-1EC3781EF2E1}"
  }
 }

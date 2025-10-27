@@ -504,6 +504,119 @@
 										<ActiveSource Name="Petrosso_Purrsuit_HexFall_101625" ID="{9E0E4DFE-277C-4210-804E-0B60894199B8}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
+								<Sound Name="TrackStaticAmbience" ID="{754D8DAB-BFAB-48D0-B6ED-D17486A3FACA}" ShortID="137183324">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-8</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="TrackStaticAmbience" ID="{135191F8-A365-4A1A-B5E6-2113F8174B53}">
+											<PropertyList>
+												<Property Name="CrossfadeDuration" Type="Real64" Value="1625"/>
+												<Property Name="LoopBegin" Type="Real64" Value="0.999"/>
+												<Property Name="LoopEnd" Type="Real64" Value="46.08205"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>TrackStaticAmbience.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="367754194"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="TrackStaticAmbience" ID="{135191F8-A365-4A1A-B5E6-2113F8174B53}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="Ui" ID="{C08081CC-C557-43ED-A9C8-AED394A0FDB2}" ShortID="664675591">
+							<ChildrenList>
+								<Sound Name="UiSelect" ID="{B4AF3F49-E953-4A3E-AEF1-898709037073}" ShortID="391220648">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Select" ID="{0534437D-1B0D-469B-BDC5-5611A2F9578A}">
+											<Language>SFX</Language>
+											<AudioFile>Select.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="545257656"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Select" ID="{0534437D-1B0D-469B-BDC5-5611A2F9578A}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="UiTransition" ID="{2923FFDD-6564-4996-A57F-1692B1604F68}" ShortID="281211233">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="UITransition" ID="{96B9F873-633C-4687-921F-DD3FBDEAD63D}">
+											<Language>SFX</Language>
+											<AudioFile>UITransition.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="194008729"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="UITransition" ID="{96B9F873-633C-4687-921F-DD3FBDEAD63D}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="UiHover" ID="{DB527E39-7A73-4F37-969F-56138ED593C9}" ShortID="139706422">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-5</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Hover" ID="{A614ABD8-AE3B-4186-B4D4-D91764890C83}">
+											<Language>SFX</Language>
+											<AudioFile>Hover.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="341708243"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Hover" ID="{A614ABD8-AE3B-4186-B4D4-D91764890C83}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
 							</ChildrenList>
 						</Folder>
 					</ChildrenList>

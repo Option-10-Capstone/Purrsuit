@@ -86,6 +86,50 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="UiSelect" ID="{9BBBC7CD-C2D2-46B1-AFA0-2A309981709B}">
+					<ChildrenList>
+						<Action Name="" ID="{73616692-6792-45E6-8CB0-888C33BA466C}" ShortID="1000241591">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="UiSelect" ID="{B4AF3F49-E953-4A3E-AEF1-898709037073}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="UiTransition" ID="{BCB66330-B73F-464C-97F7-80E7D5506EA0}">
+					<ChildrenList>
+						<Action Name="" ID="{32B26E5D-7258-4F4E-A7C8-B333BAFCEFB4}" ShortID="333088075">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="UiTransition" ID="{2923FFDD-6564-4996-A57F-1692B1604F68}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="UiHover" ID="{35C08B22-6E81-4BFD-AE9A-7EEC3C82956B}">
+					<ChildrenList>
+						<Action Name="" ID="{ACF3C389-380C-48F3-BDCD-B24DF085789D}" ShortID="841106080">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="UiHover" ID="{DB527E39-7A73-4F37-969F-56138ED593C9}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Ambience" ID="{F52E1054-DD5E-4F01-BD2E-9A2816341986}">
+					<ChildrenList>
+						<Action Name="" ID="{191F668D-1E30-4416-B04D-BE6F8E1800D9}" ShortID="537427875">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="TrackStaticAmbience" ID="{754D8DAB-BFAB-48D0-B6ED-D17486A3FACA}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

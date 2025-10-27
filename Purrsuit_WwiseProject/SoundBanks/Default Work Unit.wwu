@@ -9,9 +9,13 @@
 						<ObjectRef Name="Start_GunSpin" ID="{8DB4FEDF-EF68-418F-953D-770CBA1873C8}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Stop_GunSpin" ID="{F18CE46B-7C0A-426B-B7F5-FDE34FC0F3C1}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_Engine" ID="{89A05D4B-A769-45A0-8E74-A4AA462940B1}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="UiTransition" ID="{BCB66330-B73F-464C-97F7-80E7D5506EA0}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="UiSelect" ID="{9BBBC7CD-C2D2-46B1-AFA0-2A309981709B}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Stop_Engine" ID="{4B768BBC-521D-46F9-A474-BB0D3B0846E7}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_Music" ID="{22F128CD-9966-4B15-87E0-E84EFEC9BC35}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="UiHover" ID="{35C08B22-6E81-4BFD-AE9A-7EEC3C82956B}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="HexFall" ID="{D1875965-C486-4DF8-9662-2F2EF33F438A}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Ambience" ID="{F52E1054-DD5E-4F01-BD2E-9A2816341986}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
 					</ObjectInclusionList>
 					<ObjectExclusionList/>
 					<GameSyncExclusionList/>
