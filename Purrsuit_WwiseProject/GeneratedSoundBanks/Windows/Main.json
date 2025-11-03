@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{BDE67554-A09A-4DFE-B45B-8E6F1DDC3DDC}",
     "Language": "SFX",
-    "Hash": "{83960514-DA5D-E659-06C7-2A09E171BF46}",
+    "Hash": "{3561A5D7-B003-FB44-F635-4F9167948A18}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -54,6 +54,14 @@
       "Location": "Memory",
       "ShortName": "TrackStaticAmbience.wav",
       "CachePath": "A8/{A83DC352-F6FA-C4C3-3508-774DACA43C42}.wem"
+     },
+     {
+      "Id": "367945026",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "CatCrunch.wav",
+      "CachePath": "E8/{E8943BB2-F4C8-1EE3-E336-54419EC1157C}.wem"
      },
      {
       "Id": "545257656",
@@ -186,6 +194,20 @@
         }
        ]
       }
+     },
+     {
+      "Id": "1652591690",
+      "Name": "Play_HexDamage",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_HexDamage",
+      "GUID": "{9496C6EE-4D57-40D1-8A38-C87356E7B695}",
+      "DurationType": "OneShot",
+      "DurationMin": "54.587845",
+      "DurationMax": "54.587845",
+      "MediaRefs": [
+       {
+        "Id": "367945026"
+       }
+      ]
      },
      {
       "Id": "2932040671",
@@ -378,6 +400,6 @@
     ]
    }
   ],
-  "FileHash": "{C68809E6-85F2-9962-1858-1EC3781EF2E1}"
+  "FileHash": "{FE51186D-7F36-90BA-8AC0-8767B8BB384E}"
  }
 }

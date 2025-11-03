@@ -130,6 +130,17 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Play_HexDamage" ID="{9496C6EE-4D57-40D1-8A38-C87356E7B695}">
+					<ChildrenList>
+						<Action Name="" ID="{26C90EFB-F563-4E99-AA4A-4D4BDC79890C}" ShortID="272385352">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HexDamage" ID="{47A8CD7B-4867-464B-B7EF-25F073D04D04}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

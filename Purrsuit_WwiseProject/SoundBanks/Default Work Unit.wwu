@@ -5,6 +5,7 @@
 			<ChildrenList>
 				<SoundBank Name="Main" ID="{BDE67554-A09A-4DFE-B45B-8E6F1DDC3DDC}">
 					<ObjectInclusionList>
+						<ObjectRef Name="Play_HexDamage" ID="{9496C6EE-4D57-40D1-8A38-C87356E7B695}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Gunshot" ID="{18706942-223A-4165-AE49-47BD11265F19}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Start_GunSpin" ID="{8DB4FEDF-EF68-418F-953D-770CBA1873C8}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Stop_GunSpin" ID="{F18CE46B-7C0A-426B-B7F5-FDE34FC0F3C1}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>

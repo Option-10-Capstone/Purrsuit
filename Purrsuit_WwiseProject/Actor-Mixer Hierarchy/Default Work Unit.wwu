@@ -540,6 +540,28 @@
 										<ActiveSource Name="TrackStaticAmbience" ID="{135191F8-A365-4A1A-B5E6-2113F8174B53}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
+								<Sound Name="HexDamage" ID="{47A8CD7B-4867-464B-B7EF-25F073D04D04}" ShortID="908848679">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="CatCrunch" ID="{4E6F2F56-B543-40B9-95F9-892A3D3999BF}">
+											<Language>SFX</Language>
+											<AudioFile>CatCrunch.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="367945026"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="CatCrunch" ID="{4E6F2F56-B543-40B9-95F9-892A3D3999BF}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
 							</ChildrenList>
 						</Folder>
 						<Folder Name="Ui" ID="{C08081CC-C557-43ED-A9C8-AED394A0FDB2}" ShortID="664675591">
