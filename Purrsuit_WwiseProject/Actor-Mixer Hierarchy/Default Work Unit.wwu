@@ -478,6 +478,248 @@
 										</Sound>
 									</ChildrenList>
 								</Folder>
+								<Sound Name="Purrsuit_WheelsActive_093025" ID="{55636F7D-D903-463F-8B67-AB2CDE8F4337}" ShortID="242229127">
+									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>19</Value>
+											</ValueList>
+										</Property>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>44</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Purrsuit_WheelsActive_093025" ID="{93003293-A2B7-4180-8831-F688F0A5BD81}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.329791586965186"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Purrsuit_WheelsActive_093025.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="1009589527"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{4308220B-8964-4E96-B998-79C0C2BC18AA}" ShortID="917378452">
+														<ReferenceList>
+															<Reference Name="Effect" PluginName="Wwise Matrix Reverb" CompanyID="0" PluginID="115" PluginType="3">
+																<ObjectRef Name="Underground_Parking1" ID="{8DA66AA3-6CA0-41A0-B7A2-BB6FCABFCDA8}" WorkUnitID="{E8613F7D-BAD3-45CD-A3ED-505576F31277}"/>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+										<ObjectList Name="RTPC">
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{F2E6C9AD-836E-458D-A580-EB53856DBD32}" ShortID="437421338">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Pitch"/>
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="Bike_Speed" ID="{A594B6FC-32A5-406F-8589-03F43EE59BFC}" WorkUnitID="{3019F29C-7D17-42D3-9B73-9AFA3155FD19}"/>
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{5BBBA21C-1341-401D-AC88-0B565A4D70E5}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="65537"/>
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>-1024</YPos>
+																				<Flags>5</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>9.39086</XPos>
+																				<YPos>-917</YPos>
+																				<Flags>0</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>14.86842</XPos>
+																				<YPos>974</YPos>
+																				<Flags>0</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>100</XPos>
+																				<YPos>2040</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{48E25267-0223-4D37-94B7-4A93450742D7}" ShortID="604754318">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Highpass"/>
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="Bike_Speed" ID="{A594B6FC-32A5-406F-8589-03F43EE59BFC}" WorkUnitID="{3019F29C-7D17-42D3-9B73-9AFA3155FD19}"/>
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{D53F6119-71B5-437C-84A6-C515996CF015}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="65537"/>
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>-100</YPos>
+																				<Flags>5</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>10.40609</XPos>
+																				<YPos>-100</YPos>
+																				<Flags>0</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>53.2236842105263</XPos>
+																				<YPos>-58</YPos>
+																				<Flags>0</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>100</XPos>
+																				<YPos>-43</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{65A6B671-B162-41E4-A12C-D833A3F2F69A}" ShortID="156697270">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Volume"/>
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="Bike_Speed" ID="{A594B6FC-32A5-406F-8589-03F43EE59BFC}" WorkUnitID="{3019F29C-7D17-42D3-9B73-9AFA3155FD19}"/>
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{EDBADC96-B29B-456E-A252-F0A45021AE16}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3"/>
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>-200</YPos>
+																				<Flags>5</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>9.39948</XPos>
+																				<YPos>-200</YPos>
+																				<Flags>0</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>11.4882506527415</XPos>
+																				<YPos>-0.0610045562402749</YPos>
+																				<Flags>0</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>100</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="Purrsuit_WheelsActive_093025" ID="{93003293-A2B7-4180-8831-F688F0A5BD81}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Petrosso_Purrsuit_CollisionExplode_101625" ID="{D9015912-5284-489E-A185-E2584770BEA7}" ShortID="897151451">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-10</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Petrosso_Purrsuit_CollisionExplode_101625" ID="{7B615815-F176-4238-9B23-0B113FAEA4ED}">
+											<Language>SFX</Language>
+											<AudioFile>Petrosso_Purrsuit_CollisionExplode_101625.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="491793087"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Petrosso_Purrsuit_CollisionExplode_101625" ID="{7B615815-F176-4238-9B23-0B113FAEA4ED}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Purrsuit_CollisionLight_092825" ID="{4A8F151F-9867-4EA4-B27D-D231ED405010}" ShortID="697892186">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Purrsuit_CollisionLight_092825" ID="{327EC890-1290-4EEA-A6BB-4DE6F1AACB18}">
+											<Language>SFX</Language>
+											<AudioFile>Purrsuit_CollisionLight_092825.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="614139145"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Purrsuit_CollisionLight_092825" ID="{327EC890-1290-4EEA-A6BB-4DE6F1AACB18}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
 							</ChildrenList>
 						</Folder>
 						<Folder Name="Environment" ID="{EB65FC12-72FD-44D4-AEE7-EDBFB25FAC90}" ShortID="383368551">
@@ -540,7 +782,7 @@
 										<ActiveSource Name="TrackStaticAmbience" ID="{135191F8-A365-4A1A-B5E6-2113F8174B53}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
-								<Sound Name="HexDamage" ID="{47A8CD7B-4867-464B-B7EF-25F073D04D04}" ShortID="908848679">
+								<Sound Name="RevLaunch" ID="{2923FFDD-6564-4996-A57F-1692B1604F68}" ShortID="281211233">
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
@@ -550,16 +792,72 @@
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
-										<AudioFileSource Name="CatCrunch" ID="{4E6F2F56-B543-40B9-95F9-892A3D3999BF}">
+										<AudioFileSource Name="UITransition" ID="{96B9F873-633C-4687-921F-DD3FBDEAD63D}">
 											<Language>SFX</Language>
-											<AudioFile>CatCrunch.wav</AudioFile>
+											<AudioFile>UITransition.wav</AudioFile>
 											<MediaIDList>
-												<MediaID ID="367945026"/>
+												<MediaID ID="194008729"/>
 											</MediaIDList>
 										</AudioFileSource>
 									</ChildrenList>
 									<ActiveSourceList>
-										<ActiveSource Name="CatCrunch" ID="{4E6F2F56-B543-40B9-95F9-892A3D3999BF}" Platform="Linked"/>
+										<ActiveSource Name="UITransition" ID="{96B9F873-633C-4687-921F-DD3FBDEAD63D}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="RevStartCountdown" ID="{54F5B361-A008-4C1B-8B54-4A34B12A249C}" ShortID="376822004">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>5</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="RevStartCountdown" ID="{0EEC452C-21D2-4A6C-8BA3-966AB233FA91}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.148337022755474"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.402"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>RevStartCountdown.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="345790521"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="RevStartCountdown" ID="{0EEC452C-21D2-4A6C-8BA3-966AB233FA91}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Petrosso_Purrsuit_HexDamage_110125" ID="{2710450A-0D54-41CF-B696-565B734F4BE5}" ShortID="268377987">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Petrosso_Purrsuit_HexDamage_110125" ID="{D0CEBDC4-0DCC-449C-938A-69E8D689A3C6}">
+											<Language>SFX</Language>
+											<AudioFile>Petrosso_Purrsuit_HexDamage_110125.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="572332400"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Petrosso_Purrsuit_HexDamage_110125" ID="{D0CEBDC4-0DCC-449C-938A-69E8D689A3C6}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
 							</ChildrenList>
@@ -586,28 +884,6 @@
 									</ChildrenList>
 									<ActiveSourceList>
 										<ActiveSource Name="Select" ID="{0534437D-1B0D-469B-BDC5-5611A2F9578A}" Platform="Linked"/>
-									</ActiveSourceList>
-								</Sound>
-								<Sound Name="UiTransition" ID="{2923FFDD-6564-4996-A57F-1692B1604F68}" ShortID="281211233">
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
-										</Reference>
-									</ReferenceList>
-									<ChildrenList>
-										<AudioFileSource Name="UITransition" ID="{96B9F873-633C-4687-921F-DD3FBDEAD63D}">
-											<Language>SFX</Language>
-											<AudioFile>UITransition.wav</AudioFile>
-											<MediaIDList>
-												<MediaID ID="194008729"/>
-											</MediaIDList>
-										</AudioFileSource>
-									</ChildrenList>
-									<ActiveSourceList>
-										<ActiveSource Name="UITransition" ID="{96B9F873-633C-4687-921F-DD3FBDEAD63D}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="UiHover" ID="{DB527E39-7A73-4F37-969F-56138ED593C9}" ShortID="139706422">

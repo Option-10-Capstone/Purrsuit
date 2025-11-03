@@ -97,12 +97,12 @@
 						</Action>
 					</ChildrenList>
 				</Event>
-				<Event Name="UiTransition" ID="{BCB66330-B73F-464C-97F7-80E7D5506EA0}">
+				<Event Name="RevLaunch" ID="{BCB66330-B73F-464C-97F7-80E7D5506EA0}">
 					<ChildrenList>
 						<Action Name="" ID="{32B26E5D-7258-4F4E-A7C8-B333BAFCEFB4}" ShortID="333088075">
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="UiTransition" ID="{2923FFDD-6564-4996-A57F-1692B1604F68}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+									<ObjectRef Name="RevLaunch" ID="{2923FFDD-6564-4996-A57F-1692B1604F68}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
@@ -130,12 +130,73 @@
 						</Action>
 					</ChildrenList>
 				</Event>
-				<Event Name="Play_HexDamage" ID="{9496C6EE-4D57-40D1-8A38-C87356E7B695}">
+				<Event Name="Stop_Ambience" ID="{FB11DD5C-2545-4502-BEAA-D77D782658BB}">
 					<ChildrenList>
-						<Action Name="" ID="{26C90EFB-F563-4E99-AA4A-4D4BDC79890C}" ShortID="272385352">
+						<Action Name="" ID="{5351BF52-B69F-443A-B93F-7EAFC4A21800}" ShortID="849209096">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="HexDamage" ID="{47A8CD7B-4867-464B-B7EF-25F073D04D04}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+									<ObjectRef Name="TrackStaticAmbience" ID="{754D8DAB-BFAB-48D0-B6ED-D17486A3FACA}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Start_Wheels" ID="{12DBBAC4-14A5-4F95-89BD-40D7F8426177}">
+					<ChildrenList>
+						<Action Name="" ID="{AB42B613-821F-4B22-96FF-E2AE0D592D41}" ShortID="107356279">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Purrsuit_WheelsActive_093025" ID="{55636F7D-D903-463F-8B67-AB2CDE8F4337}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Explode" ID="{952B15D0-A733-442C-B6FF-64A5D20C64D8}">
+					<ChildrenList>
+						<Action Name="" ID="{01990254-1D08-4ACF-96B9-49404E467136}" ShortID="519191529">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Petrosso_Purrsuit_CollisionExplode_101625" ID="{D9015912-5284-489E-A185-E2584770BEA7}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop_Wheels" ID="{E8F324E7-DD87-4FC7-8CE1-1770C25F3330}">
+					<ChildrenList>
+						<Action Name="" ID="{00CCB7C4-B585-49DB-88F1-85D3A4CDD233}" ShortID="143802762">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Purrsuit_WheelsActive_093025" ID="{55636F7D-D903-463F-8B67-AB2CDE8F4337}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="RevStartCountdown" ID="{0936D053-DA39-43AC-84C2-A809F1F76449}">
+					<ChildrenList>
+						<Action Name="" ID="{D8720B98-4D44-4C34-9576-B8FD4CE6A4AB}" ShortID="320831422">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="RevStartCountdown" ID="{54F5B361-A008-4C1B-8B54-4A34B12A249C}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="HexDamage" ID="{57EE043F-C18D-4056-8D2A-59F859A03140}">
+					<ChildrenList>
+						<Action Name="" ID="{8C0477B5-EF3C-4130-B983-238BC54A28D9}" ShortID="629120023">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Petrosso_Purrsuit_HexDamage_110125" ID="{2710450A-0D54-41CF-B696-565B734F4BE5}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>

@@ -22,6 +22,21 @@
 					<CurrentStateList ShowAll="true"/>
 					<CurrentSwitchList ShowAll="true"/>
 				</SoundcasterSession>
+				<SoundcasterSession Name="Hex" ID="{241C5F00-9790-42FD-9C20-ACC9CDA74031}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="HexDamage" ID="{57EE043F-C18D-4056-8D2A-59F859A03140}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="HexFall" ID="{D1875965-C486-4DF8-9662-2F2EF33F438A}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}"/>
+							<Position X="1" Y="1"/>
+						</Module>
+					</ModuleList>
+					<RTPCValueList ShowAll="true"/>
+					<CurrentStateList ShowAll="true"/>
+					<CurrentSwitchList ShowAll="true"/>
+				</SoundcasterSession>
 			</ChildrenList>
 		</WorkUnit>
 	</SoundcasterSessions>
