@@ -1,7 +1,15 @@
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	1514330293	RTPC_Volume			\Default Work Unit\RTPC_Volume	
+	2378823330	RTPC_MusicVolume			\Default Work Unit\RTPC_MusicVolume	
+	2644490154	RTPC_SFXVolume			\Default Work Unit\RTPC_SFXVolume	
+	3141145287	RTPC_UIVolume			\Default Work Unit\RTPC_UIVolume	
+
 Audio Bus	ID	Name			Wwise Object Path	Notes
+	374987273	MusicMain			\Default Work Unit\Master Audio Bus\MusicMain	
 	393239870	SFX			\Default Work Unit\Master Audio Bus\SFX	
+	1551306167	UI			\Default Work Unit\Master Audio Bus\UI	
+	1754107905	SFXMain			\Default Work Unit\Master Audio Bus\SFXMain	
 	3803692087	Master Audio Bus			\Default Work Unit\Master Audio Bus	
-	3991942870	Music			\Default Work Unit\Master Audio Bus\Music	
 
 Audio Devices	ID	Name	Type				Notes
 	2317455096	No_Output	No Output			

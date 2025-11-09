@@ -13,7 +13,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+											<ObjectRef Name="SFXMain" ID="{923B80FA-5334-4897-A55A-91B65C2D1FE7}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -56,7 +56,7 @@
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
 												</Reference>
 												<Reference Name="OutputBus">
-													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+													<ObjectRef Name="SFXMain" ID="{923B80FA-5334-4897-A55A-91B65C2D1FE7}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
 												</Reference>
 											</ReferenceList>
 											<ChildrenList>
@@ -454,7 +454,7 @@
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
 												</Reference>
 												<Reference Name="OutputBus">
-													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+													<ObjectRef Name="SFXMain" ID="{923B80FA-5334-4897-A55A-91B65C2D1FE7}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
 												</Reference>
 											</ReferenceList>
 											<ChildrenList>
@@ -760,7 +760,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+											<ObjectRef Name="SFXMain" ID="{923B80FA-5334-4897-A55A-91B65C2D1FE7}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -870,7 +870,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+											<ObjectRef Name="UI" ID="{74D58D68-DA9B-4A9E-9A63-61380EE44760}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -886,6 +886,28 @@
 										<ActiveSource Name="Select" ID="{0534437D-1B0D-469B-BDC5-5611A2F9578A}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
+								<Sound Name="UiTransition" ID="{2923FFDD-6564-4996-A57F-1692B1604F68}" ShortID="281211233">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFXMain" ID="{923B80FA-5334-4897-A55A-91B65C2D1FE7}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="UITransition" ID="{96B9F873-633C-4687-921F-DD3FBDEAD63D}">
+											<Language>SFX</Language>
+											<AudioFile>UITransition.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="194008729"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="UITransition" ID="{96B9F873-633C-4687-921F-DD3FBDEAD63D}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
 								<Sound Name="UiHover" ID="{DB527E39-7A73-4F37-969F-56138ED593C9}" ShortID="139706422">
 									<PropertyList>
 										<Property Name="Volume" Type="Real64">
@@ -899,7 +921,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+											<ObjectRef Name="UI" ID="{74D58D68-DA9B-4A9E-9A63-61380EE44760}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>

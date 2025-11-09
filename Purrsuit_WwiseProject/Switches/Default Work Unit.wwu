@@ -12,12 +12,6 @@
 						<Switch Name="Intense" ID="{555347A7-9A95-4810-ABA1-8B50B77A5B61}"/>
 					</ChildrenList>
 				</SwitchGroup>
-				<SwitchGroup Name="Game_Switch" ID="{CD633380-E677-43DD-A97C-3EBA20386E29}">
-					<ChildrenList>
-						<Switch Name="MainMenu" ID="{E9930C1A-BA59-414E-8989-5A61BE75C30A}"/>
-						<Switch Name="Gameplay" ID="{B6DE4E92-FE78-4F78-A702-CBD5398621F0}"/>
-					</ChildrenList>
-				</SwitchGroup>
 			</ChildrenList>
 		</WorkUnit>
 	</Switches>

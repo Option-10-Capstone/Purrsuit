@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{BDE67554-A09A-4DFE-B45B-8E6F1DDC3DDC}",
     "Language": "SFX",
-    "Hash": "{18223754-D374-20E5-853E-A041A98185D0}",
+    "Hash": "{B90ADD54-370C-8AF3-B5D9-67C54EA2A30E}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -48,14 +48,6 @@
       "CachePath": "50/{50BFCA09-60D6-690B-904D-F49E3C3FF91C}.wem"
      },
      {
-      "Id": "345790521",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "RevStartCountdown.wav",
-      "CachePath": "F5/{F528D745-B3EE-ACD2-9576-4107765286B9}.wem"
-     },
-     {
       "Id": "367754194",
       "Language": "SFX",
       "Streaming": "false",
@@ -64,12 +56,12 @@
       "CachePath": "A8/{A83DC352-F6FA-C4C3-3508-774DACA43C42}.wem"
      },
      {
-      "Id": "491793087",
+      "Id": "367945026",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
-      "ShortName": "Petrosso_Purrsuit_CollisionExplode_101625.wav",
-      "CachePath": "77/{776A8103-930F-5440-A270-026565DD9BEF}.wem"
+      "ShortName": "CatCrunch.wav",
+      "CachePath": "E8/{E8943BB2-F4C8-1EE3-E336-54419EC1157C}.wem"
      },
      {
       "Id": "545257656",
@@ -78,14 +70,6 @@
       "Location": "Memory",
       "ShortName": "Select.wav",
       "CachePath": "C2/{C2BC3A80-CAFD-504A-1997-FF7C0882B6D6}.wem"
-     },
-     {
-      "Id": "572332400",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "Petrosso_Purrsuit_HexDamage_110125.wav",
-      "CachePath": "06/{0665B526-8F34-9109-2101-9AB0E85A137D}.wem"
      },
      {
       "Id": "620008065",
@@ -134,14 +118,6 @@
       "Location": "Memory",
       "ShortName": "Petrosso_Purrsuit_GunSpin_101623.wav",
       "CachePath": "2B/{2BE53C45-240D-7436-5AB1-B0F408D505DD}.wem"
-     },
-     {
-      "Id": "1009589527",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "Purrsuit_WheelsActive_093025.wav",
-      "CachePath": "2B/{2BF1A0A3-3581-5811-86C5-6CB4A2ACC87A}.wem"
      }
     ],
     "Plugins": {
@@ -153,16 +129,6 @@
        "GUID": "{0CFCE1BF-072D-4789-979C-90E41C05F725}",
        "LibName": "Wwise Gain",
        "LibId": "9109507"
-      }
-     ],
-     "ShareSets": [
-      {
-       "Id": "2098638826",
-       "Name": "Underground_Parking1",
-       "ObjectPath": "\\Effects\\Factory Effects\\Matrix Reverb\\Underground_Parking1",
-       "GUID": "{8DA66AA3-6CA0-41A0-B7A2-BB6FCABFCDA8}",
-       "LibName": "Wwise Matrix Reverb",
-       "LibId": "7536643"
       }
      ]
     },
@@ -178,20 +144,6 @@
       "MediaRefs": [
        {
         "Id": "636124269"
-       }
-      ]
-     },
-     {
-      "Id": "1154920675",
-      "Name": "HexDamage",
-      "ObjectPath": "\\Events\\Default Work Unit\\HexDamage",
-      "GUID": "{57EE043F-C18D-4056-8D2A-59F859A03140}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.9840816",
-      "DurationMax": "0.9840816",
-      "MediaRefs": [
-       {
-        "Id": "572332400"
        }
       ]
      },
@@ -244,102 +196,63 @@
       }
      },
      {
-      "Id": "1001370265",
-      "Name": "Play_Explode",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_Explode",
-      "GUID": "{952B15D0-A733-442C-B6FF-64A5D20C64D8}",
+      "Id": "1652591690",
+      "Name": "Play_HexDamage",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_HexDamage",
+      "GUID": "{9496C6EE-4D57-40D1-8A38-C87356E7B695}",
       "DurationType": "OneShot",
-      "DurationMin": "0.47784582",
-      "DurationMax": "0.47784582",
+      "DurationMin": "54.587845",
+      "DurationMax": "54.587845",
       "MediaRefs": [
        {
-        "Id": "491793087"
+        "Id": "367945026"
        }
       ]
      },
      {
-      "Id": "2932040671",
-      "Name": "Play_Music",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_Music",
+      "Id": "2803263647",
+      "Name": "Play_MusicGameplay",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_MusicGameplay",
       "GUID": "{22F128CD-9966-4B15-87E0-E84EFEC9BC35}",
       "DurationType": "Infinite",
       "SwitchContainers": [
        {
         "SwitchValue": {
          "GroupType": "Switch",
-         "GroupId": "3810827650",
-         "Id": "3604647259",
-         "GUID": "{E9930C1A-BA59-414E-8989-5A61BE75C30A}"
+         "GroupId": "1290957287",
+         "Id": "3753286132",
+         "GUID": "{0268492C-299D-41F1-AE79-DC60ADBBB89F}"
         },
         "MediaRefs": [
          {
-          "Id": "92941861"
+          "Id": "784363618"
          }
         ]
        },
        {
         "SwitchValue": {
          "GroupType": "Switch",
-         "GroupId": "3810827650",
-         "Id": "89505537",
-         "GUID": "{B6DE4E92-FE78-4F78-A702-CBD5398621F0}"
+         "GroupId": "1290957287",
+         "Id": "4223512837",
+         "GUID": "{555347A7-9A95-4810-ABA1-8B50B77A5B61}"
         },
-        "Children": [
+        "MediaRefs": [
          {
-          "SwitchValue": {
-           "GroupType": "Switch",
-           "GroupId": "1290957287",
-           "Id": "3753286132",
-           "GUID": "{0268492C-299D-41F1-AE79-DC60ADBBB89F}"
-          },
-          "MediaRefs": [
-           {
-            "Id": "784363618"
-           }
-          ]
-         },
-         {
-          "SwitchValue": {
-           "GroupType": "Switch",
-           "GroupId": "1290957287",
-           "Id": "4223512837",
-           "GUID": "{555347A7-9A95-4810-ABA1-8B50B77A5B61}"
-          },
-          "MediaRefs": [
-           {
-            "Id": "620008065"
-           }
-          ]
+          "Id": "620008065"
          }
         ]
        }
       ]
      },
      {
-      "Id": "1180336513",
-      "Name": "RevLaunch",
-      "ObjectPath": "\\Events\\Default Work Unit\\RevLaunch",
-      "GUID": "{BCB66330-B73F-464C-97F7-80E7D5506EA0}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.8749887",
-      "DurationMax": "0.8749887",
+      "Id": "2456865373",
+      "Name": "Play_MusicMainMenu",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_MusicMainMenu",
+      "GUID": "{7B59379B-D0AE-47D2-A97A-7E528EADC291}",
+      "DurationType": "Infinite",
       "MediaRefs": [
        {
-        "Id": "194008729"
-       }
-      ]
-     },
-     {
-      "Id": "761262149",
-      "Name": "RevStartCountdown",
-      "ObjectPath": "\\Events\\Default Work Unit\\RevStartCountdown",
-      "GUID": "{0936D053-DA39-43AC-84C2-A809F1F76449}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.402",
-      "DurationMax": "0.402",
-      "MediaRefs": [
-       {
-        "Id": "345790521"
+        "Id": "92941861"
        }
       ]
      },
@@ -354,35 +267,6 @@
         "Id": "909816928"
        }
       ]
-     },
-     {
-      "Id": "844246446",
-      "Name": "Start_Wheels",
-      "ObjectPath": "\\Events\\Default Work Unit\\Start_Wheels",
-      "GUID": "{12DBBAC4-14A5-4F95-89BD-40D7F8426177}",
-      "DurationType": "Infinite",
-      "MediaRefs": [
-       {
-        "Id": "1009589527"
-       }
-      ],
-      "PluginRefs": {
-       "ShareSets": [
-        {
-         "Id": "2098638826"
-        }
-       ]
-      }
-     },
-     {
-      "Id": "2477713992",
-      "Name": "Stop_Ambience",
-      "ObjectPath": "\\Events\\Default Work Unit\\Stop_Ambience",
-      "GUID": "{FB11DD5C-2545-4502-BEAA-D77D782658BB}",
-      "MaxAttenuation": "0",
-      "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
      },
      {
       "Id": "37214798",
@@ -405,10 +289,20 @@
       "DurationMax": "0"
      },
      {
-      "Id": "3179743988",
-      "Name": "Stop_Wheels",
-      "ObjectPath": "\\Events\\Default Work Unit\\Stop_Wheels",
-      "GUID": "{E8F324E7-DD87-4FC7-8CE1-1770C25F3330}",
+      "Id": "2193800853",
+      "Name": "Stop_MusicGameplay",
+      "ObjectPath": "\\Events\\Default Work Unit\\Stop_MusicGameplay",
+      "GUID": "{0A394DE0-2773-41E3-AD2D-0131ED448CB4}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "1273274831",
+      "Name": "Stop_MusicMainMenu",
+      "ObjectPath": "\\Events\\Default Work Unit\\Stop_MusicMainMenu",
+      "GUID": "{A7910F4F-8B02-4ADA-ACFB-DB81F37DEA80}",
       "MaxAttenuation": "0",
       "DurationType": "OneShot",
       "DurationMin": "0",
@@ -439,6 +333,20 @@
       "MediaRefs": [
        {
         "Id": "545257656"
+       }
+      ]
+     },
+     {
+      "Id": "1472097990",
+      "Name": "UiTransition",
+      "ObjectPath": "\\Events\\Default Work Unit\\UiTransition",
+      "GUID": "{BCB66330-B73F-464C-97F7-80E7D5506EA0}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.8749887",
+      "DurationMax": "0.8749887",
+      "MediaRefs": [
+       {
+        "Id": "194008729"
        }
       ]
      }
@@ -477,30 +385,10 @@
         "GUID": "{555347A7-9A95-4810-ABA1-8B50B77A5B61}"
        }
       ]
-     },
-     {
-      "Id": "3810827650",
-      "Name": "Game_Switch",
-      "ObjectPath": "\\Switches\\Default Work Unit\\Game_Switch",
-      "GUID": "{CD633380-E677-43DD-A97C-3EBA20386E29}",
-      "Switches": [
-       {
-        "Id": "89505537",
-        "Name": "Gameplay",
-        "ObjectPath": "\\Switches\\Default Work Unit\\Game_Switch\\Gameplay",
-        "GUID": "{B6DE4E92-FE78-4F78-A702-CBD5398621F0}"
-       },
-       {
-        "Id": "3604647259",
-        "Name": "MainMenu",
-        "ObjectPath": "\\Switches\\Default Work Unit\\Game_Switch\\MainMenu",
-        "GUID": "{E9930C1A-BA59-414E-8989-5A61BE75C30A}"
-       }
-      ]
      }
     ]
    }
   ],
-  "FileHash": "{F8E34D7C-2696-1B3D-7F5D-6C57047E7FE7}"
+  "FileHash": "{A60456A0-D8BA-C005-0275-B8B3AF15A92B}"
  }
 }

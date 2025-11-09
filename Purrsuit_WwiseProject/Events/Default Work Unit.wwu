@@ -39,12 +39,12 @@
 						</Action>
 					</ChildrenList>
 				</Event>
-				<Event Name="Play_Music" ID="{22F128CD-9966-4B15-87E0-E84EFEC9BC35}">
+				<Event Name="Play_MusicGameplay" ID="{22F128CD-9966-4B15-87E0-E84EFEC9BC35}">
 					<ChildrenList>
 						<Action Name="" ID="{8B8403F5-E5F2-4375-A74C-3789AEBE2042}" ShortID="595487739">
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="Music" ID="{7809A071-C6EA-49F6-86EA-B01DE6861D0C}" WorkUnitID="{E8847F85-934A-469C-BA95-66365AF2E2CA}"/>
+									<ObjectRef Name="GameplayDynamicMusic" ID="{CD652233-0080-4775-9EB5-DC31038D66EF}" WorkUnitID="{E8847F85-934A-469C-BA95-66365AF2E2CA}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
@@ -197,6 +197,45 @@
 							<ReferenceList>
 								<Reference Name="Target">
 									<ObjectRef Name="Petrosso_Purrsuit_HexDamage_110125" ID="{2710450A-0D54-41CF-B696-565B734F4BE5}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_MusicMainMenu" ID="{7B59379B-D0AE-47D2-A97A-7E528EADC291}">
+					<ChildrenList>
+						<Action Name="" ID="{FB9B3E1D-589B-4C10-91CA-38B308094030}" ShortID="807971528">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="MainMenu_Music" ID="{B7D6FAC8-A8E2-4B59-82AE-D34AC30FD79E}" WorkUnitID="{E8847F85-934A-469C-BA95-66365AF2E2CA}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop_MusicMainMenu" ID="{A7910F4F-8B02-4ADA-ACFB-DB81F37DEA80}">
+					<ChildrenList>
+						<Action Name="" ID="{1E67B185-724E-40AD-AE83-67897F139394}" ShortID="46908069">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="MainMenu_Music" ID="{B7D6FAC8-A8E2-4B59-82AE-D34AC30FD79E}" WorkUnitID="{E8847F85-934A-469C-BA95-66365AF2E2CA}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop_MusicGameplay" ID="{0A394DE0-2773-41E3-AD2D-0131ED448CB4}">
+					<ChildrenList>
+						<Action Name="" ID="{CDA3EF6C-2ABE-4AAB-A9F3-905DD82894AD}" ShortID="612130922">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="GameplayDynamicMusic" ID="{CD652233-0080-4775-9EB5-DC31038D66EF}" WorkUnitID="{E8847F85-934A-469C-BA95-66365AF2E2CA}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
