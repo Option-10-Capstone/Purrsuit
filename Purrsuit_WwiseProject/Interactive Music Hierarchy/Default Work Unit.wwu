@@ -4,6 +4,13 @@
 		<WorkUnit Name="Default Work Unit" ID="{E8847F85-934A-469C-BA95-66365AF2E2CA}" PersistMode="Standalone">
 			<ChildrenList>
 				<MusicSwitchContainer Name="GameplayDynamicMusic" ID="{CD652233-0080-4775-9EB5-DC31038D66EF}" ShortID="208124030">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-8</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
@@ -345,19 +352,6 @@
 											<ObjectList Name="EntryPath">
 												<Reference>
 													<ObjectRef Name="Intense" ID="{555347A7-9A95-4810-ABA1-8B50B77A5B61}" WorkUnitID="{F9ACEF57-A3CA-49B0-943E-502E48256F8A}"/>
-												</Reference>
-											</ObjectList>
-										</ObjectLists>
-									</MultiSwitchEntry>
-								</Local>
-							</Reference>
-							<Reference>
-								<Local>
-									<MultiSwitchEntry Name="" ID="{389C287D-E316-4987-80AE-24EA42B9B688}">
-										<ObjectLists>
-											<ObjectList Name="EntryPath">
-												<Reference>
-													<ObjectRef Name="Gameplay_Dynamic" ID="{8DAFBD96-D862-4E79-9EEB-9D5A8B1C5E2B}" WorkUnitID="{F9ACEF57-A3CA-49B0-943E-502E48256F8A}"/>
 												</Reference>
 											</ObjectList>
 										</ObjectLists>

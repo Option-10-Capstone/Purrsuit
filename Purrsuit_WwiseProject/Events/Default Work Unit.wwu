@@ -97,12 +97,12 @@
 						</Action>
 					</ChildrenList>
 				</Event>
-				<Event Name="RevLaunch" ID="{BCB66330-B73F-464C-97F7-80E7D5506EA0}">
+				<Event Name="Play_Countdown" ID="{BCB66330-B73F-464C-97F7-80E7D5506EA0}">
 					<ChildrenList>
 						<Action Name="" ID="{32B26E5D-7258-4F4E-A7C8-B333BAFCEFB4}" ShortID="333088075">
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="RevLaunch" ID="{2923FFDD-6564-4996-A57F-1692B1604F68}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+									<ObjectRef Name="Countdown" ID="{2923FFDD-6564-4996-A57F-1692B1604F68}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
@@ -125,6 +125,13 @@
 							<ReferenceList>
 								<Reference Name="Target">
 									<ObjectRef Name="TrackStaticAmbience" ID="{754D8DAB-BFAB-48D0-B6ED-D17486A3FACA}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{EAA7C5E9-F069-4802-BC86-70E1EAA1893C}" ShortID="529331137">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="LowAmbience" ID="{9187071B-139F-45E0-8718-BB2EDF4CB53A}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
@@ -180,17 +187,6 @@
 						</Action>
 					</ChildrenList>
 				</Event>
-				<Event Name="RevStartCountdown" ID="{0936D053-DA39-43AC-84C2-A809F1F76449}">
-					<ChildrenList>
-						<Action Name="" ID="{D8720B98-4D44-4C34-9576-B8FD4CE6A4AB}" ShortID="320831422">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="RevStartCountdown" ID="{54F5B361-A008-4C1B-8B54-4A34B12A249C}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
 				<Event Name="HexDamage" ID="{57EE043F-C18D-4056-8D2A-59F859A03140}">
 					<ChildrenList>
 						<Action Name="" ID="{8C0477B5-EF3C-4130-B983-238BC54A28D9}" ShortID="629120023">
@@ -236,6 +232,17 @@
 							<ReferenceList>
 								<Reference Name="Target">
 									<ObjectRef Name="GameplayDynamicMusic" ID="{CD652233-0080-4775-9EB5-DC31038D66EF}" WorkUnitID="{E8847F85-934A-469C-BA95-66365AF2E2CA}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Boost" ID="{3D69093D-8F09-4E64-A819-DA4A14B567EB}">
+					<ChildrenList>
+						<Action Name="" ID="{A1A10EF5-0A3D-402E-B8D6-9332165AEEFD}" ShortID="183348217">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Boost" ID="{5235BF09-1F48-4F7B-BC5A-3C5CBFF12478}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>

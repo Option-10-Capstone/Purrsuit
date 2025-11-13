@@ -53,7 +53,7 @@
 							<Position X="1" Y="2"/>
 						</Module>
 						<Module>
-							<ObjectRef Name="UiTransition" ID="{BCB66330-B73F-464C-97F7-80E7D5506EA0}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}"/>
+							<ObjectRef Name="Play_Countdown" ID="{BCB66330-B73F-464C-97F7-80E7D5506EA0}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}"/>
 							<Position X="1" Y="3"/>
 						</Module>
 						<Module>

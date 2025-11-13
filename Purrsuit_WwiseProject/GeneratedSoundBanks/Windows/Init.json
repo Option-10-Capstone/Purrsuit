@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{6CF13602-B658-C28A-82BB-CED1D6A9C865}",
+    "Hash": "{F3C87F84-4BB2-3668-61AD-FA62B13873E7}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -110,6 +110,12 @@
       "GUID": "{4A3A3F5C-7CCB-4B60-B685-8DAC82D2A192}"
      },
      {
+      "Id": "2972739263",
+      "Name": "RTPC_Ambience",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\RTPC_Ambience",
+      "GUID": "{EFD78091-0F92-4BF7-966D-7FFB8CC06B35}"
+     },
+     {
       "Id": "3141145287",
       "Name": "RTPC_UIVolume",
       "ObjectPath": "\\Game Parameters\\Default Work Unit\\RTPC_UIVolume",
@@ -136,30 +142,10 @@
         "GUID": "{555347A7-9A95-4810-ABA1-8B50B77A5B61}"
        }
       ]
-     },
-     {
-      "Id": "3810827650",
-      "Name": "Game_Switch",
-      "ObjectPath": "\\Switches\\Default Work Unit\\Game_Switch",
-      "GUID": "{CD633380-E677-43DD-A97C-3EBA20386E29}",
-      "Switches": [
-       {
-        "Id": "89505537",
-        "Name": "Gameplay",
-        "ObjectPath": "\\Switches\\Default Work Unit\\Game_Switch\\Gameplay",
-        "GUID": "{B6DE4E92-FE78-4F78-A702-CBD5398621F0}"
-       },
-       {
-        "Id": "3604647259",
-        "Name": "MainMenu",
-        "ObjectPath": "\\Switches\\Default Work Unit\\Game_Switch\\MainMenu",
-        "GUID": "{E9930C1A-BA59-414E-8989-5A61BE75C30A}"
-       }
-      ]
      }
     ]
    }
   ],
-  "FileHash": "{7C2BF7E7-2178-3242-12A2-B2719FFF1F92}"
+  "FileHash": "{D1948A33-EBC7-CD3B-A841-1FCAFABF3125}"
  }
 }

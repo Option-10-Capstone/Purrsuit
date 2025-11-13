@@ -8,6 +8,13 @@
 						<Folder Name="Player" ID="{C85AD936-09C5-4606-9793-849A595115C2}" ShortID="207477136">
 							<ChildrenList>
 								<BlendContainer Name="Engine_Blend" ID="{836FAFA0-7CE4-4394-AB23-D54CE3314D79}" ShortID="467783976">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>9</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
@@ -725,6 +732,13 @@
 						<Folder Name="Environment" ID="{EB65FC12-72FD-44D4-AEE7-EDBFB25FAC90}" ShortID="383368551">
 							<ChildrenList>
 								<Sound Name="HexFall" ID="{47279F0E-9A46-49CD-A68D-0B2BC8F74076}" ShortID="98484341">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>3</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
@@ -782,7 +796,14 @@
 										<ActiveSource Name="TrackStaticAmbience" ID="{135191F8-A365-4A1A-B5E6-2113F8174B53}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
-								<Sound Name="RevLaunch" ID="{2923FFDD-6564-4996-A57F-1692B1604F68}" ShortID="281211233">
+								<Sound Name="Countdown" ID="{2923FFDD-6564-4996-A57F-1692B1604F68}" ShortID="281211233">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>6</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
@@ -799,43 +820,16 @@
 												<MediaID ID="194008729"/>
 											</MediaIDList>
 										</AudioFileSource>
-									</ChildrenList>
-									<ActiveSourceList>
-										<ActiveSource Name="UITransition" ID="{96B9F873-633C-4687-921F-DD3FBDEAD63D}" Platform="Linked"/>
-									</ActiveSourceList>
-								</Sound>
-								<Sound Name="RevStartCountdown" ID="{54F5B361-A008-4C1B-8B54-4A34B12A249C}" ShortID="376822004">
-									<PropertyList>
-										<Property Name="Volume" Type="Real64">
-											<ValueList>
-												<Value>5</Value>
-											</ValueList>
-										</Property>
-									</PropertyList>
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
-										</Reference>
-									</ReferenceList>
-									<ChildrenList>
-										<AudioFileSource Name="RevStartCountdown" ID="{0EEC452C-21D2-4A6C-8BA3-966AB233FA91}">
-											<PropertyList>
-												<Property Name="FadeOutDuration" Type="Real64" Value="0.148337022755474"/>
-												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-												<Property Name="TrimEnd" Type="Real64" Value="0.402"/>
-											</PropertyList>
+										<AudioFileSource Name="Countdown" ID="{76F7BBE8-6681-4EFB-8047-E037192B03A6}">
 											<Language>SFX</Language>
-											<AudioFile>RevStartCountdown.wav</AudioFile>
+											<AudioFile>Countdown.wav</AudioFile>
 											<MediaIDList>
-												<MediaID ID="345790521"/>
+												<MediaID ID="321495037"/>
 											</MediaIDList>
 										</AudioFileSource>
 									</ChildrenList>
 									<ActiveSourceList>
-										<ActiveSource Name="RevStartCountdown" ID="{0EEC452C-21D2-4A6C-8BA3-966AB233FA91}" Platform="Linked"/>
+										<ActiveSource Name="Countdown" ID="{76F7BBE8-6681-4EFB-8047-E037192B03A6}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="Petrosso_Purrsuit_HexDamage_110125" ID="{2710450A-0D54-41CF-B696-565B734F4BE5}" ShortID="268377987">
@@ -849,6 +843,10 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="Petrosso_Purrsuit_HexDamage_110125" ID="{D0CEBDC4-0DCC-449C-938A-69E8D689A3C6}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.0756016614037195"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>Petrosso_Purrsuit_HexDamage_110125.wav</AudioFile>
 											<MediaIDList>
@@ -858,6 +856,110 @@
 									</ChildrenList>
 									<ActiveSourceList>
 										<ActiveSource Name="Petrosso_Purrsuit_HexDamage_110125" ID="{D0CEBDC4-0DCC-449C-938A-69E8D689A3C6}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Boost" ID="{5235BF09-1F48-4F7B-BC5A-3C5CBFF12478}" ShortID="552281096">
+									<PropertyList>
+										<Property Name="Pitch" Type="int32">
+											<ValueList>
+												<Value>370</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-16</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFXMain" ID="{923B80FA-5334-4897-A55A-91B65C2D1FE7}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Boost" ID="{0E5DF54F-4600-4CF0-8CFF-65B158017456}">
+											<Language>SFX</Language>
+											<AudioFile>Boost.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="1045937666"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Boost" ID="{0E5DF54F-4600-4CF0-8CFF-65B158017456}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="LowAmbience" ID="{9187071B-139F-45E0-8718-BB2EDF4CB53A}" ShortID="844019684">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFXMain" ID="{923B80FA-5334-4897-A55A-91B65C2D1FE7}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="LowAmbience" ID="{4FE46B19-C3AD-4B14-ADB0-20F4C4A2D440}">
+											<PropertyList>
+												<Property Name="CrossfadeDuration" Type="Real64" Value="472.656"/>
+												<Property Name="LoopBegin" Type="Real64" Value="0.76056338028169"/>
+												<Property Name="LoopEnd" Type="Real64" Value="5.23943661971831"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>LowAmbience.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="487071074"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="RTPC">
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{DCEB3F0E-7F2B-4EBA-AF9F-F7DA9FB82AFD}" ShortID="991037118">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Volume"/>
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="RTPC_Ambience" ID="{EFD78091-0F92-4BF7-966D-7FFB8CC06B35}" WorkUnitID="{3019F29C-7D17-42D3-9B73-9AFA3155FD19}"/>
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{9479985E-A15D-4FA3-B212-4868FF1E8CB4}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3"/>
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>-200</YPos>
+																				<Flags>5</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>100</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="LowAmbience" ID="{4FE46B19-C3AD-4B14-ADB0-20F4C4A2D440}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
 							</ChildrenList>
@@ -884,28 +986,6 @@
 									</ChildrenList>
 									<ActiveSourceList>
 										<ActiveSource Name="Select" ID="{0534437D-1B0D-469B-BDC5-5611A2F9578A}" Platform="Linked"/>
-									</ActiveSourceList>
-								</Sound>
-								<Sound Name="UiTransition" ID="{2923FFDD-6564-4996-A57F-1692B1604F68}" ShortID="281211233">
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="SFXMain" ID="{923B80FA-5334-4897-A55A-91B65C2D1FE7}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
-										</Reference>
-									</ReferenceList>
-									<ChildrenList>
-										<AudioFileSource Name="UITransition" ID="{96B9F873-633C-4687-921F-DD3FBDEAD63D}">
-											<Language>SFX</Language>
-											<AudioFile>UITransition.wav</AudioFile>
-											<MediaIDList>
-												<MediaID ID="194008729"/>
-											</MediaIDList>
-										</AudioFileSource>
-									</ChildrenList>
-									<ActiveSourceList>
-										<ActiveSource Name="UITransition" ID="{96B9F873-633C-4687-921F-DD3FBDEAD63D}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="UiHover" ID="{DB527E39-7A73-4F37-969F-56138ED593C9}" ShortID="139706422">
