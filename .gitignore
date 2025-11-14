@@ -66,3 +66,4 @@ IncrementalSoundBankData.xml
 
 /Plugins/WwiseSoundEngine/Source/WwiseSoundEngine/Public/Generated
 /Plugins/UINavigation-3.15.2/Screenshots
+*.pdb
