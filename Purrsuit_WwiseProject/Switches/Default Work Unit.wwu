@@ -12,6 +12,12 @@
 						<Switch Name="Intense" ID="{555347A7-9A95-4810-ABA1-8B50B77A5B61}"/>
 					</ChildrenList>
 				</SwitchGroup>
+				<SwitchGroup Name="Cat_Intensity" ID="{4355A91E-9B36-442D-A6C3-C760DDC7B924}">
+					<ChildrenList>
+						<Switch Name="Soft" ID="{EEFDF6D9-4E48-4BD4-A505-B69072B5CBF6}"/>
+						<Switch Name="Expressive" ID="{361F4648-C61F-41E0-83C9-C049C36256E3}"/>
+					</ChildrenList>
+				</SwitchGroup>
 			</ChildrenList>
 		</WorkUnit>
 	</Switches>

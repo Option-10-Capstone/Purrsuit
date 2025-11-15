@@ -9,9 +9,14 @@
 							<ChildrenList>
 								<BlendContainer Name="Engine_Blend" ID="{836FAFA0-7CE4-4394-AB23-D54CE3314D79}" ShortID="467783976">
 									<PropertyList>
+										<Property Name="MakeUpGain" Type="Real64">
+											<ValueList>
+												<Value>11</Value>
+											</ValueList>
+										</Property>
 										<Property Name="Volume" Type="Real64">
 											<ValueList>
-												<Value>9</Value>
+												<Value>5</Value>
 											</ValueList>
 										</Property>
 									</PropertyList>
@@ -128,13 +133,13 @@
 																		<PointList>
 																			<Point>
 																				<XPos>0</XPos>
-																				<YPos>-557</YPos>
+																				<YPos>-1549</YPos>
 																				<Flags>5</Flags>
 																				<SegmentShape>Log3</SegmentShape>
 																			</Point>
 																			<Point>
 																				<XPos>100</XPos>
-																				<YPos>1223</YPos>
+																				<YPos>1649</YPos>
 																				<Flags>37</Flags>
 																			</Point>
 																		</PointList>
@@ -511,8 +516,14 @@
 										<AudioFileSource Name="Purrsuit_WheelsActive_093025" ID="{93003293-A2B7-4180-8831-F688F0A5BD81}">
 											<PropertyList>
 												<Property Name="FadeInDuration" Type="Real64" Value="0.329791586965186"/>
+												<Property Name="OverrideConversion" Type="bool" Value="True"/>
 												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
 											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+												</Reference>
+											</ReferenceList>
 											<Language>SFX</Language>
 											<AudioFile>Purrsuit_WheelsActive_093025.wav</AudioFile>
 											<MediaIDList>
@@ -765,7 +776,7 @@
 										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 										<Property Name="Volume" Type="Real64">
 											<ValueList>
-												<Value>-8</Value>
+												<Value>-5</Value>
 											</ValueList>
 										</Property>
 									</PropertyList>
@@ -774,7 +785,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="SFXMain" ID="{923B80FA-5334-4897-A55A-91B65C2D1FE7}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+											<ObjectRef Name="Ambience" ID="{2C4B65BF-1A75-48C1-A92E-4CBDEA026B07}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -783,8 +794,14 @@
 												<Property Name="CrossfadeDuration" Type="Real64" Value="1625"/>
 												<Property Name="LoopBegin" Type="Real64" Value="0.999"/>
 												<Property Name="LoopEnd" Type="Real64" Value="46.08205"/>
+												<Property Name="OverrideConversion" Type="bool" Value="True"/>
 												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
 											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+												</Reference>
+											</ReferenceList>
 											<Language>SFX</Language>
 											<AudioFile>TrackStaticAmbience.wav</AudioFile>
 											<MediaIDList>
@@ -813,13 +830,6 @@
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
-										<AudioFileSource Name="UITransition" ID="{96B9F873-633C-4687-921F-DD3FBDEAD63D}">
-											<Language>SFX</Language>
-											<AudioFile>UITransition.wav</AudioFile>
-											<MediaIDList>
-												<MediaID ID="194008729"/>
-											</MediaIDList>
-										</AudioFileSource>
 										<AudioFileSource Name="Countdown" ID="{76F7BBE8-6681-4EFB-8047-E037192B03A6}">
 											<Language>SFX</Language>
 											<AudioFile>Countdown.wav</AudioFile>
@@ -881,6 +891,14 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="Boost" ID="{0E5DF54F-4600-4CF0-8CFF-65B158017456}">
+											<PropertyList>
+												<Property Name="OverrideConversion" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+												</Reference>
+											</ReferenceList>
 											<Language>SFX</Language>
 											<AudioFile>Boost.wav</AudioFile>
 											<MediaIDList>
@@ -892,76 +910,2977 @@
 										<ActiveSource Name="Boost" ID="{0E5DF54F-4600-4CF0-8CFF-65B158017456}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
-								<Sound Name="LowAmbience" ID="{9187071B-139F-45E0-8718-BB2EDF4CB53A}" ShortID="844019684">
+								<RandomSequenceContainer Name="Announcer_VO" ID="{1BC627D1-D056-4763-A1D7-C2E8F545B2E5}" ShortID="829703268">
 									<PropertyList>
-										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+										<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+										<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="2.5">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{A581E8F3-68CC-4A52-925D-A778694959F3}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="10"/>
+															<Property Name="Min" Type="Real64" Value="-5"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>7</Value>
+											</ValueList>
+										</Property>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="SFXMain" ID="{923B80FA-5334-4897-A55A-91B65C2D1FE7}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+											<ObjectRef Name="Announcer" ID="{C2CE1BAF-2771-42E2-9CF1-3C537C0BAC07}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
-										<AudioFileSource Name="LowAmbience" ID="{4FE46B19-C3AD-4B14-ADB0-20F4C4A2D440}">
-											<PropertyList>
-												<Property Name="CrossfadeDuration" Type="Real64" Value="472.656"/>
-												<Property Name="LoopBegin" Type="Real64" Value="0.76056338028169"/>
-												<Property Name="LoopEnd" Type="Real64" Value="5.23943661971831"/>
-												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-											</PropertyList>
-											<Language>SFX</Language>
-											<AudioFile>LowAmbience.wav</AudioFile>
-											<MediaIDList>
-												<MediaID ID="487071074"/>
-											</MediaIDList>
-										</AudioFileSource>
+										<Sound Name="ConnorAnnounce1" ID="{DF0D04EE-7536-41D1-B02C-5916BFDA02CA}" ShortID="815292254">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ConnorAnnounce1" ID="{1C94BA6D-AC41-4680-8D9D-3E473CA6EDEA}">
+													<Language>SFX</Language>
+													<AudioFile>ConnorAnnounce1.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="79519831"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ConnorAnnounce1" ID="{1C94BA6D-AC41-4680-8D9D-3E473CA6EDEA}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ConnorAnnounce2" ID="{3F8191CD-1C58-4D9E-81E2-564D85B3F81F}" ShortID="429474963">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ConnorAnnounce2" ID="{6474ADB5-3492-4862-AFDD-63ECA98D569B}">
+													<Language>SFX</Language>
+													<AudioFile>ConnorAnnounce2.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="152796818"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ConnorAnnounce2" ID="{6474ADB5-3492-4862-AFDD-63ECA98D569B}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ConnorAnnounce3" ID="{C3F644B1-C056-4261-B86C-FD3D9BC3B470}" ShortID="756934955">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ConnorAnnounce3" ID="{A87A128C-3FCC-4DC6-B9A4-5D6D1D70F3C2}">
+													<Language>SFX</Language>
+													<AudioFile>ConnorAnnounce3.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="648882434"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ConnorAnnounce3" ID="{A87A128C-3FCC-4DC6-B9A4-5D6D1D70F3C2}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ConnorAnnounce4" ID="{1F77B2CE-15E3-43F6-A975-43A57E8C5B53}" ShortID="321347409">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ConnorAnnounce4" ID="{6DE8EA2B-FCD8-4DE3-A458-D8F594617955}">
+													<Language>SFX</Language>
+													<AudioFile>ConnorAnnounce4.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="314219214"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ConnorAnnounce4" ID="{6DE8EA2B-FCD8-4DE3-A458-D8F594617955}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ConnorAnnounce5" ID="{2443838A-2773-4EEE-A39D-D0E5297C2C1E}" ShortID="377544937">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ConnorAnnounce5" ID="{D3A4F565-643B-401D-99E7-878EF1908F8C}">
+													<Language>SFX</Language>
+													<AudioFile>ConnorAnnounce5.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="997645356"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ConnorAnnounce5" ID="{D3A4F565-643B-401D-99E7-878EF1908F8C}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ConnorAnnounce6" ID="{C9563093-DC8E-43B2-ADA3-3F81A939FF73}" ShortID="604706244">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ConnorAnnounce6" ID="{9672466B-916F-463B-B851-DF84ADC0DC86}">
+													<Language>SFX</Language>
+													<AudioFile>ConnorAnnounce6.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="190770497"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ConnorAnnounce6" ID="{9672466B-916F-463B-B851-DF84ADC0DC86}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ConnorAnnounce7" ID="{795F5474-9E48-44FB-9A2F-97289B32DFE9}" ShortID="949304743">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ConnorAnnounce7" ID="{7C7A7B2F-5378-4BF7-900E-D881ACC5BD99}">
+													<Language>SFX</Language>
+													<AudioFile>ConnorAnnounce7.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1001519227"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ConnorAnnounce7" ID="{7C7A7B2F-5378-4BF7-900E-D881ACC5BD99}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ConnorAnnounce8" ID="{50F2DC86-2489-4668-85D3-27F86DD7EBBF}" ShortID="576061104">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ConnorAnnounce8" ID="{4F62413B-3AB7-4E75-A764-6A1C1204AC9A}">
+													<Language>SFX</Language>
+													<AudioFile>ConnorAnnounce8.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="642610957"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ConnorAnnounce8" ID="{4F62413B-3AB7-4E75-A764-6A1C1204AC9A}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ConnorAnnounce9" ID="{A77022F5-80CA-49BD-A26D-373974D36C4F}" ShortID="947565021">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ConnorAnnounce9" ID="{B75B61FD-9E1F-47BF-88B8-CF19CC87B3A0}">
+													<Language>SFX</Language>
+													<AudioFile>ConnorAnnounce9.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1006550162"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ConnorAnnounce9" ID="{B75B61FD-9E1F-47BF-88B8-CF19CC87B3A0}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="OlivierAnnounce1" ID="{98680C44-6ED8-42E8-BA5D-37E9E60D98BC}" ShortID="803360772">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="OlivierAnnounce1" ID="{946968C5-65D2-4E0E-91A5-D7355199C9AF}">
+													<Language>SFX</Language>
+													<AudioFile>OlivierAnnounce1.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="569964269"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="OlivierAnnounce1" ID="{946968C5-65D2-4E0E-91A5-D7355199C9AF}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="OlivierAnnounce2" ID="{0574B48F-BDBC-48F5-BBC4-BCC622862581}" ShortID="796619471">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="OlivierAnnounce2" ID="{2C84E435-A226-4038-83B7-9BD2CB47A36A}">
+													<Language>SFX</Language>
+													<AudioFile>OlivierAnnounce2.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1054749801"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="OlivierAnnounce2" ID="{2C84E435-A226-4038-83B7-9BD2CB47A36A}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="OlivierAnnounce3" ID="{770E2B07-3545-4B69-83EE-B7FA71319F28}" ShortID="139205369">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="OlivierAnnounce3" ID="{C7665C6A-8954-4242-9B93-42466D9C91C4}">
+													<Language>SFX</Language>
+													<AudioFile>OlivierAnnounce3.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="620511905"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="OlivierAnnounce3" ID="{C7665C6A-8954-4242-9B93-42466D9C91C4}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="OlivierAnnounce4" ID="{D30ADC3A-BC4B-45ED-86A5-DF8B6E513BD9}" ShortID="325765828">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="OlivierAnnounce4" ID="{CC8CAD73-7717-4ADB-A162-C8CFC0E9347D}">
+													<Language>SFX</Language>
+													<AudioFile>OlivierAnnounce4.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1042997699"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="OlivierAnnounce4" ID="{CC8CAD73-7717-4ADB-A162-C8CFC0E9347D}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="OlivierAnnounce5" ID="{80D911E4-C6B5-416D-8E81-8CE0627249DE}" ShortID="783378128">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="OlivierAnnounce5" ID="{C58584A8-B1E1-4996-ABB8-96F543C59111}">
+													<Language>SFX</Language>
+													<AudioFile>OlivierAnnounce5.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="882033825"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="OlivierAnnounce5" ID="{C58584A8-B1E1-4996-ABB8-96F543C59111}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="OlivierAnnounce6" ID="{2E79B1CE-4909-4250-86C6-312C49DDB455}" ShortID="707498731">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="OlivierAnnounce6" ID="{E946106E-5BEE-48BE-A9F4-C9C786E317A3}">
+													<Language>SFX</Language>
+													<AudioFile>OlivierAnnounce6.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="69252404"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="OlivierAnnounce6" ID="{E946106E-5BEE-48BE-A9F4-C9C786E317A3}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
 									</ChildrenList>
 									<ObjectLists>
-										<ObjectList Name="RTPC">
+										<ObjectList Name="Effects">
 											<Reference>
 												<Local>
-													<RTPC Name="" ID="{DCEB3F0E-7F2B-4EBA-AF9F-F7DA9FB82AFD}" ShortID="991037118">
-														<PropertyList>
-															<Property Name="PropertyName" Type="string" Value="Volume"/>
-														</PropertyList>
+													<EffectSlot Name="" ID="{722A3816-9585-4C99-9EDF-D78EFAF7718F}" ShortID="1023491651">
 														<ReferenceList>
-															<Reference Name="ControlInput">
-																<ObjectRef Name="RTPC_Ambience" ID="{EFD78091-0F92-4BF7-966D-7FFB8CC06B35}" WorkUnitID="{3019F29C-7D17-42D3-9B73-9AFA3155FD19}"/>
-															</Reference>
-															<Reference Name="Curve">
-																<Custom>
-																	<Curve Name="" ID="{9479985E-A15D-4FA3-B212-4868FF1E8CB4}">
-																		<PropertyList>
-																			<Property Name="Flags" Type="int32" Value="3"/>
-																		</PropertyList>
-																		<PointList>
-																			<Point>
-																				<XPos>0</XPos>
-																				<YPos>-200</YPos>
-																				<Flags>5</Flags>
-																			</Point>
-																			<Point>
-																				<XPos>100</XPos>
-																				<YPos>0</YPos>
-																				<Flags>37</Flags>
-																			</Point>
-																		</PointList>
-																	</Curve>
-																</Custom>
+															<Reference Name="Effect" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																<ObjectRef Name="Nasty_Radio" ID="{7E6FAC41-3332-47EA-9AC6-625A78B63226}" WorkUnitID="{E8613F7D-BAD3-45CD-A3ED-505576F31277}"/>
 															</Reference>
 														</ReferenceList>
-													</RTPC>
+													</EffectSlot>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{798E48FA-BC4A-4621-9617-7D0AB3A4CBBE}" ShortID="728349192">
+														<ReferenceList>
+															<Reference Name="Effect" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
+																<ObjectRef Name="High_Pass_60Hz" ID="{F9627628-0B10-4272-BC30-D4C20423CB38}" WorkUnitID="{E8613F7D-BAD3-45CD-A3ED-505576F31277}"/>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
 												</Local>
 											</Reference>
 										</ObjectList>
 									</ObjectLists>
-									<ActiveSourceList>
-										<ActiveSource Name="LowAmbience" ID="{4FE46B19-C3AD-4B14-ADB0-20F4C4A2D440}" Platform="Linked"/>
-									</ActiveSourceList>
-								</Sound>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="AMB_Crowd_Loops" ID="{44757960-DEED-4017-B0A3-F2D2580793AD}" ShortID="869061781">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="2"/>
+										<Property Name="GlobalOrPerObject" Type="int16" Value="0"/>
+										<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+										<Property Name="PlayMechanismResetPlaylistEachPlay" Type="bool" Value="False"/>
+										<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+										<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+										<Property Name="RandomOrSequence" Type="int16" Value="0"/>
+										<Property Name="RestartBeginningOrBackward" Type="int16" Value="0"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-3</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Attenuation_Cat_Meow_Audience" ID="{0E1AFBE1-C54D-46F5-8A4C-9C5F80F8004A}" WorkUnitID="{079A395B-A162-49F8-B54E-EEC6637BED7C}"/>
+										</Reference>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Ambience" ID="{2C4B65BF-1A75-48C1-A92E-4CBDEA026B07}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="Chant" ID="{E289ED8D-E621-45B5-AF72-52E2651AC6CF}" ShortID="47044200">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Chant" ID="{CC0471D3-DEB5-4A3C-B314-19B9DFDEC21D}">
+													<PropertyList>
+														<Property Name="FadeInDuration" Type="Real64" Value="0.979099678456592"/>
+														<Property Name="LoopEnd" Type="Real64" Value="14.2435691318328"/>
+														<Property Name="OverrideConversion" Type="bool" Value="True"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+													</ReferenceList>
+													<Language>SFX</Language>
+													<AudioFile>Chant.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1061534383"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="Chant" ID="{CC0471D3-DEB5-4A3C-B314-19B9DFDEC21D}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="LowAmbience" ID="{9187071B-139F-45E0-8718-BB2EDF4CB53A}" ShortID="844019684">
+											<PropertyList>
+												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+												<Property Name="IsLoopingInfinite" Type="bool" Value="False"/>
+												<Property Name="LoopCount" Type="int32" Value="4"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Announcer" ID="{C2CE1BAF-2771-42E2-9CF1-3C537C0BAC07}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="LowAmbience" ID="{4FE46B19-C3AD-4B14-ADB0-20F4C4A2D440}">
+													<PropertyList>
+														<Property Name="OverrideConversion" Type="bool" Value="True"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>4.8</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+													</ReferenceList>
+													<Language>SFX</Language>
+													<AudioFile>LowAmbience.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="487071074"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ObjectLists>
+												<ObjectList Name="RTPC">
+													<Reference>
+														<Local>
+															<RTPC Name="" ID="{DCEB3F0E-7F2B-4EBA-AF9F-F7DA9FB82AFD}" ShortID="991037118">
+																<PropertyList>
+																	<Property Name="PropertyName" Type="string" Value="Volume"/>
+																</PropertyList>
+																<ReferenceList>
+																	<Reference Name="ControlInput">
+																		<ObjectRef Name="RTPC_Ambience" ID="{EFD78091-0F92-4BF7-966D-7FFB8CC06B35}" WorkUnitID="{3019F29C-7D17-42D3-9B73-9AFA3155FD19}"/>
+																	</Reference>
+																	<Reference Name="Curve">
+																		<Custom>
+																			<Curve Name="" ID="{9479985E-A15D-4FA3-B212-4868FF1E8CB4}">
+																				<PropertyList>
+																					<Property Name="Flags" Type="int32" Value="3"/>
+																				</PropertyList>
+																				<PointList>
+																					<Point>
+																						<XPos>0</XPos>
+																						<YPos>-200</YPos>
+																						<Flags>5</Flags>
+																					</Point>
+																					<Point>
+																						<XPos>100</XPos>
+																						<YPos>0</YPos>
+																						<Flags>37</Flags>
+																					</Point>
+																				</PointList>
+																			</Curve>
+																		</Custom>
+																	</Reference>
+																</ReferenceList>
+															</RTPC>
+														</Local>
+													</Reference>
+												</ObjectList>
+											</ObjectLists>
+											<ActiveSourceList>
+												<ActiveSource Name="LowAmbience" ID="{4FE46B19-C3AD-4B14-ADB0-20F4C4A2D440}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Playlist">
+											<Reference>
+												<ObjectRef Name="Chant" ID="{E289ED8D-E621-45B5-AF72-52E2651AC6CF}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+											</Reference>
+											<Reference>
+												<ObjectRef Name="LowAmbience" ID="{9187071B-139F-45E0-8718-BB2EDF4CB53A}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</RandomSequenceContainer>
+								<SwitchContainer Name="OneShot_Meows" ID="{64391516-A679-4E55-83DB-685EA9E0493B}" ShortID="795364906">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="2"/>
+										<Property Name="SpeakerPanning" Type="int16" Value="1"/>
+										<Property Name="UseMaxSoundPerInstance" Type="bool">
+											<ValueList>
+												<Value>True</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>3</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Attenuation_Cat_Meow_Audience" ID="{0E1AFBE1-C54D-46F5-8A4C-9C5F80F8004A}" WorkUnitID="{079A395B-A162-49F8-B54E-EEC6637BED7C}"/>
+										</Reference>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Ambience" ID="{2C4B65BF-1A75-48C1-A92E-4CBDEA026B07}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+										</Reference>
+										<Reference Name="SwitchGroupOrStateGroup">
+											<ObjectRef Name="Cat_Intensity" ID="{4355A91E-9B36-442D-A6C3-C760DDC7B924}" WorkUnitID="{F9ACEF57-A3CA-49B0-943E-502E48256F8A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<RandomSequenceContainer Name="Expressive" ID="{CFA3EF08-E392-40E3-B9DF-4E4BCF18B26E}" ShortID="221407653">
+											<PropertyList>
+												<Property Name="MakeUpGain" Type="Real64">
+													<ValueList>
+														<Value>3</Value>
+													</ValueList>
+												</Property>
+												<Property Name="OverrideEffect" Type="bool" Value="True"/>
+												<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+												<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+												<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-1</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<Sound Name="ColinOneShot5" ID="{A7AAF159-73D1-4416-AAF9-638BDE3A9C62}" ShortID="259145436">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ColinOneShot5" ID="{1E3187C1-2BE1-4148-8D1B-A2A841A786AA}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ColinOneShot5.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="106426212"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ColinOneShot5" ID="{1E3187C1-2BE1-4148-8D1B-A2A841A786AA}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ColinOneShot6" ID="{184DE12E-8FAD-4C50-9DA2-A9CA2D208EB7}" ShortID="931856229">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ColinOneShot6" ID="{A77EAFB8-3DDF-446B-A1B3-C4F591E6427B}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ColinOneShot6.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="913551999"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ColinOneShot6" ID="{A77EAFB8-3DDF-446B-A1B3-C4F591E6427B}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ColinOneShot7" ID="{D3C0E52A-2459-4221-8461-D951D9743E52}" ShortID="223461684">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ColinOneShot7" ID="{821AA2CF-B1B6-413F-9AFA-34B3F88AC688}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ColinOneShot7.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="769293628"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ColinOneShot7" ID="{821AA2CF-B1B6-413F-9AFA-34B3F88AC688}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ColinOneShot8" ID="{432E9529-4646-4041-9B79-B3BDFD3D083D}" ShortID="264560966">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ColinOneShot8" ID="{37E8EBD0-1189-4CDB-840B-80D33EDE0D59}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ColinOneShot8.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="658161221"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ColinOneShot8" ID="{37E8EBD0-1189-4CDB-840B-80D33EDE0D59}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ColinOneShot9" ID="{091206BB-664C-4D60-BF38-9128F98DD7A9}" ShortID="694243206">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ColinOneShot9" ID="{3B5DEBF1-8B69-4379-9465-9917A9F54C5B}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ColinOneShot9.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="33917636"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ColinOneShot9" ID="{3B5DEBF1-8B69-4379-9465-9917A9F54C5B}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ColinOneShot10" ID="{6B710EB8-DBC0-4A6C-9F27-D550BB9ECB34}" ShortID="1032428746">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ColinOneShot10" ID="{01272B1F-D3BE-4237-88FF-31AC8EF7FF4B}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ColinOneShot10.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="1058295054"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ColinOneShot10" ID="{01272B1F-D3BE-4237-88FF-31AC8EF7FF4B}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ColinOneShot11" ID="{812A823B-7225-4F59-8B30-A7796D5C5684}" ShortID="640230251">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ColinOneShot11" ID="{73A56103-3442-4114-B804-188116B48B6C}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ColinOneShot11.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="768147959"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ColinOneShot11" ID="{73A56103-3442-4114-B804-188116B48B6C}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ConnorOneShot" ID="{35BE02D7-F07C-48C8-AD48-66EBD2D0F498}" ShortID="823140247">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ConnorOneShot" ID="{C088EAE0-78D4-4748-850E-B8C9640599DC}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ConnorOneShot.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="707789717"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ConnorOneShot" ID="{C088EAE0-78D4-4748-850E-B8C9640599DC}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ConnorOneShot2" ID="{787827F1-89B6-4455-BA5F-7393B6E9AA20}" ShortID="845480995">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ConnorOneShot2" ID="{12032104-7E91-4B4E-8DB2-A59473EF338B}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ConnorOneShot2.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="156123150"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ConnorOneShot2" ID="{12032104-7E91-4B4E-8DB2-A59473EF338B}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ConnorOneShot3" ID="{A9262A28-1E0D-42F1-9408-F748D0FC3ADF}" ShortID="104580447">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ConnorOneShot3" ID="{7235F989-BA22-42A8-9316-738A1AA28B83}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ConnorOneShot3.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="851564004"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ConnorOneShot3" ID="{7235F989-BA22-42A8-9316-738A1AA28B83}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ConnorOneShot6" ID="{1507660A-2765-4478-87BA-F1504ECD6ACB}" ShortID="868274670">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ConnorOneShot6" ID="{51E7BACF-85D7-493E-A168-822C662A40EE}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ConnorOneShot6.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="231624981"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ConnorOneShot6" ID="{51E7BACF-85D7-493E-A168-822C662A40EE}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ConnorOneShot7" ID="{B5892B9F-075B-400D-AE0A-3DD5C19E2D55}" ShortID="171910524">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ConnorOneShot7" ID="{50F3414E-DF2D-4C7C-96DE-5A575A851CB3}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ConnorOneShot7.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="248822925"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ConnorOneShot7" ID="{50F3414E-DF2D-4C7C-96DE-5A575A851CB3}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ConnorOneShot8" ID="{7AFF7B31-06D1-4677-95EF-8642B3EDB8CF}" ShortID="368512147">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ConnorOneShot8" ID="{D050882F-9408-4559-9178-9AF5863BE704}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ConnorOneShot8.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="879983869"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ConnorOneShot8" ID="{D050882F-9408-4559-9178-9AF5863BE704}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ConnorOneShot11" ID="{1FA9D56C-652A-400B-8245-93E63E2F7F7D}" ShortID="662786994">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ConnorOneShot11" ID="{8B8E5D7A-EBB6-49E0-B2E2-B0EDB3F2FF8B}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ConnorOneShot11.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="893371545"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ConnorOneShot11" ID="{8B8E5D7A-EBB6-49E0-B2E2-B0EDB3F2FF8B}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ConnorOneShot12" ID="{68252459-803D-406B-A211-B809FE82124C}" ShortID="67338810">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ConnorOneShot12" ID="{9743A42D-0A52-4729-BAE2-7FF0D681E923}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ConnorOneShot12.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="782515168"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ConnorOneShot12" ID="{9743A42D-0A52-4729-BAE2-7FF0D681E923}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="EmmaOneShot4" ID="{754C82E5-4A8F-4E5E-BEAC-DCEEBD007C3B}" ShortID="212854246">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="EmmaOneShot4" ID="{57EE840D-3579-4A96-AA4B-B151FD2B32BD}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>EmmaOneShot4.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="59955476"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="EmmaOneShot4" ID="{57EE840D-3579-4A96-AA4B-B151FD2B32BD}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="EmmaOneShot5" ID="{4DBE87C1-9DDB-4B90-AB4B-A424970EAD13}" ShortID="756782133">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="EmmaOneShot5" ID="{5FF58EEA-2651-4B27-9C66-8B30E8387CF7}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>EmmaOneShot5.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="164554706"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="EmmaOneShot5" ID="{5FF58EEA-2651-4B27-9C66-8B30E8387CF7}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="JerryOneShot3" ID="{836441CA-C84E-4082-80A2-CD930CD97D86}" ShortID="830448729">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="JerryOneShot3" ID="{A8D50D5A-F05E-43E3-890B-6E15FD0B2D16}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>JerryOneShot3.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="494909304"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="JerryOneShot3" ID="{A8D50D5A-F05E-43E3-890B-6E15FD0B2D16}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="JerryOneShot4" ID="{61D30EBD-8823-428C-B63E-C812BADE8141}" ShortID="1032352014">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="JerryOneShot4" ID="{2695BD0D-5065-4995-A7C5-D64177B4C2A4}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>JerryOneShot4.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="610478191"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="JerryOneShot4" ID="{2695BD0D-5065-4995-A7C5-D64177B4C2A4}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="JerryOneShot5" ID="{E69D0B0E-8723-4F0B-8DC9-A720FD59804D}" ShortID="1022123243">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="JerryOneShot5" ID="{2D0784FA-6BD9-4FEE-93D6-07B0B9337860}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>JerryOneShot5.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="127891906"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="JerryOneShot5" ID="{2D0784FA-6BD9-4FEE-93D6-07B0B9337860}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="JerryOneShot6" ID="{71494583-ECB3-4B15-BF00-7A25BF6F9F37}" ShortID="136117581">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="JerryOneShot6" ID="{B79791D0-A86C-48CD-ABEF-0410C321E7A2}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>JerryOneShot6.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="1028164399"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="JerryOneShot6" ID="{B79791D0-A86C-48CD-ABEF-0410C321E7A2}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="KeeganOneShot3" ID="{73F74447-FA66-4A82-A121-8E5B0BDC5259}" ShortID="326307289">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="KeeganOneShot3" ID="{F318ACD4-088E-41E9-ABE2-C17F8F1D8ED3}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>KeeganOneShot3.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="1023606388"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="KeeganOneShot3" ID="{F318ACD4-088E-41E9-ABE2-C17F8F1D8ED3}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="KeeganOneShot4" ID="{42F7DCD8-40BD-4117-8777-1DA2D8156931}" ShortID="445814921">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="KeeganOneShot4" ID="{F9181D9D-B230-45D3-92F5-B92F728B629E}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>KeeganOneShot4.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="248786131"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="KeeganOneShot4" ID="{F9181D9D-B230-45D3-92F5-B92F728B629E}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="KeeganOneShot5" ID="{698B6132-48BC-43D0-8922-6DDEEF0B7964}" ShortID="921928627">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="KeeganOneShot5" ID="{B4B8A633-86B9-4021-BCC9-7FC0CE8046AA}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>KeeganOneShot5.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="159936847"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="KeeganOneShot5" ID="{B4B8A633-86B9-4021-BCC9-7FC0CE8046AA}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="LucaOneShot" ID="{822865D0-B5CE-4082-85A6-2EF51E13E636}" ShortID="868428498">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="LucaOneShot" ID="{77019F97-7599-436A-BC19-3A5A8E3255C1}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>LucaOneShot.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="495841351"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="LucaOneShot" ID="{77019F97-7599-436A-BC19-3A5A8E3255C1}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="LucaOneShot2" ID="{6405A06D-D26A-4598-AC18-60B3416F7833}" ShortID="245317029">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="LucaOneShot2" ID="{5D09423B-4A13-4D86-9FA3-77E6547094BD}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>LucaOneShot2.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="271795234"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="LucaOneShot2" ID="{5D09423B-4A13-4D86-9FA3-77E6547094BD}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="LucaOneShot3" ID="{EE021A3F-14E8-49C2-84E3-87E166A68DF5}" ShortID="622038607">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="LucaOneShot3" ID="{5265A9D8-228B-4237-91B3-01B753FC9164}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>LucaOneShot3.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="500128735"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="LucaOneShot3" ID="{5265A9D8-228B-4237-91B3-01B753FC9164}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="LucaOneShot4" ID="{605FEC93-B61C-4980-ADFD-C39C43AFF211}" ShortID="439372914">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="LucaOneShot4" ID="{9BCE2710-BFE4-4010-A162-49DEF67F6A14}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>LucaOneShot4.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="503636304"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="LucaOneShot4" ID="{9BCE2710-BFE4-4010-A162-49DEF67F6A14}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="MyaOneShot" ID="{331732FA-88F9-4CC5-8154-5D5BCB1A4F44}" ShortID="538908951">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="MyaOneShot" ID="{4F2638EF-BD49-4CB1-B57D-BAFDA3A96427}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>MyaOneShot.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="998639130"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="MyaOneShot" ID="{4F2638EF-BD49-4CB1-B57D-BAFDA3A96427}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="MyaOneShot3" ID="{5227DFCE-0711-4F07-AD0E-1016846EE389}" ShortID="608557489">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="MyaOneShot3" ID="{7157B7C7-7113-4704-B293-A9F73AAC380C}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>MyaOneShot3.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="95815252"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="MyaOneShot3" ID="{7157B7C7-7113-4704-B293-A9F73AAC380C}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="MyaOneShot4" ID="{40D0AFEF-3FC4-4B45-B87A-C9413CD63368}" ShortID="26294472">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="MyaOneShot4" ID="{87370710-C194-47F3-9A47-7E2FC38DD1A3}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>MyaOneShot4.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="818824046"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="MyaOneShot4" ID="{87370710-C194-47F3-9A47-7E2FC38DD1A3}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="OlivierOneShot" ID="{B2C9107F-B136-4D4F-923B-14ADFD985C64}" ShortID="380114110">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="OlivierOneShot" ID="{40DFB52A-921F-4698-AFF6-4B2BD31413A9}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>OlivierOneShot.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="282220469"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="OlivierOneShot" ID="{40DFB52A-921F-4698-AFF6-4B2BD31413A9}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="OlivierOneShot2" ID="{CDF83771-3B12-44AF-9D15-85F31546D45D}" ShortID="200014307">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="OlivierOneShot2" ID="{B139BE0A-F31F-43B8-875B-E14B26254329}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>OlivierOneShot2.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="59100324"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="OlivierOneShot2" ID="{B139BE0A-F31F-43B8-875B-E14B26254329}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="OlivierOneShot3" ID="{EB0B0339-CF09-4E05-9B0F-45E017080AB0}" ShortID="493779071">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="OlivierOneShot3" ID="{71155A8C-8489-4492-89AE-81446877E72B}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>OlivierOneShot3.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="798008424"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="OlivierOneShot3" ID="{71155A8C-8489-4492-89AE-81446877E72B}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="OlivierOneShot4" ID="{5A9E5AFA-15C8-43A6-8F00-FDB4B54053A3}" ShortID="455222252">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="OlivierOneShot4" ID="{0B8D5621-3918-4DB0-B39B-393D4B924D78}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>OlivierOneShot4.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="124091480"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="OlivierOneShot4" ID="{0B8D5621-3918-4DB0-B39B-393D4B924D78}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="OlivierOneShot5" ID="{E9E7E893-AC9B-4FB2-97CC-F4A8BBF499D1}" ShortID="715322498">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="OlivierOneShot5" ID="{617E2C4C-D44B-4FA0-89B7-EACAF6C328A3}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>OlivierOneShot5.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="617474358"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="OlivierOneShot5" ID="{617E2C4C-D44B-4FA0-89B7-EACAF6C328A3}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="OlivierOneShot7" ID="{2E49ACF8-7D37-4DFC-80D6-26B017DF780F}" ShortID="276068309">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="OlivierOneShot7" ID="{E2E9EAF8-9EB9-4A59-8EE0-15A0E8205675}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>OlivierOneShot7.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="107297595"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="OlivierOneShot7" ID="{E2E9EAF8-9EB9-4A59-8EE0-15A0E8205675}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="OlivierOneShot8" ID="{3EA81739-2F79-4E46-A2F5-488B091525AB}" ShortID="840299046">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="OlivierOneShot8" ID="{491DD4E9-4922-4DF0-9EC5-4F4AD82E8499}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>OlivierOneShot8.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="895835277"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="OlivierOneShot8" ID="{491DD4E9-4922-4DF0-9EC5-4F4AD82E8499}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="OlivierOneShot9" ID="{6ED18D70-4883-476F-9D7A-716D27F0B894}" ShortID="989785865">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="OlivierOneShot9" ID="{1A57E1BE-8A60-4849-A88D-8F6F0659F958}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>OlivierOneShot9.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="705233898"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="OlivierOneShot9" ID="{1A57E1BE-8A60-4849-A88D-8F6F0659F958}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="OlivierOneShot10" ID="{AE427C7B-99AA-447F-A866-88B7483DA465}" ShortID="271524092">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="OlivierOneShot10" ID="{6062B846-14B7-4940-83F8-3C8FE95C6DEC}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>OlivierOneShot10.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="473950167"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="OlivierOneShot10" ID="{6062B846-14B7-4940-83F8-3C8FE95C6DEC}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="OlivierOneShot11" ID="{14BBC345-9A3D-43AE-9503-7602988F958E}" ShortID="1807185">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="OlivierOneShot11" ID="{E2DC6AA8-F2F2-4F1F-9517-0F434EB4C2B0}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>OlivierOneShot11.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="640778106"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="OlivierOneShot11" ID="{E2DC6AA8-F2F2-4F1F-9517-0F434EB4C2B0}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="OlivierOneShot12" ID="{25E43E7B-F32C-4F93-B6C3-8C51334A6DB1}" ShortID="767962944">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="OlivierOneShot12" ID="{515EFD92-50F0-4E18-BC53-F05DB01998C3}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>OlivierOneShot12.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="99915535"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="OlivierOneShot12" ID="{515EFD92-50F0-4E18-BC53-F05DB01998C3}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+											</ChildrenList>
+											<ObjectLists>
+												<ObjectList Name="Effects">
+													<Reference>
+														<Local>
+															<EffectSlot Name="" ID="{1D98A823-89A1-41D7-A99C-9F5827DA92F9}" ShortID="605682732">
+																<ReferenceList>
+																	<Reference Name="Effect" PluginName="Wwise Compressor" CompanyID="0" PluginID="108" PluginType="3">
+																		<ObjectRef Name="All_Buttons_IN" ID="{E5FFEBA7-4F6F-421E-ABB7-286C011BD0C8}" WorkUnitID="{E8613F7D-BAD3-45CD-A3ED-505576F31277}"/>
+																	</Reference>
+																</ReferenceList>
+															</EffectSlot>
+														</Local>
+													</Reference>
+													<Reference>
+														<Local>
+															<EffectSlot Name="" ID="{05735FF1-7049-4DB2-89DB-8F88C1C9BD5B}" ShortID="642192108">
+																<ReferenceList>
+																	<Reference Name="Effect" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
+																		<ObjectRef Name="Bass_Remover_1" ID="{D313DB05-6B33-4C1F-8C2F-F989052E8120}" WorkUnitID="{E8613F7D-BAD3-45CD-A3ED-505576F31277}"/>
+																	</Reference>
+																</ReferenceList>
+															</EffectSlot>
+														</Local>
+													</Reference>
+													<Reference>
+														<Local>
+															<EffectSlot Name="" ID="{1D8D18FF-C592-491F-A1A1-DD57EFF4DA96}" ShortID="727364541">
+																<ReferenceList>
+																	<Reference Name="Effect">
+																		<Custom CreatedFrom="{83EAB3EA-A43D-470F-A183-7F02DAA44A4D}">
+																			<Effect Name="Cut_3dB_10KHz (Custom)" ID="{C7A7774A-5B9E-46C7-9F35-F277FAD3D446}" ShortID="776601973" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
+																				<PropertyList>
+																					<Property Name="FrequencyBand3" Type="Real32" Value="10000"/>
+																					<Property Name="GainBand3" Type="Real32" Value="-3"/>
+																					<Property Name="OnOffBand1" Type="bool" Value="False"/>
+																					<Property Name="OnOffBand2" Type="bool" Value="False"/>
+																				</PropertyList>
+																			</Effect>
+																		</Custom>
+																	</Reference>
+																</ReferenceList>
+															</EffectSlot>
+														</Local>
+													</Reference>
+												</ObjectList>
+											</ObjectLists>
+										</RandomSequenceContainer>
+										<RandomSequenceContainer Name="Soft" ID="{312F4FD3-DB0D-40B2-956A-4ACE993BEE08}" ShortID="471429454">
+											<PropertyList>
+												<Property Name="Highpass" Type="int16">
+													<ValueList>
+														<Value>40</Value>
+													</ValueList>
+												</Property>
+												<Property Name="OverrideEffect" Type="bool" Value="True"/>
+												<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+												<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+												<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>3</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<Sound Name="ColinOneShot" ID="{85D417EA-99B5-4916-BE33-FF9351CD2558}" ShortID="806432813">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ColinOneShot" ID="{592BCA9B-8A9A-45AA-8D29-E2992B050096}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ColinOneShot.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="922259271"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ColinOneShot" ID="{592BCA9B-8A9A-45AA-8D29-E2992B050096}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ColinOneShot2" ID="{5CB11D11-3412-4F14-A804-5F379D07D83E}" ShortID="658834408">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ColinOneShot2" ID="{9F9333B9-753F-4388-A948-BE2DC812914E}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ColinOneShot2.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="917122651"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ColinOneShot2" ID="{9F9333B9-753F-4388-A948-BE2DC812914E}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ColinOneShot3" ID="{D74B9476-A8A5-42D2-8E13-DFBC50118910}" ShortID="930881526">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ColinOneShot3" ID="{2CF8960F-EDFE-4F56-865C-7DBB08A9B290}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ColinOneShot3.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="543132104"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ColinOneShot3" ID="{2CF8960F-EDFE-4F56-865C-7DBB08A9B290}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ColinOneShot4" ID="{DA824431-9CAE-47AF-9E99-4063346000D0}" ShortID="625727690">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ColinOneShot4" ID="{481FE03A-6F97-426F-91BF-355B8BFC9FE9}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ColinOneShot4.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="379824133"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ColinOneShot4" ID="{481FE03A-6F97-426F-91BF-355B8BFC9FE9}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ColinOneShot12" ID="{214E67C1-CA78-4CE5-B735-EA3BF37437BD}" ShortID="355188410">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ColinOneShot12" ID="{45A2ED25-CE0D-4CE4-81D7-674E57458BC6}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ColinOneShot12.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="289245553"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ColinOneShot12" ID="{45A2ED25-CE0D-4CE4-81D7-674E57458BC6}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ColinOneShot13" ID="{9D9998A4-317D-490E-86B9-008BADCBA269}" ShortID="569197948">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ColinOneShot13" ID="{9E11598D-6A3A-4EB1-9845-98CBD92847C2}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ColinOneShot13.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="849773646"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ColinOneShot13" ID="{9E11598D-6A3A-4EB1-9845-98CBD92847C2}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ConnorOneShot4" ID="{072748A7-54C0-4A80-B628-6ADBE85F627B}" ShortID="603659875">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ConnorOneShot4" ID="{2A364C35-004C-48D4-A19F-6BCCC56352D8}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ConnorOneShot4.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="123385333"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ConnorOneShot4" ID="{2A364C35-004C-48D4-A19F-6BCCC56352D8}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ConnorOneShot5" ID="{771154D9-CE73-4472-AFCF-3D58F3393619}" ShortID="775237379">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ConnorOneShot5" ID="{41A1CF92-D28A-44FE-A160-8D54FB0C5CB6}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ConnorOneShot5.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="357086820"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ConnorOneShot5" ID="{41A1CF92-D28A-44FE-A160-8D54FB0C5CB6}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ConnorOneShot9" ID="{E9FFA087-DA74-41FB-8F82-7AB1E2CA8942}" ShortID="1010513959">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ConnorOneShot9" ID="{24F2C4FE-4EF3-4E6D-B68B-6E85D2915416}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ConnorOneShot9.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="511662634"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ConnorOneShot9" ID="{24F2C4FE-4EF3-4E6D-B68B-6E85D2915416}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ConnorOneShot10" ID="{9A85832F-B24A-4134-B750-F20C7E47127B}" ShortID="1038264753">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ConnorOneShot10" ID="{9362113F-6186-43C9-892B-6A7958A25087}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ConnorOneShot10.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="552400549"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ConnorOneShot10" ID="{9362113F-6186-43C9-892B-6A7958A25087}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ConnorOneShot13" ID="{48059473-5F44-4DB5-99FB-8338DE223239}" ShortID="735620409">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ConnorOneShot13" ID="{DAD4DE46-19D8-4F7F-B483-279EDE930E30}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ConnorOneShot13.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="791892011"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ConnorOneShot13" ID="{DAD4DE46-19D8-4F7F-B483-279EDE930E30}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ConnorOneShot14" ID="{EF3E4409-A3D2-47C8-8C31-A92E5847724E}" ShortID="1029996057">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ConnorOneShot14" ID="{41CB756B-1F43-4DA0-83D5-DFD25C2DEAC2}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ConnorOneShot14.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="922719317"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ConnorOneShot14" ID="{41CB756B-1F43-4DA0-83D5-DFD25C2DEAC2}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ConnorOneShot15" ID="{CA27AE83-EE54-4308-B273-87292BD74171}" ShortID="531919020">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ConnorOneShot15" ID="{8CA46207-89EF-4AA7-9BF9-E15EEFF0531C}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ConnorOneShot15.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="923113696"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ConnorOneShot15" ID="{8CA46207-89EF-4AA7-9BF9-E15EEFF0531C}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="ConnorOneShot16" ID="{35404B65-DC19-4789-8858-385DF58BADA8}" ShortID="1027651109">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="ConnorOneShot16" ID="{65F5FB8E-9743-4E11-9B10-97EF7A26A16D}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>ConnorOneShot16.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="15381630"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="ConnorOneShot16" ID="{65F5FB8E-9743-4E11-9B10-97EF7A26A16D}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="EmmaOneShot" ID="{803DEC65-34F5-4633-BBB3-AC19D49F79D8}" ShortID="19942230">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="EmmaOneShot" ID="{4E78DE69-8AD1-4FFA-9985-27A53161B50A}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>EmmaOneShot.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="601583464"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="EmmaOneShot" ID="{4E78DE69-8AD1-4FFA-9985-27A53161B50A}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="EmmaOneShot2" ID="{D2BEE469-CE1F-4484-ADF6-C0C30964CC76}" ShortID="637752737">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="EmmaOneShot2" ID="{9AC72FF8-DDA0-4CA7-8177-C9B13094A31C}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>EmmaOneShot2.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="1051314518"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="EmmaOneShot2" ID="{9AC72FF8-DDA0-4CA7-8177-C9B13094A31C}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="EmmaOneShot3" ID="{0AFDD9BF-0413-4FD0-8B2D-AF12508ED5FC}" ShortID="625625229">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="EmmaOneShot3" ID="{8DA2B876-6F16-450A-915F-715358C2090E}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>EmmaOneShot3.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="939006598"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="EmmaOneShot3" ID="{8DA2B876-6F16-450A-915F-715358C2090E}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="JerryOneShot" ID="{828CD191-683E-415F-A050-1342615575C3}" ShortID="546819090">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="JerryOneShot" ID="{4C4EFC71-0EDC-458B-BE7A-5E12CD994753}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>JerryOneShot.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="680955317"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="JerryOneShot" ID="{4C4EFC71-0EDC-458B-BE7A-5E12CD994753}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="JerryOneShot2" ID="{41BFA953-B2E6-4B9E-BDBF-515F63713F77}" ShortID="1037921151">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="JerryOneShot2" ID="{028FB416-BF6E-4128-B763-10CBCAE1FA28}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>JerryOneShot2.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="940285258"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="JerryOneShot2" ID="{028FB416-BF6E-4128-B763-10CBCAE1FA28}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="JerryOneShot7" ID="{E81E53E3-98ED-45C1-98F5-CD55F50A9BB5}" ShortID="991427719">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="JerryOneShot7" ID="{A51E161F-2856-4A57-A21E-5C8036527AD9}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>JerryOneShot7.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="992238910"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="JerryOneShot7" ID="{A51E161F-2856-4A57-A21E-5C8036527AD9}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="JerryOneShot8" ID="{4E555606-3C9D-4B71-9A6B-C57D8B1AB1F1}" ShortID="25279524">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="JerryOneShot8" ID="{AAB3B984-9C1A-48EB-8FCB-A7C90B9913DF}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>JerryOneShot8.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="401423829"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="JerryOneShot8" ID="{AAB3B984-9C1A-48EB-8FCB-A7C90B9913DF}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="JerryOneShot9" ID="{FACD1EB3-2E99-46F7-B839-58BB4EE61F93}" ShortID="315616841">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="JerryOneShot9" ID="{6281F663-8F41-4DF4-94C2-A4948AF38F95}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>JerryOneShot9.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="348811761"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="JerryOneShot9" ID="{6281F663-8F41-4DF4-94C2-A4948AF38F95}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="KeeganOneShot" ID="{10A9C69A-941B-4AEA-8BBE-EF1CA47F96B5}" ShortID="281212793">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="KeeganOneShot" ID="{97F3D071-9EF1-4ACC-9058-D867E38193EC}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>KeeganOneShot.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="921835008"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="KeeganOneShot" ID="{97F3D071-9EF1-4ACC-9058-D867E38193EC}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="KeeganOneShot2" ID="{B65BEE9C-0251-4FF2-8C56-6AB8F24A5FF6}" ShortID="222221682">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="KeeganOneShot2" ID="{275A931D-8038-4ED6-AE60-30FFCA80A389}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>KeeganOneShot2.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="920625293"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="KeeganOneShot2" ID="{275A931D-8038-4ED6-AE60-30FFCA80A389}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="MyaOneShot5" ID="{D6E3D7D8-B53F-4FC1-933E-10440EADA2A0}" ShortID="3703054">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="MyaOneShot5" ID="{A824113F-8F8D-4B66-A78D-E27181F8630A}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>MyaOneShot5.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="773365651"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="MyaOneShot5" ID="{A824113F-8F8D-4B66-A78D-E27181F8630A}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="MyaOneShot6" ID="{CCCBF6FD-8BA8-4BB3-8DCB-AF24DBA67838}" ShortID="443417184">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="MyaOneShot6" ID="{A407F1CA-DFF7-44A1-84FE-C8C675D9E44E}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>MyaOneShot6.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="67917321"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="MyaOneShot6" ID="{A407F1CA-DFF7-44A1-84FE-C8C675D9E44E}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="MyaOneShot7" ID="{306E75A1-2649-472E-9D1C-9295375D4C21}" ShortID="241677590">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="MyaOneShot7" ID="{22BA2BB2-B766-4806-A5E5-EB77F734D520}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>MyaOneShot7.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="79687305"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="MyaOneShot7" ID="{22BA2BB2-B766-4806-A5E5-EB77F734D520}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="MyaOneShot8" ID="{F03E4CF8-F980-4B9A-A2EA-2746D8021324}" ShortID="694347622">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="MyaOneShot8" ID="{A67F57FA-39CA-4AE1-86C2-A9472DD83D66}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>MyaOneShot8.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="877815265"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="MyaOneShot8" ID="{A67F57FA-39CA-4AE1-86C2-A9472DD83D66}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="MyaOneShot9" ID="{0738D50E-DD0D-4CA6-A6CD-40C5C5F04639}" ShortID="823186669">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="MyaOneShot9" ID="{94000972-3567-4E32-8E49-746CB2BDB4D1}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>MyaOneShot9.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="926261788"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="MyaOneShot9" ID="{94000972-3567-4E32-8E49-746CB2BDB4D1}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="OlivierOneShot6" ID="{3E11F170-0716-42FC-88F1-0C37DF854A2A}" ShortID="364673947">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="OlivierOneShot6" ID="{E17DFD9A-D36C-446F-A4EB-E4452AE95241}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>OlivierOneShot6.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="75335947"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="OlivierOneShot6" ID="{E17DFD9A-D36C-446F-A4EB-E4452AE95241}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="OlivierOneShot13" ID="{64BF4942-8F3B-40BC-B796-61F2203D03D7}" ShortID="602195308">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="OlivierOneShot13" ID="{B3696AE5-E5ED-420F-BFBA-E8174DEBA22B}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>OlivierOneShot13.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="70093198"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="OlivierOneShot13" ID="{B3696AE5-E5ED-420F-BFBA-E8174DEBA22B}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="OlivierOneShot14" ID="{CCBE3C43-F170-479C-9659-98854A5F188C}" ShortID="672748564">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="OlivierOneShot14" ID="{75937400-FF0D-42FD-BC81-045DFC8FE4E8}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>OlivierOneShot14.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="294807811"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="OlivierOneShot14" ID="{75937400-FF0D-42FD-BC81-045DFC8FE4E8}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="OlivierOneShot15" ID="{136F265D-A008-4C2A-9343-F59CA18DB537}" ShortID="665934744">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="OlivierOneShot15" ID="{55F47879-C2CF-4BC2-96C6-38AC2EC01F78}">
+															<PropertyList>
+																<Property Name="OverrideConversion" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="EnvMono" ID="{0409EE6A-FD73-4694-9AFE-6B52754CA81C}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+																</Reference>
+															</ReferenceList>
+															<Language>SFX</Language>
+															<AudioFile>OlivierOneShot15.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="735185460"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="OlivierOneShot15" ID="{55F47879-C2CF-4BC2-96C6-38AC2EC01F78}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+											</ChildrenList>
+											<ObjectLists>
+												<ObjectList Name="Effects">
+													<Reference>
+														<Local>
+															<EffectSlot Name="" ID="{578C5D72-6AD2-497B-B02C-1B826EB78458}" ShortID="961267902">
+																<ReferenceList>
+																	<Reference Name="Effect" PluginName="Wwise Compressor" CompanyID="0" PluginID="108" PluginType="3">
+																		<ObjectRef Name="Dialog_Too_Quiet" ID="{F9C77BF1-1CCC-415B-B93F-B048979CA620}" WorkUnitID="{E8613F7D-BAD3-45CD-A3ED-505576F31277}"/>
+																	</Reference>
+																</ReferenceList>
+															</EffectSlot>
+														</Local>
+													</Reference>
+												</ObjectList>
+											</ObjectLists>
+										</RandomSequenceContainer>
+									</ChildrenList>
+									<PositioningInfo>
+										<Panner Name="" ID="{9E005E83-5155-4467-BACC-C698B301C852}"/>
+										<Position Name="" ID="{7ECD0187-8DE1-495C-8315-9812C653151D}"/>
+									</PositioningInfo>
+									<GroupingInfo>
+										<GroupingBehaviorList>
+											<GroupingBehavior>
+												<ItemRef Name="Expressive" ID="{CFA3EF08-E392-40E3-B9DF-4E4BCF18B26E}"/>
+											</GroupingBehavior>
+											<GroupingBehavior>
+												<ItemRef Name="Soft" ID="{312F4FD3-DB0D-40B2-956A-4ACE993BEE08}"/>
+											</GroupingBehavior>
+										</GroupingBehaviorList>
+										<GroupingList>
+											<Grouping>
+												<SwitchRef Name="Expressive" ID="{361F4648-C61F-41E0-83C9-C049C36256E3}"/>
+												<ItemList>
+													<ItemRef Name="Expressive" ID="{CFA3EF08-E392-40E3-B9DF-4E4BCF18B26E}"/>
+												</ItemList>
+											</Grouping>
+											<Grouping>
+												<SwitchRef Name="Soft" ID="{EEFDF6D9-4E48-4BD4-A505-B69072B5CBF6}"/>
+												<ItemList>
+													<ItemRef Name="Soft" ID="{312F4FD3-DB0D-40B2-956A-4ACE993BEE08}"/>
+												</ItemList>
+											</Grouping>
+										</GroupingList>
+									</GroupingInfo>
+								</SwitchContainer>
 							</ChildrenList>
 						</Folder>
 						<Folder Name="Ui" ID="{C08081CC-C557-43ED-A9C8-AED394A0FDB2}" ShortID="664675591">
@@ -1006,6 +3925,9 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="Hover" ID="{A614ABD8-AE3B-4186-B4D4-D91764890C83}">
+											<PropertyList>
+												<Property Name="OverrideConversion" Type="bool" Value="True"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>Hover.wav</AudioFile>
 											<MediaIDList>

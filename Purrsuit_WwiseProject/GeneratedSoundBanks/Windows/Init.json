@@ -10,11 +10,39 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{F3C87F84-4BB2-3668-61AD-FA62B13873E7}",
+    "Hash": "{2FF09085-E510-D2A6-9563-1EF8048CECC3}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
     "Plugins": {
+     "Custom": [
+      {
+       "Id": "565867755",
+       "Name": "Meter (Custom)",
+       "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Ambience\\[Effect Slot [1]: (Meter)]\\Meter (Custom)",
+       "GUID": "{C3F04211-5AD5-445D-AC19-F460F7FF338C}",
+       "LibName": "Wwise Meter",
+       "LibId": "8454147"
+      }
+     ],
+     "ShareSets": [
+      {
+       "Id": "701863527",
+       "Name": "Inside_My_Head",
+       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Claustrophobia\\Inside_My_Head",
+       "GUID": "{94B53301-9AA1-468F-8419-92AEDAAE39DF}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      },
+      {
+       "Id": "3701691487",
+       "Name": "Hall_Large_Bright",
+       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Halls\\Hall_Large_Bright",
+       "GUID": "{CB602948-2D1D-4977-A8D5-378184293E80}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      }
+     ],
      "AudioDevices": [
       {
        "Id": "2317455096",
@@ -36,6 +64,24 @@
     },
     "Busses": [
      {
+      "Id": "85412153",
+      "Name": "Ambience",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Ambience",
+      "GUID": "{2C4B65BF-1A75-48C1-A92E-4CBDEA026B07}",
+      "PluginRefs": {
+       "Custom": [
+        {
+         "Id": "565867755"
+        }
+       ],
+       "ShareSets": [
+        {
+         "Id": "701863527"
+        }
+       ]
+      }
+     },
+     {
       "Id": "374987273",
       "Name": "MusicMain",
       "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\MusicMain",
@@ -46,6 +92,19 @@
       "Name": "SFX",
       "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX",
       "GUID": "{297FD35F-FB44-425D-A504-F191AD0C28A8}"
+     },
+     {
+      "Id": "500976762",
+      "Name": "Announcer",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Announcer",
+      "GUID": "{C2CE1BAF-2771-42E2-9CF1-3C537C0BAC07}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "3701691487"
+        }
+       ]
+      }
      },
      {
       "Id": "1551306167",
@@ -67,6 +126,12 @@
      }
     ],
     "GameParameters": [
+     {
+      "Id": "493925048",
+      "Name": "RTPC_Announcer",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\RTPC_Announcer",
+      "GUID": "{C5C93529-4BE6-4E1A-A145-8C8EF09E7E5C}"
+     },
      {
       "Id": "1432903086",
       "Name": "Gunshot_Playing",
@@ -142,10 +207,30 @@
         "GUID": "{555347A7-9A95-4810-ABA1-8B50B77A5B61}"
        }
       ]
+     },
+     {
+      "Id": "1815279081",
+      "Name": "Cat_Intensity",
+      "ObjectPath": "\\Switches\\Default Work Unit\\Cat_Intensity",
+      "GUID": "{4355A91E-9B36-442D-A6C3-C760DDC7B924}",
+      "Switches": [
+       {
+        "Id": "670602561",
+        "Name": "Soft",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Cat_Intensity\\Soft",
+        "GUID": "{EEFDF6D9-4E48-4BD4-A505-B69072B5CBF6}"
+       },
+       {
+        "Id": "2873630959",
+        "Name": "Expressive",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Cat_Intensity\\Expressive",
+        "GUID": "{361F4648-C61F-41E0-83C9-C049C36256E3}"
+       }
+      ]
      }
     ]
    }
   ],
-  "FileHash": "{D1948A33-EBC7-CD3B-A841-1FCAFABF3125}"
+  "FileHash": "{FBD8F88E-AF49-D4A6-FC66-3689BAB5D634}"
  }
 }

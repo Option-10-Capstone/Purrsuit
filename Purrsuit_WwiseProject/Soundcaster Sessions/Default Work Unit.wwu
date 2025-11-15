@@ -85,6 +85,37 @@
 					<CurrentStateList ShowAll="true"/>
 					<CurrentSwitchList ShowAll="true"/>
 				</SoundcasterSession>
+				<SoundcasterSession Name="Ambience" ID="{52620BDF-4774-4657-9A58-31C8AA7524E5}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="Play_Ambience" ID="{F52E1054-DD5E-4F01-BD2E-9A2816341986}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_MusicGameplay" ID="{22F128CD-9966-4B15-87E0-E84EFEC9BC35}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}"/>
+							<Position X="1" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_Oneshot" ID="{B030468B-F026-4F06-B9EC-F268D201ACA0}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}"/>
+							<Position X="1" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_Announcers" ID="{83B90EE9-B84A-4F84-BB67-1930A6C01D98}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}"/>
+							<Position X="2" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_Engine" ID="{89A05D4B-A769-45A0-8E74-A4AA462940B1}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}"/>
+							<Position X="2" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Gunshot" ID="{18706942-223A-4165-AE49-47BD11265F19}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}"/>
+							<Position X="2" Y="2"/>
+						</Module>
+					</ModuleList>
+					<RTPCValueList ShowAll="true"/>
+					<CurrentStateList ShowAll="true"/>
+					<CurrentSwitchList ShowAll="true"/>
+				</SoundcasterSession>
 			</ChildrenList>
 		</WorkUnit>
 	</SoundcasterSessions>

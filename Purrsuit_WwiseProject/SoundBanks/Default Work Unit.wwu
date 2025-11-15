@@ -10,6 +10,7 @@
 						<ObjectRef Name="Start_GunSpin" ID="{8DB4FEDF-EF68-418F-953D-770CBA1873C8}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Stop_MusicGameplay" ID="{0A394DE0-2773-41E3-AD2D-0131ED448CB4}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Stop_GunSpin" ID="{F18CE46B-7C0A-426B-B7F5-FDE34FC0F3C1}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_OneShots" ID="{5A269390-996C-4350-8F22-FD19CA32B586}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="RevStartCountdown" ID="{0936D053-DA39-43AC-84C2-A809F1F76449}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_Explode" ID="{952B15D0-A733-442C-B6FF-64A5D20C64D8}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Stop_Ambience" ID="{FB11DD5C-2545-4502-BEAA-D77D782658BB}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
@@ -23,7 +24,10 @@
 						<ObjectRef Name="UiHover" ID="{35C08B22-6E81-4BFD-AE9A-7EEC3C82956B}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="HexFall" ID="{D1875965-C486-4DF8-9662-2F2EF33F438A}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_Boost" ID="{3D69093D-8F09-4E64-A819-DA4A14B567EB}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_Announcers" ID="{7CAB39AA-0897-4E6A-9CFC-D5FC1C5386AF}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_Ambience" ID="{F52E1054-DD5E-4F01-BD2E-9A2816341986}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Oneshot" ID="{B030468B-F026-4F06-B9EC-F268D201ACA0}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Announcers" ID="{83B90EE9-B84A-4F84-BB67-1930A6C01D98}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Start_Wheels" ID="{12DBBAC4-14A5-4F95-89BD-40D7F8426177}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Stop_Wheels" ID="{E8F324E7-DD87-4FC7-8CE1-1770C25F3330}" WorkUnitID="{7C2B7FF0-F1EB-4E80-A600-DAC7A2306747}" Origin="Manual" Filter="7"/>
 					</ObjectInclusionList>

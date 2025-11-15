@@ -128,10 +128,10 @@
 								</Reference>
 							</ReferenceList>
 						</Action>
-						<Action Name="" ID="{EAA7C5E9-F069-4802-BC86-70E1EAA1893C}" ShortID="529331137">
+						<Action Name="" ID="{7246259A-E650-42A3-914C-61E486D052AB}" ShortID="398682386">
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="LowAmbience" ID="{9187071B-139F-45E0-8718-BB2EDF4CB53A}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+									<ObjectRef Name="AMB_Crowd_Loops" ID="{44757960-DEED-4017-B0A3-F2D2580793AD}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
@@ -146,6 +146,16 @@
 							<ReferenceList>
 								<Reference Name="Target">
 									<ObjectRef Name="TrackStaticAmbience" ID="{754D8DAB-BFAB-48D0-B6ED-D17486A3FACA}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{64FECA6E-7F68-4664-A5EB-2632298C091B}" ShortID="261833769">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="AMB_Crowd_Loops" ID="{44757960-DEED-4017-B0A3-F2D2580793AD}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
@@ -243,6 +253,56 @@
 							<ReferenceList>
 								<Reference Name="Target">
 									<ObjectRef Name="Boost" ID="{5235BF09-1F48-4F7B-BC5A-3C5CBFF12478}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop_Announcers" ID="{7CAB39AA-0897-4E6A-9CFC-D5FC1C5386AF}">
+					<ChildrenList>
+						<Action Name="" ID="{A7C1484C-0239-4938-98BA-4AED4E3BAA14}" ShortID="647569855">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Announcer_VO" ID="{1BC627D1-D056-4763-A1D7-C2E8F545B2E5}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Announcers" ID="{83B90EE9-B84A-4F84-BB67-1930A6C01D98}">
+					<ChildrenList>
+						<Action Name="" ID="{22985CD2-D570-4E64-9F4D-6CB3EBBDADD5}" ShortID="311356830">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Announcer_VO" ID="{1BC627D1-D056-4763-A1D7-C2E8F545B2E5}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Oneshot" ID="{B030468B-F026-4F06-B9EC-F268D201ACA0}">
+					<ChildrenList>
+						<Action Name="" ID="{DA99BD0C-BEBF-4E94-AA6E-365DC6C42B11}" ShortID="164849627">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="OneShot_Meows" ID="{64391516-A679-4E55-83DB-685EA9E0493B}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop_OneShots" ID="{5A269390-996C-4350-8F22-FD19CA32B586}">
+					<ChildrenList>
+						<Action Name="" ID="{C49D3C05-87C7-4832-B253-F1A2565E7144}" ShortID="790092479">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="OneShot_Meows" ID="{64391516-A679-4E55-83DB-685EA9E0493B}" WorkUnitID="{7F247621-E1F8-47E5-9F0C-E41AA01036E4}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
