@@ -1,5 +1,4 @@
 Game Parameter	ID	Name			Wwise Object Path	Notes
-	493925048	RTPC_Announcer			\Default Work Unit\RTPC_Announcer	
 	1514330293	RTPC_Volume			\Default Work Unit\RTPC_Volume	
 	2378823330	RTPC_MusicVolume			\Default Work Unit\RTPC_MusicVolume	
 	2644490154	RTPC_SFXVolume			\Default Work Unit\RTPC_SFXVolume	
@@ -17,8 +16,10 @@ Audio Bus	ID	Name			Wwise Object Path	Notes
 
 Effect plug-ins	ID	Name	Type				Notes
 	565867755	Meter (Custom)	Wwise Meter			
-	701863527	Inside_My_Head	Wwise RoomVerb			
+	769843896	Bass_Remover_10 (Custom)	Wwise Parametric EQ			
+	2805769450	Special_Effect_1	Wwise Flanger			
 	3701691487	Hall_Large_Bright	Wwise RoomVerb			
+	3900114836	Metal_Hangar	Wwise RoomVerb			
 
 Audio Devices	ID	Name	Type				Notes
 	2317455096	No_Output	No Output			
