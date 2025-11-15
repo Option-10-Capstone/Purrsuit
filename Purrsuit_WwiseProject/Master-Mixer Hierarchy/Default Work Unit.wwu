@@ -221,7 +221,7 @@
 												</PropertyList>
 												<ReferenceList>
 													<Reference Name="ControlInput">
-														<ObjectRef Name="RTPC_Announcer" ID="{C5C93529-4BE6-4E1A-A145-8C8EF09E7E5C}" WorkUnitID="{3019F29C-7D17-42D3-9B73-9AFA3155FD19}"/>
+														<ObjectRef Name="RTPC_Ambience" ID="{EFD78091-0F92-4BF7-966D-7FFB8CC06B35}" WorkUnitID="{3019F29C-7D17-42D3-9B73-9AFA3155FD19}"/>
 													</Reference>
 													<Reference Name="Curve">
 														<Custom>
@@ -255,7 +255,7 @@
 							<PropertyList>
 								<Property Name="MakeUpGain" Type="Real64">
 									<ValueList>
-										<Value>5</Value>
+										<Value>4</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>
@@ -266,7 +266,7 @@
 											<EffectSlot Name="" ID="{6D8A148D-9EA4-4F2D-A1A7-606483749FF1}" ShortID="727570402">
 												<ReferenceList>
 													<Reference Name="Effect" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
-														<ObjectRef Name="Inside_My_Head" ID="{94B53301-9AA1-468F-8419-92AEDAAE39DF}" WorkUnitID="{E8613F7D-BAD3-45CD-A3ED-505576F31277}"/>
+														<ObjectRef Name="Metal_Hangar" ID="{C4A4605C-42EF-476A-B53C-E31C7A442C24}" WorkUnitID="{E8613F7D-BAD3-45CD-A3ED-505576F31277}"/>
 													</Reference>
 												</ReferenceList>
 											</EffectSlot>
@@ -280,6 +280,39 @@
 														<Custom>
 															<Effect Name="Meter (Custom)" ID="{C3F04211-5AD5-445D-AC19-F460F7FF338C}" ShortID="565867755" PluginName="Wwise Meter" CompanyID="0" PluginID="129" PluginType="3"/>
 														</Custom>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</Local>
+									</Reference>
+									<Reference>
+										<Local>
+											<EffectSlot Name="" ID="{8DADFF50-7859-4320-9C93-9E177A868013}" ShortID="538489378">
+												<ReferenceList>
+													<Reference Name="Effect">
+														<Custom CreatedFrom="{287D6D72-F596-4384-9D18-757381CC5968}">
+															<Effect Name="Bass_Remover_10 (Custom)" ID="{110BE7FF-9894-4727-99BC-020AEB56BEA1}" ShortID="769843896" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
+																<PropertyList>
+																	<Property Name="FilterTypeBand1" Type="int32" Value="1"/>
+																	<Property Name="FilterTypeBand2" Type="int32" Value="4"/>
+																	<Property Name="FrequencyBand1" Type="Real32" Value="250"/>
+																	<Property Name="FrequencyBand2" Type="Real32" Value="380"/>
+																	<Property Name="GainBand2" Type="Real32" Value="-20"/>
+																	<Property Name="OnOffBand3" Type="bool" Value="False"/>
+																</PropertyList>
+															</Effect>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</Local>
+									</Reference>
+									<Reference>
+										<Local>
+											<EffectSlot Name="" ID="{E39920BF-E3D2-40D3-938E-F8A731C5B824}" ShortID="817430437">
+												<ReferenceList>
+													<Reference Name="Effect" PluginName="Wwise Flanger" CompanyID="0" PluginID="125" PluginType="3">
+														<ObjectRef Name="Special_Effect_1" ID="{83317D8A-9D4C-438E-BE8C-BC7D27CAD1B0}" WorkUnitID="{E8613F7D-BAD3-45CD-A3ED-505576F31277}"/>
 													</Reference>
 												</ReferenceList>
 											</EffectSlot>

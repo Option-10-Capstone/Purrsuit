@@ -1309,6 +1309,11 @@
 										<Property Name="PlayMechanismResetPlaylistEachPlay" Type="bool" Value="False"/>
 										<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
 										<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+										<Property Name="Priority" Type="int16">
+											<ValueList>
+												<Value>48</Value>
+											</ValueList>
+										</Property>
 										<Property Name="RandomOrSequence" Type="int16" Value="0"/>
 										<Property Name="RestartBeginningOrBackward" Type="int16" Value="0"/>
 										<Property Name="Volume" Type="Real64">
@@ -1330,6 +1335,13 @@
 									</ReferenceList>
 									<ChildrenList>
 										<Sound Name="Chant" ID="{E289ED8D-E621-45B5-AF72-52E2651AC6CF}" ShortID="47044200">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-10</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
@@ -1457,6 +1469,11 @@
 								<SwitchContainer Name="OneShot_Meows" ID="{64391516-A679-4E55-83DB-685EA9E0493B}" ShortID="795364906">
 									<PropertyList>
 										<Property Name="3DSpatialization" Type="int16" Value="2"/>
+										<Property Name="Priority" Type="int16">
+											<ValueList>
+												<Value>49</Value>
+											</ValueList>
+										</Property>
 										<Property Name="SpeakerPanning" Type="int16" Value="1"/>
 										<Property Name="UseMaxSoundPerInstance" Type="bool">
 											<ValueList>
@@ -1475,6 +1492,9 @@
 										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{CF9A260C-5563-437C-9097-AAFDBF5DB155}"/>
+										</Reference>
+										<Reference Name="DefaultSwitchOrState">
+											<ObjectRef Name="Soft" ID="{EEFDF6D9-4E48-4BD4-A505-B69072B5CBF6}" WorkUnitID="{F9ACEF57-A3CA-49B0-943E-502E48256F8A}"/>
 										</Reference>
 										<Reference Name="OutputBus">
 											<ObjectRef Name="Ambience" ID="{2C4B65BF-1A75-48C1-A92E-4CBDEA026B07}" WorkUnitID="{2DD1D5DF-3D41-4C20-972E-A5646730D205}"/>

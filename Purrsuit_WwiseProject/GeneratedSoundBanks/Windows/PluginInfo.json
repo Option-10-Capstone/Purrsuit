@@ -39,6 +39,13 @@
     "StaticLib": "AkRoomVerbFX"
    },
    {
+    "LibName": "Wwise Flanger",
+    "LibId": "8192003",
+    "Type": "Effect",
+    "DLL": "AkFlanger",
+    "StaticLib": "AkFlangerFX"
+   },
+   {
     "LibName": "Wwise Meter",
     "LibId": "8454147",
     "Type": "Effect",
@@ -63,6 +70,6 @@
     "Type": "AudioDevice"
    }
   ],
-  "FileHash": "{69117698-58DF-1B13-22D0-F66FA24BA8D3}"
+  "FileHash": "{184CF3E5-75B6-2E97-3B6A-A93908A329F1}"
  }
 }

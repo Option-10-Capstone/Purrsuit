@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{2FF09085-E510-D2A6-9563-1EF8048CECC3}",
+    "Hash": "{0A4FC730-AE92-AF53-A547-7296FBDE2841}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -23,22 +23,38 @@
        "GUID": "{C3F04211-5AD5-445D-AC19-F460F7FF338C}",
        "LibName": "Wwise Meter",
        "LibId": "8454147"
+      },
+      {
+       "Id": "769843896",
+       "Name": "Bass_Remover_10 (Custom)",
+       "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Ambience\\[Effect Slot [2]: (Parametric EQ)]\\Bass_Remover_10 (Custom)",
+       "GUID": "{110BE7FF-9894-4727-99BC-020AEB56BEA1}",
+       "LibName": "Wwise Parametric EQ",
+       "LibId": "6881283"
       }
      ],
      "ShareSets": [
       {
-       "Id": "701863527",
-       "Name": "Inside_My_Head",
-       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Claustrophobia\\Inside_My_Head",
-       "GUID": "{94B53301-9AA1-468F-8419-92AEDAAE39DF}",
-       "LibName": "Wwise RoomVerb",
-       "LibId": "7733251"
+       "Id": "2805769450",
+       "Name": "Special_Effect_1",
+       "ObjectPath": "\\Effects\\Factory Effects\\Flanger\\Special_Effect_1",
+       "GUID": "{83317D8A-9D4C-438E-BE8C-BC7D27CAD1B0}",
+       "LibName": "Wwise Flanger",
+       "LibId": "8192003"
       },
       {
        "Id": "3701691487",
        "Name": "Hall_Large_Bright",
        "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Halls\\Hall_Large_Bright",
        "GUID": "{CB602948-2D1D-4977-A8D5-378184293E80}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      },
+      {
+       "Id": "3900114836",
+       "Name": "Metal_Hangar",
+       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Huge Spaces\\Metal_Hangar",
+       "GUID": "{C4A4605C-42EF-476A-B53C-E31C7A442C24}",
        "LibName": "Wwise RoomVerb",
        "LibId": "7733251"
       }
@@ -72,11 +88,17 @@
        "Custom": [
         {
          "Id": "565867755"
+        },
+        {
+         "Id": "769843896"
         }
        ],
        "ShareSets": [
         {
-         "Id": "701863527"
+         "Id": "2805769450"
+        },
+        {
+         "Id": "3900114836"
         }
        ]
       }
@@ -231,6 +253,6 @@
     ]
    }
   ],
-  "FileHash": "{FBD8F88E-AF49-D4A6-FC66-3689BAB5D634}"
+  "FileHash": "{BAB632FB-DB20-B2BE-C1F1-5974596B2F9D}"
  }
 }
